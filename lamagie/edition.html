@@ -320,6 +320,12 @@ em{font-style:italic;color:#5a4a30;}
 .groupe-legende::before,.groupe-legende::after{content:'';width:54px;height:1px;background:linear-gradient(90deg,transparent,rgba(var(--teinte),.7),transparent);}
 .groupe-cat .catalogue{margin-bottom:10px;}
 
+/* === Accès rapide au catalogue === */
+.acces-catalogue{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px;}
+.btn-cta.btn-secondaire{background:transparent;font-size:.88rem;opacity:.85;}
+.btn-cta.btn-secondaire:hover{opacity:1;}
+.ancre-catalogue{scroll-margin-top:20px;height:0;}
+
 /* === Bloc CTA Manuscrit === */
 .cta-manuscrit{
   margin:48px auto 36px;
@@ -563,6 +569,10 @@ body.lang-en p.t-en{display:block !important;}
         <p class="t-en">L&rsquo;AMagie publishes books organised into themed collections, each with its own world: life stories, noir novels, poetry, children&rsquo;s books, tributes to animals, journeys into the imagination…</p>
       <p class="t-fr">Découvrez-les, et choisissez celle qui vous parle.</p>
         <p class="t-en">Discover them, and choose the one that speaks to you.</p>
+      <div class="acces-catalogue">
+        <a class="btn-cta" href="#catalogue"><span class="t-fr">Parcourir le catalogue</span><span class="t-en">Browse the catalogue</span></a>
+        <a class="btn-cta btn-secondaire" href="contact.html"><span class="t-fr">Proposer un manuscrit</span><span class="t-en">Submit a manuscript</span></a>
+      </div>
     </article>
 
     <!-- ============================================================
@@ -619,9 +629,11 @@ body.lang-en p.t-en{display:block !important;}
 
     <!-- ============================================================
          CATALOGUE — TITRES PUBLIÉS (22 ouvrages)
+         Classement : par collection, de la parution la plus récente à la plus ancienne.
          Chaque carte est entièrement cliquable (lien « Découvrir l'ouvrage »).
          Les liens mènent aux fiches existantes du site : ajuster les href si une page dédiée est créée.
          ============================================================ -->
+    <div id="catalogue" class="ancre-catalogue" aria-hidden="true"></div>
     <div class="section-titre reveler" id="manifestes">
       <h2><span class="t-fr">Notre catalogue</span><span class="t-en">Our catalogue</span></h2>
       <span class="legende"><span class="t-fr">22 titres publiés aux Éditions L&rsquo;AMagie</span><span class="t-en">22 titles published by Éditions L&rsquo;AMagie</span></span>
@@ -666,33 +678,45 @@ body.lang-en p.t-en{display:block !important;}
       </header>
       <div class="catalogue">
       <article class="livre-cat c-jeunesse">
-        <div class="couv"><img src="images/serment-lionne.jpg" alt="Couverture de Le Serment de la lionne" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
-        <div class="texte">
-          <span class="numero-romain">II</span>
-          <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune · Valrêve, le refuge des animaux libres — Tome 1</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection · Valrêve, the refuge of free animals — Volume 1</span></span>
-          <h4>Le Serment de la lionne</h4>
-          <span class="auteur">Anouk Journo</span>
-          <p class="t-fr">Roman jeunesse — en Normandie, le refuge de Valrêve accueille des animaux sauvages rescapés. Izia et Jawau y découvrent que <em>certains animaux n&rsquo;ont pas oublié</em>…</p>
-          <p class="t-en">Young adult novel — in Normandy, the Valrêve refuge takes in rescued wild animals. There, Izia and Jawau discover that <em>some animals have not forgotten</em>…</p>
-          <a class="lien-livre" href="collection-jeunesse.html#serment-lionne"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
-        </div>
-      </article>
-      <article class="livre-cat c-jeunesse">
         <div class="couv"><img src="images/reve-sauvage.jpg" alt="Couverture de Le Rêve sauvage" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
         <div class="texte">
-          <span class="numero-romain">III</span>
+          <span class="numero-romain">II</span>
           <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune · Valrêve, le refuge des animaux libres — Tome 2</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection · Valrêve, the refuge of free animals — Volume 2</span></span>
           <h4>Le Rêve sauvage</h4>
-          <span class="auteur">Anouk Journo</span>
+          <span class="auteur">Anouk Journo · 2026</span>
           <p class="t-fr">Roman jeunesse — Gala la lionne, une légende templière et le rêve de liberté&nbsp;: le second et dernier tome de la saga de Valrêve.</p>
           <p class="t-en">Young adult novel — Gala the lioness, a Templar legend and a dream of freedom: the second and final volume of the Valrêve saga.</p>
           <a class="lien-livre" href="collection-jeunesse.html#reve-sauvage"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
         </div>
       </article>
       <article class="livre-cat c-jeunesse">
-        <div class="couv"><img src="images/%20bermudes.jpg" alt="Couverture de Le Mystère du Triangle des Bermudes" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
+        <div class="couv"><img src="images/serment-lionne.jpg" alt="Couverture de Le Serment de la lionne" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">III</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune · Valrêve, le refuge des animaux libres — Tome 1</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection · Valrêve, the refuge of free animals — Volume 1</span></span>
+          <h4>Le Serment de la lionne</h4>
+          <span class="auteur">Anouk Journo · 2026</span>
+          <p class="t-fr">Roman jeunesse — en Normandie, le refuge de Valrêve accueille des animaux sauvages rescapés. Izia et Jawau y découvrent que <em>certains animaux n&rsquo;ont pas oublié</em>…</p>
+          <p class="t-en">Young adult novel — in Normandy, the Valrêve refuge takes in rescued wild animals. There, Izia and Jawau discover that <em>some animals have not forgotten</em>…</p>
+          <a class="lien-livre" href="collection-jeunesse.html#serment-lionne"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-jeunesse">
+        <div class="couv"><img src="images/strass-stress.png" alt="Couverture de Strass et Stress" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','S');this.remove();"/></div>
         <div class="texte">
           <span class="numero-romain">IV</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection</span></span>
+          <h4>Strass et Stress</h4>
+          <span class="auteur">Anouk Journo</span>
+          <p class="t-fr">Roman jeunesse — Jade, 18&nbsp;ans, entre dans une école de stylisme à Londres&nbsp;: <em>la mode, oui, mais pas à n&rsquo;importe quel prix</em>.</p>
+          <p class="t-en">Young adult novel — 18-year-old Jade joins a fashion school in London: <em>fashion, yes, but not at any price</em>.</p>
+          <a class="lien-livre" href="collection-jeunesse.html#strass-stress"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-jeunesse">
+        <div class="couv"><img src="images/%20bermudes.jpg" alt="Couverture de Le Mystère du Triangle des Bermudes" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">V</span>
           <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection</span></span>
           <h4>Le Mystère du Triangle des Bermudes</h4>
           <span class="auteur">Anouk Journo &amp; Meichelus</span>
@@ -704,7 +728,7 @@ body.lang-en p.t-en{display:block !important;}
       <article class="livre-cat c-jeunesse">
         <div class="couv"><img src="images/loch-ness.jpg" alt="Couverture de Le Mystère du Loch Ness" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
         <div class="texte">
-          <span class="numero-romain">V</span>
+          <span class="numero-romain">VI</span>
           <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection</span></span>
           <h4>Le Mystère du Loch Ness</h4>
           <span class="auteur">Anouk Journo &amp; Meichelus</span>
@@ -716,25 +740,13 @@ body.lang-en p.t-en{display:block !important;}
       <article class="livre-cat c-jeunesse">
         <div class="couv"><img src="images/templiers.png" alt="Couverture de Le Mystère du Trésor des Templiers" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
         <div class="texte">
-          <span class="numero-romain">VI</span>
+          <span class="numero-romain">VII</span>
           <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection</span></span>
           <h4>Le Mystère du Trésor des Templiers</h4>
           <span class="auteur">Anouk Journo</span>
           <p class="t-fr">Roman jeunesse — pierres anciennes, symboles oubliés et indices cryptés&nbsp;: <em>une aventure à la lueur des torches</em>.</p>
           <p class="t-en">Young adult novel — ancient stones, forgotten symbols and coded clues: <em>an adventure by torchlight</em>.</p>
           <a class="lien-livre" href="collection-jeunesse.html#templiers"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
-        </div>
-      </article>
-      <article class="livre-cat c-jeunesse">
-        <div class="couv"><img src="images/strass-stress.png" alt="Couverture de Strass et Stress" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','S');this.remove();"/></div>
-        <div class="texte">
-          <span class="numero-romain">VII</span>
-          <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection</span></span>
-          <h4>Strass et Stress</h4>
-          <span class="auteur">Anouk Journo</span>
-          <p class="t-fr">Roman jeunesse — Jade, 18&nbsp;ans, entre dans une école de stylisme à Londres&nbsp;: <em>la mode, oui, mais pas à n&rsquo;importe quel prix</em>.</p>
-          <p class="t-en">Young adult novel — 18-year-old Jade joins a fashion school in London: <em>fashion, yes, but not at any price</em>.</p>
-          <a class="lien-livre" href="collection-jeunesse.html#strass-stress"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
         </div>
       </article>
       <article class="livre-cat c-jeunesse">
@@ -825,16 +837,29 @@ body.lang-en p.t-en{display:block !important;}
           <span class="numero-romain">XIII</span>
           <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
           <h4>Lucide</h4>
-          <span class="auteur">Meichelus &amp; Anouk Journo</span>
+          <span class="auteur">Meichelus &amp; Anouk Journo · 2026</span>
           <p class="t-fr">Deux voix, deux façons d&rsquo;habiter le monde, et les illustrations graphite, encre et aquarelle de Meichelus. <em>Voir, peut-être, est déjà une manière de résister.</em></p>
           <p class="t-en">Two voices, two ways of inhabiting the world, with Meichelus&rsquo;s graphite, ink and watercolour illustrations. <em>To see, perhaps, is already a way of resisting.</em></p>
           <a class="lien-livre" href="poesie.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
         </div>
       </article>
       <article class="livre-cat c-poesie">
+        <div class="couv"><img src="images/Van_Life_Poetry.jpg" alt="Couverture de Van Life Poetry" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','V');this.remove();"/></div>
+        <div class="texte">
+          <div class="pastilles"><span class="pastille"><span class="t-fr">Édition anglaise</span><span class="t-en">English edition</span></span></div>
+          <span class="numero-romain">XIV</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume · A Dog, a Cat and us</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection · A Dog, a Cat and us</span></span>
+          <h4>Van Life Poetry</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus · 2025</span>
+          <p class="t-fr">Poèmes et photographies en noir et blanc d&rsquo;une vie sur la route — <em>un souffle de simplicité, une étincelle d&rsquo;émerveillement</em>.</p>
+          <p class="t-en">Poems and black-and-white photographs of a life on the road — <em>a breath of simplicity, a spark of wonder</em>.</p>
+          <a class="lien-livre" href="collection-jeunesse.html#van-life-poetry"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-poesie">
         <div class="couv"><img src="images/abecedaire.jpg" alt="Couverture de Abécédaire des étoiles" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','A');this.remove();"/></div>
         <div class="texte">
-          <span class="numero-romain">XIV</span>
+          <span class="numero-romain">XV</span>
           <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
           <h4>Abécédaire des étoiles</h4>
           <span class="auteur">Anouk Journo &amp; Meichelus</span>
@@ -846,7 +871,7 @@ body.lang-en p.t-en{display:block !important;}
       <article class="livre-cat c-poesie">
         <div class="couv"><img src="images/hautpoul.png" alt="Couverture de Où est passé l’Ô d’Hautpoul" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','O');this.remove();"/></div>
         <div class="texte">
-          <span class="numero-romain">XV</span>
+          <span class="numero-romain">XVI</span>
           <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
           <h4>Où est passé l&rsquo;Ô d&rsquo;Hautpoul</h4>
           <span class="auteur">Anouk Journo</span>
@@ -856,15 +881,14 @@ body.lang-en p.t-en{display:block !important;}
         </div>
       </article>
       <article class="livre-cat c-poesie">
-        <div class="couv"><img src="images/ozro.png" alt="Couverture de En quête d’Hozro" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','E');this.remove();"/></div>
+        <div class="couv"><img src="images/mots-en-aparte.jpg" alt="Couverture de Mots en aparté" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','M');this.remove();"/></div>
         <div class="texte">
-          <div class="pastilles"><span class="pastille"><span class="t-fr">Beau-livre</span><span class="t-en">Fine art book</span></span></div>
-          <span class="numero-romain">XVI</span>
+          <span class="numero-romain">XVII</span>
           <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
-          <h4>En quête d&rsquo;Hozro</h4>
-          <span class="auteur">Anouk Journo &amp; Meichelus · 2024</span>
-          <p class="t-fr">Vingt poèmes et vingt peintures&nbsp;: <em>une conversation intime entre la parole et l&rsquo;image</em>, vers un monde imaginaire.</p>
-          <p class="t-en">Twenty poems and twenty paintings: <em>an intimate conversation between word and image</em>, towards an imaginary world.</p>
+          <h4>Mots en aparté</h4>
+          <span class="auteur">Michel Bonnin</span>
+          <p class="t-fr">Poésie et peinture dans un même souffle, nourries par la course et le rêve — l&rsquo;ouvrage singulier d&rsquo;<em>un poète, peintre… et champion</em>.</p>
+          <p class="t-en">Poetry and painting in a single breath, fed by running and dreaming — the singular book of <em>a poet, painter… and champion</em>.</p>
           <a class="lien-livre" href="poesie.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
         </div>
       </article>
@@ -872,7 +896,7 @@ body.lang-en p.t-en{display:block !important;}
         <div class="couv"><img src="images/lame-en-selle.png" alt="Couverture de L’Âme en selle / Riding Soul" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','Â');this.remove();"/></div>
         <div class="texte">
           <div class="pastilles"><span class="pastille"><span class="t-fr">Bilingue</span><span class="t-en">Bilingual</span></span></div>
-          <span class="numero-romain">XVII</span>
+          <span class="numero-romain">XVIII</span>
           <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
           <h4>L&rsquo;Âme en selle / Riding Soul</h4>
           <span class="auteur">Anouk Journo &amp; Meichelus</span>
@@ -882,27 +906,15 @@ body.lang-en p.t-en{display:block !important;}
         </div>
       </article>
       <article class="livre-cat c-poesie">
-        <div class="couv"><img src="images/Van_Life_Poetry.jpg" alt="Couverture de Van Life Poetry" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','V');this.remove();"/></div>
+        <div class="couv"><img src="images/ozro.png" alt="Couverture de En quête d’Hozro" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','E');this.remove();"/></div>
         <div class="texte">
-          <div class="pastilles"><span class="pastille"><span class="t-fr">Édition anglaise</span><span class="t-en">English edition</span></span></div>
-          <span class="numero-romain">XVIII</span>
-          <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume · A Dog, a Cat and us</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection · A Dog, a Cat and us</span></span>
-          <h4>Van Life Poetry</h4>
-          <span class="auteur">Anouk Journo &amp; Meichelus</span>
-          <p class="t-fr">Poèmes et photographies en noir et blanc d&rsquo;une vie sur la route — <em>un souffle de simplicité, une étincelle d&rsquo;émerveillement</em>.</p>
-          <p class="t-en">Poems and black-and-white photographs of a life on the road — <em>a breath of simplicity, a spark of wonder</em>.</p>
-          <a class="lien-livre" href="collection-jeunesse.html#van-life-poetry"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
-        </div>
-      </article>
-      <article class="livre-cat c-poesie">
-        <div class="couv"><img src="images/mots-en-aparte.jpg" alt="Couverture de Mots en aparté" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','M');this.remove();"/></div>
-        <div class="texte">
+          <div class="pastilles"><span class="pastille"><span class="t-fr">Beau-livre</span><span class="t-en">Fine art book</span></span></div>
           <span class="numero-romain">XIX</span>
           <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
-          <h4>Mots en aparté</h4>
-          <span class="auteur">Michel Bonnin</span>
-          <p class="t-fr">Poésie et peinture dans un même souffle, nourries par la course et le rêve — l&rsquo;ouvrage singulier d&rsquo;<em>un poète, peintre… et champion</em>.</p>
-          <p class="t-en">Poetry and painting in a single breath, fed by running and dreaming — the singular book of <em>a poet, painter… and champion</em>.</p>
+          <h4>En quête d&rsquo;Hozro</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus · 2024</span>
+          <p class="t-fr">Vingt poèmes et vingt peintures&nbsp;: <em>une conversation intime entre la parole et l&rsquo;image</em>, vers un monde imaginaire.</p>
+          <p class="t-en">Twenty poems and twenty paintings: <em>an intimate conversation between word and image</em>, towards an imaginary world.</p>
           <a class="lien-livre" href="poesie.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
         </div>
       </article>
@@ -1021,6 +1033,7 @@ body.lang-en p.t-en{display:block !important;}
       <div class="plan-categorie">
         <h2><span class="t-fr">Éditions</span><span class="t-en">Editions</span></h2>
         <ul>
+          <li><a href="edition.html#catalogue"><span class="t-fr">Catalogue des éditions</span><span class="t-en">Publishing catalogue</span></a></li>
           <li><a href="edition.html"><span class="t-fr">Manuscrits &amp; projets</span><span class="t-en">Manuscripts &amp; Projects</span></a></li>
           <li><a href="edition.html#raconter-le-monde"><span class="t-fr">Collection Raconter le monde</span><span class="t-en">Collection: Telling the World (Raconter le monde)</span></a></li>
           <li><a href="edition.html#immersion"><span class="t-fr">Collection Immersion</span><span class="t-en">Immersion Collection</span></a></li>

@@ -237,6 +237,7 @@ body.lang-en .t-en{display:inline;}
 }
 .btn:hover{background:#b89a5c;color:#fff;}
 .bientot{font-size:.9rem;font-style:italic;color:#8a7a58;}
+.pastille-nouveau{display:inline-block;margin-bottom:8px;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;padding:3px 11px;border-radius:20px;background:linear-gradient(135deg,#c9a45c,#a8823e);color:#fffaf0;box-shadow:0 2px 8px rgba(168,130,62,.35);}
 
 .pied-intro{max-width:760px;margin:40px auto 0;text-align:center;color:#5a4a30;}
 .pied-intro a{border-bottom:1px solid rgba(184,154,92,.6);}
@@ -467,6 +468,7 @@ const CATALOGUE = [
 
       {
         titre: { fr: "Roseaux", en: "Roseaux" },
+        nouveaute: true,
         auteurs: { fr: "Anouk Journo & Meichelus", en: "Anouk Journo & Meichelus" },
         resume: {
           fr: "Recueil n° 8 de la collection De la Lune à la Plume. Un souffle de toute vie traverse l'arbre, le vent, la pierre et l'oiseau : des poèmes qui refusent un monde plat et font de l'attention un acte doux et radical.",
@@ -476,7 +478,7 @@ const CATALOGUE = [
         editions: [
           { format: "broche", langue: "fr", isbn: "9782489653014",
             liens: { librairies: "https://www.librairiesindependantes.com/product/9782489653014/" } },
-          { format: "ebook", langue: "fr",
+          { format: "ebook", langue: "fr", isbn: "9782489653007",
             liens: { apple: "https://books.apple.com/fr/book/roseaux/id6829564502" } }
         ]
       },
@@ -574,6 +576,26 @@ const CATALOGUE = [
     rubrique: "romans",
     oeuvres: [
       {
+        titre: { fr: "Les Vers magiques", en: "Les Vers magiques" },
+        nouveaute: true,
+        auteurs: { fr: "Anouk Journo · illustrations de Meichelus", en: "Anouk Journo · illustrated by Meichelus" },
+        resume: {
+          fr: "Demain, sa petite sœur sera opérée du cœur. Ce soir, leur chien a disparu. Nino, 11 ans, part à la recherche de Truffe jusqu'à Orionis, un monde où les arbres bougent et où les chiens parlent. Pour échapper au terrible Monsieur Onze, il n'a qu'une arme : les mots, à condition de les compter juste. Un roman plein d'émotion, d'humour et de poésie, dès 9 ans.",
+          en: "Tomorrow, his little sister will have heart surgery. Tonight, their dog has vanished. Eleven-year-old Nino sets out to find Truffe, all the way to Orionis, a world where trees move and dogs can talk. To escape the terrible Monsieur Onze, he has only one weapon: words, as long as he counts them right. A novel full of feeling, humour and poetry, for ages 9 and up. In French."
+        },
+        note: {
+          fr: "Réédition revue, enrichie et illustrée de À la recherche de Truffe ou les alexandrins magiques (Tapage, 2024).",
+          en: "Revised, expanded and illustrated new edition of À la recherche de Truffe ou les alexandrins magiques (Tapage, 2024)."
+        },
+        image: "images/les-vers-magiques.jpg",
+        editions: [
+          { format: "ebook", langue: "fr", isbn: "9782489653038",
+            liens: { payhip: "https://payhip.com/b/QyiW9" } },
+          { format: "broche", langue: "fr", isbn: "9782489653021",
+            liens: { librairies: "" } }
+        ]
+      },
+      {
         titre: { fr: "Le serment de la lionne", en: "Le serment de la lionne" },
         serie: { fr: "Le refuge des animaux libres — tome 1", en: "Le refuge des animaux libres — book 1" },
         auteurs: { fr: "Anouk Journo", en: "Anouk Journo" },
@@ -633,8 +655,9 @@ const TEXTES = {
     formats: { ebook: "Livre numérique", broche: "Livre broché" },
     langues: { fr: "en français", en: "en anglais" },
     premiere: "première version",
-    boutiques: { apple: "Apple Books", bookshop: "Bookshop.org", bookshopEn: "Bookshop.org (en anglais)", librairies: "Librairies indépendantes", boutique: "Notre boutique", vivlio: "Vivlio" },
-    bientot: "Bientôt disponible"
+    boutiques: { apple: "Apple Books", bookshop: "Bookshop.org", bookshopEn: "Bookshop.org (en anglais)", librairies: "Librairies indépendantes", boutique: "Notre boutique", vivlio: "Vivlio", payhip: "Acheter l’ePub · téléchargement immédiat" },
+    bientot: "Bientôt disponible",
+    nouveaute: "Nouveauté"
   },
   en: {
     titreDoc: "Read worldwide",
@@ -642,8 +665,9 @@ const TEXTES = {
     formats: { ebook: "Ebook", broche: "Paperback" },
     langues: { fr: "in French", en: "in English" },
     premiere: "first version",
-    boutiques: { apple: "Apple Books", bookshop: "Bookshop.org", bookshopEn: "Bookshop.org (English)", librairies: "Independent bookshops", boutique: "Our shop", vivlio: "Vivlio" },
-    bientot: "Coming soon"
+    boutiques: { apple: "Apple Books", bookshop: "Bookshop.org", bookshopEn: "Bookshop.org (English)", librairies: "Independent bookshops", boutique: "Our shop", vivlio: "Vivlio", payhip: "Buy the ePub · instant download" },
+    bientot: "Coming soon",
+    nouveaute: "New"
   }
 };
 
@@ -722,6 +746,7 @@ function render(lang){
       art.appendChild(couverture(o, lang, titre));
 
       const txt = el('div');
+      if (o.nouveaute) txt.appendChild(el('span', 'pastille-nouveau', T.nouveaute));
       txt.appendChild(el('h3', null, titre));
       const aut = o.serie ? `${o.serie[lang]} · ${o.auteurs[lang]}` : o.auteurs[lang];
       txt.appendChild(el('p', 'auteurs', aut));

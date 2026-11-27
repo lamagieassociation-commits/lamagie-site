@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="fr" translate="no" class="notranslate">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<meta name="google" content="notranslate"/>
+<meta http-equiv="Content-Language" content="fr"/>
+<title>Éditions — Cinq collections à explorer | L'AMagie</title>
+<meta name="description" content="Les cinq collections de L'AMagie : Raconter le monde, Immersion, Romans jeunesse : collection de La Terre à la Lune, Amis-Mots, De la Lune à la Plume. Catalogue des titres publiés et accueil de manuscrits."/>
+
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Pinyon+Script&display=swap" rel="stylesheet"/>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Pinyon+Script&display=swap');
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+html,body{overflow-x:hidden;}
+html{scroll-behavior:smooth;}
+
+body{
+  background-color:#ece2c8;
+  color:#3a3220;
+  font-family:'Cormorant Garamond',Georgia,'Times New Roman',serif;
+  font-weight:400;
+  font-size:17px;
+  line-height:1.75;
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  text-rendering:optimizeLegibility;
+  background-image:
+    radial-gradient(ellipse 55% 50% at 12% 18%, rgba(146,96,38,0.12) 0%, transparent 60%),
+    radial-gradient(ellipse 50% 55% at 88% 82%, rgba(132,88,36,0.11) 0%, transparent 60%),
+    radial-gradient(ellipse 60% 45% at 78% 18%, rgba(170,128,60,0.09) 0%, transparent 65%),
+    radial-gradient(ellipse 55% 50% at 22% 82%, rgba(160,118,50,0.10) 0%, transparent 65%),
+    radial-gradient(ellipse 75% 60% at 50% 35%, rgba(212,176,114,0.10) 0%, transparent 75%),
+    linear-gradient(135deg, #f1ead4 0%, #e8dec0 50%, #ecdfc2 100%),
+    url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='280' height='280'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' seed='4'/><feColorMatrix values='0 0 0 0 0.42 0 0 0 0 0.32 0 0 0 0 0.17 0 0 0 0.22 0'/></filter><rect width='100%25' height='100%25' filter='url(%23g)'/></svg>");
+  background-attachment:fixed;
+  background-size:auto,auto,auto,auto,auto,auto,280px 280px;
+  background-repeat:no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,no-repeat,repeat;
+}
+a{color:inherit;text-decoration:none;}
+img{max-width:100%;height:auto;display:block;}
+em{font-style:italic;color:#5a4a30;}
+::selection{background:rgba(184,154,92,.32);color:#3a3220;}
+
+/* === HEADER CONSTANT === */
+.entete-site{position:relative;z-index:10;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:24px;padding:24px 40px;border-bottom:1px solid rgba(184,154,92,.28);background:linear-gradient(180deg,rgba(241,234,212,.55),rgba(236,226,200,.25));backdrop-filter:blur(1px);}
+.entete-logo{display:flex;align-items:center;justify-content:flex-start;}
+.entete-logo img{height:55px;width:auto;display:block;}
+.entete-titre{text-align:center;font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(1.8rem,3.2vw,2.6rem);color:#3a3220;letter-spacing:.01em;line-height:1;text-decoration:none;}
+.entete-retour{display:flex;align-items:center;justify-content:flex-end;}
+.entete-retour a{font-family:'Cormorant Garamond',Georgia,serif;font-size:.92rem;letter-spacing:.18em;text-transform:uppercase;color:#5a4a30;padding:8px 18px;border:1px solid rgba(184,154,92,.4);border-radius:2px;transition:color .3s, background-color .3s, border-color .3s;white-space:nowrap;}
+.entete-retour a::before{content:'⌂ ';margin-right:.25em;letter-spacing:0;}
+.entete-retour a:hover{color:#b89a5c;border-color:#b89a5c;background:rgba(184,154,92,.07);}
+@media(max-width:760px){.entete-site{grid-template-columns:auto 1fr auto;padding:14px 16px;gap:12px;}.entete-logo img{height:42px;}.entete-titre{font-size:1.4rem;}.entete-retour a{font-size:.7rem;letter-spacing:.1em;padding:6px 10px;}.entete-retour a::before{content:'⌂';margin-right:0;}.entete-retour a span{display:none;}}
+
+/* === HÉROS DE PAGE === */
+.heros-page{text-align:center;padding:64px 20px 28px;max-width:820px;margin:0 auto;}
+.fil-ariane{display:inline-block;font-family:'Cormorant Garamond',serif;font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:#5a4a30;margin-bottom:24px;}
+.fil-ariane a{color:#8a6d2f;transition:color .3s;}
+.fil-ariane a:hover{color:#b89a5c;}
+.fil-ariane .sep{margin:0 .55em;color:rgba(184,154,92,.55);}
+.titre-page{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(2.4rem,5.5vw,3.8rem);color:#3a3220;letter-spacing:.005em;line-height:1.1;margin:0 0 14px;}
+.sous-titre-page{font-family:'Pinyon Script','Cormorant Garamond',cursive;font-size:clamp(1.4rem,2.5vw,1.95rem);color:#7a6a48;line-height:1.3;margin:0;}
+.medaillon-titre{width:54px;height:54px;margin:32px auto 0;border-radius:50%;border:1px solid rgba(184,154,92,.5);box-shadow:0 0 0 5px rgba(241,234,212,.6),0 0 0 6px rgba(184,154,92,.18);display:flex;align-items:center;justify-content:center;color:#b89a5c;font-size:1.1rem;}
+
+/* === Illustration sous le titre === */
+.illustration-titre{
+  margin:28px auto 30px;
+  max-width:680px;
+  padding:0 20px;
+  text-align:center;
+}
+.illustration-titre img{
+  display:block;
+  width:100%;
+  height:auto;
+  border-radius:8px;
+  box-shadow:
+    0 4px 20px rgba(58,50,32,0.12),
+    0 0 0 1px rgba(184,154,92,.22),
+    0 0 0 6px rgba(241,234,212,.55);
+  background:rgba(255,253,245,.5);
+  padding:14px;
+}
+.illustration-titre figcaption{
+  margin-top:14px;
+  font-family:'Pinyon Script','Cormorant Garamond',cursive;
+  font-size:1.2rem;
+  color:#7a6a48;
+  line-height:1.3;
+  letter-spacing:.01em;
+}
+@media(max-width:600px){
+  .illustration-titre{max-width:480px;margin-top:30px;}
+  .illustration-titre figcaption{font-size:1.05rem;}
+}
+
+/* === CONTENU === */
+.contenu{max-width:920px;margin:0 auto;padding:0 20px 56px;}
+
+/* Carte parchemin clair */
+.carte{background:rgba(246,239,216,.62);border:1px solid rgba(184,154,92,.22);border-radius:2px;padding:48px 56px;margin:0 auto 36px;position:relative;box-shadow:0 4px 14px rgba(90,74,48,.06),0 1px 2px rgba(90,74,48,.04);}
+.carte::before,.carte::after{content:'';position:absolute;width:18px;height:18px;border:1px solid rgba(184,154,92,.45);pointer-events:none;}
+.carte::before{top:6px;left:6px;border-right:0;border-bottom:0;}
+.carte::after{bottom:6px;right:6px;border-left:0;border-top:0;}
+.carte p{font-size:1.08rem;line-height:1.85;color:#3a3220;margin:0 0 1.1rem;}
+.carte p:last-child{margin-bottom:0;}
+@media(max-width:600px){.carte{padding:32px 22px;}.carte p{font-size:1rem;}}
+
+/* === Section titre orné === */
+.section-titre{text-align:center;margin:56px 0 32px;}
+.section-titre h2{display:inline-block;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.4rem,2.8vw,1.85rem);letter-spacing:.18em;color:#3a3220;text-transform:uppercase;position:relative;padding:0 30px;}
+.section-titre h2::before,.section-titre h2::after{content:'❦';position:absolute;top:50%;transform:translateY(-50%);color:#b89a5c;font-size:.85em;}
+.section-titre h2::before{left:0;}
+.section-titre h2::after{right:0;}
+.section-titre .legende{display:block;margin-top:14px;font-family:'Pinyon Script','Cormorant Garamond',cursive;font-size:1.2rem;color:#7a6a48;text-transform:none;letter-spacing:.02em;font-weight:400;}
+
+/* === Grille des collections === */
+.grille-collections{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;margin:0 auto 30px;}
+.collection-carte{
+  background:rgba(246,239,216,.58);
+  border:1px solid rgba(184,154,92,.25);
+  border-radius:2px;
+  padding:34px 32px;
+  position:relative;
+  display:flex;
+  flex-direction:column;
+  box-shadow:0 4px 14px rgba(90,74,48,.05);
+  transition:transform .35s, border-color .35s, background-color .35s;
+  scroll-margin-top:80px;
+}
+.collection-carte::before,.collection-carte::after{content:'';position:absolute;width:14px;height:14px;border:1px solid rgba(184,154,92,.4);pointer-events:none;}
+.collection-carte::before{top:5px;left:5px;border-right:0;border-bottom:0;}
+.collection-carte::after{bottom:5px;right:5px;border-left:0;border-top:0;}
+.collection-carte:hover{transform:translateY(-3px);background:rgba(246,239,216,.78);border-color:rgba(184,154,92,.4);}
+.collection-carte .numero-romain{
+  display:block;
+  font-family:'Cormorant Garamond',serif;
+  font-size:.7rem;
+  letter-spacing:.3em;
+  text-transform:uppercase;
+  color:#8a6d2f;
+  margin-bottom:8px;
+}
+.collection-carte h3{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:500;
+  font-size:1.32rem;
+  letter-spacing:.02em;
+  color:#3a3220;
+  margin:0 0 14px;
+  line-height:1.25;
+}
+.collection-carte p{font-size:1rem;line-height:1.7;color:#3a3220;margin:0 0 18px;font-style:italic;color:#5a4a30;}
+.collection-carte .lien-action{
+  display:inline-block;
+  align-self:flex-start;
+  margin-top:auto;
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:.95rem;
+  color:#3a3220;
+  padding:8px 20px;
+  border:1px solid rgba(184,154,92,.4);
+  background:rgba(241,234,212,.4);
+  border-radius:2px;
+  transition:color .3s, border-color .3s, background-color .3s;
+}
+.collection-carte .lien-action::after{content:' →';font-style:normal;}
+.collection-carte .lien-action:hover{color:#b89a5c;border-color:#b89a5c;background:rgba(241,234,212,.7);}
+
+/* === Grille du catalogue (titres publiés) — version « catalogue magique » === */
+.catalogue{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:26px;margin:0 auto 40px;}
+.livre-cat{
+  --teinte:184,154,92;            /* couleur de collection (RVB), surchargée ci-dessous */
+  position:relative;
+  display:grid;
+  grid-template-columns:104px 1fr;
+  gap:22px;
+  align-items:start;
+  padding:26px 26px 24px;
+  border-radius:4px;
+  border:1px solid rgba(184,154,92,.34);
+  background:
+    linear-gradient(145deg, rgba(var(--teinte),.16) 0%, rgba(255,252,240,.38) 46%, rgba(var(--teinte),.09) 100%);
+  -webkit-backdrop-filter:blur(6px) saturate(115%);
+  backdrop-filter:blur(6px) saturate(115%);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.55),
+    inset 0 0 0 1px rgba(255,250,232,.18),
+    0 6px 18px rgba(90,74,48,.08);
+  overflow:hidden;
+  transition:transform .45s cubic-bezier(.2,.7,.2,1), box-shadow .45s, border-color .45s, background-color .45s, -webkit-backdrop-filter .45s, backdrop-filter .45s;
+}
+/* reflet doré qui glisse au survol */
+.livre-cat::before{
+  content:'';position:absolute;inset:0;pointer-events:none;
+  background:linear-gradient(115deg, transparent 30%, rgba(255,246,214,.55) 48%, transparent 66%);
+  transform:translateX(-120%);transition:transform 1.1s ease;
+}
+/* coin orné, comme les autres cartes du site */
+.livre-cat::after{
+  content:'';position:absolute;top:6px;left:6px;width:14px;height:14px;pointer-events:none;
+  border:1px solid rgba(var(--teinte),.55);border-right:0;border-bottom:0;
+}
+.livre-cat:hover,.livre-cat:focus-within{
+  transform:translateY(-6px);
+  border-color:rgba(184,154,92,.75);
+  -webkit-backdrop-filter:blur(10px) saturate(130%);
+  backdrop-filter:blur(10px) saturate(130%);
+  background-color:rgba(255,251,236,.22);
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.7),
+    0 0 0 1px rgba(184,154,92,.25),
+    0 16px 34px rgba(90,74,48,.16),
+    0 0 26px rgba(var(--teinte),.18);
+}
+.livre-cat:hover::before{transform:translateX(120%);}
+
+/* teintes par collection */
+.livre-cat.c-jeunesse {--teinte:196,140,58;}   /* ambre doré */
+.livre-cat.c-amismots {--teinte:110,138,98;}   /* sauge-émeraude */
+.livre-cat.c-poesie   {--teinte:128,78,104;}   /* prune poudrée */
+.livre-cat.c-manifeste{--teinte:128,52,48;}    /* bordeaux d'encre */
+
+/* couverture */
+.livre-cat .couv{
+  position:relative;width:104px;aspect-ratio:2/3;border-radius:2px;overflow:hidden;
+  background:linear-gradient(160deg, rgba(var(--teinte),.30), rgba(var(--teinte),.10));
+  border:1px solid rgba(184,154,92,.45);
+  box-shadow:0 8px 18px rgba(58,50,32,.22), 0 0 0 4px rgba(255,250,232,.45);
+  transition:transform .45s cubic-bezier(.2,.7,.2,1);
+}
+.livre-cat:hover .couv{transform:rotate(-1.5deg) scale(1.03);}
+.livre-cat .couv img{width:100%;height:100%;object-fit:cover;display:block;}
+.livre-cat .couv[data-mono]::before{
+  content:attr(data-mono);position:absolute;inset:0;display:flex;align-items:center;justify-content:center;
+  font-family:'Pinyon Script','Cormorant Garamond',cursive;font-size:2.9rem;color:rgba(58,50,32,.62);
+}
+.livre-cat .couv[data-mono]::after{
+  content:'✦';position:absolute;bottom:8px;left:0;right:0;text-align:center;font-size:.7rem;color:#b89a5c;
+}
+
+/* texte */
+.livre-cat .texte{display:flex;flex-direction:column;min-height:100%;}
+.livre-cat .numero-romain{display:block;font-size:.64rem;letter-spacing:.3em;text-transform:uppercase;color:#8a6d2f;margin-bottom:3px;}
+.livre-cat .surtitre{display:block;font-style:italic;font-size:.9rem;line-height:1.35;color:rgb(var(--teinte));filter:brightness(.72);margin-bottom:8px;}
+.livre-cat h4{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.32rem;letter-spacing:.015em;line-height:1.2;color:#3a3220;margin:0 0 6px;}
+.livre-cat .auteur{display:block;font-style:italic;font-size:.96rem;color:#5a4a30;margin-bottom:12px;padding-bottom:10px;border-bottom:1px dashed rgba(184,154,92,.35);}
+.livre-cat .auteur::before{content:'— ';color:#b89a5c;font-style:normal;}
+.livre-cat p{font-size:.98rem;line-height:1.65;color:#3a3220;margin:0 0 14px;}
+.livre-cat .lien-livre{
+  margin-top:auto;align-self:flex-start;
+  font-style:italic;font-size:.95rem;color:#3a3220;
+  border-bottom:1px solid rgba(184,154,92,.55);padding-bottom:1px;
+  transition:color .3s, border-color .3s, letter-spacing .3s;
+}
+.livre-cat .lien-livre::after{content:' →';font-style:normal;display:inline-block;transition:transform .3s;}
+.livre-cat:hover .lien-livre{color:#8a6d2f;border-color:#b89a5c;}
+.livre-cat:hover .lien-livre::after{transform:translateX(4px);}
+/* toute la carte est cliquable, via le lien (accessible au clavier) */
+.livre-cat .lien-livre .etendu{position:absolute;inset:0;z-index:2;}
+.livre-cat .lien-livre:focus-visible{outline:2px solid #b89a5c;outline-offset:3px;}
+
+/* pastilles */
+.pastilles{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 10px;}
+.pastille{display:inline-block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;padding:3px 9px;border-radius:20px;border:1px solid rgba(184,154,92,.55);background:rgba(255,250,232,.5);color:#6a5326;}
+.pastille.nouveau{background:linear-gradient(135deg,#c9a45c,#a8823e);color:#fffaf0;border-color:transparent;box-shadow:0 2px 8px rgba(168,130,62,.35);}
+
+/* carte « à la une » : Les Vers magiques */
+.livre-cat.a-la-une{grid-column:1 / -1;grid-template-columns:170px 1fr;gap:34px;padding:34px 38px;border-color:rgba(184,154,92,.6);}
+.livre-cat.a-la-une .couv{width:170px;box-shadow:0 14px 30px rgba(58,50,32,.28),0 0 0 6px rgba(255,250,232,.5);}
+.livre-cat.a-la-une h4{font-size:clamp(1.6rem,3vw,2.1rem);}
+.livre-cat.a-la-une p{font-size:1.05rem;}
+.livre-cat.a-la-une .accroche-cat{font-family:'Pinyon Script','Cormorant Garamond',cursive;font-size:1.35rem;line-height:1.3;color:#7a5a2a;margin:0 0 12px;}
+
+@media(max-width:600px){
+  .catalogue{grid-template-columns:1fr;}
+  .livre-cat,.livre-cat.a-la-une{grid-template-columns:1fr;padding:26px 22px;}
+  .livre-cat .couv{width:120px;margin:0 auto;}
+  .livre-cat.a-la-une .couv{width:160px;}
+}
+@media(prefers-reduced-motion: reduce){
+  .livre-cat,.livre-cat .couv,.livre-cat::before,.livre-cat .lien-livre::after{transition:none;}
+  .livre-cat:hover,.livre-cat:focus-within{transform:none;}
+  .livre-cat:hover .couv{transform:none;}
+  .livre-cat:hover::before{transform:translateX(-120%);}
+}
+
+.livre-cat.c-recit{--teinte:72,98,126;}       /* ardoise bleue */
+
+/* sommaire des collections */
+.sommaire-cat{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:-8px auto 34px;}
+.sommaire-cat a{
+  --teinte:184,154,92;
+  font-style:italic;font-size:.98rem;color:#3a3220;padding:7px 16px;border-radius:30px;
+  border:1px solid rgba(184,154,92,.45);
+  background:linear-gradient(135deg, rgba(var(--teinte),.16), rgba(255,252,240,.45));
+  -webkit-backdrop-filter:blur(4px);backdrop-filter:blur(4px);
+  transition:transform .3s, border-color .3s, box-shadow .3s;
+}
+.sommaire-cat a.c-jeunesse{--teinte:196,140,58;} .sommaire-cat a.c-amismots{--teinte:110,138,98;}
+.sommaire-cat a.c-poesie{--teinte:128,78,104;} .sommaire-cat a.c-recit{--teinte:72,98,126;} .sommaire-cat a.c-manifeste{--teinte:128,52,48;}
+.sommaire-cat a:hover{transform:translateY(-2px);border-color:#b89a5c;box-shadow:0 6px 14px rgba(90,74,48,.12);}
+.sommaire-cat .compte{display:inline-block;min-width:1.5em;margin-left:4px;font-style:normal;font-size:.72rem;letter-spacing:.05em;color:#8a6d2f;}
+
+/* groupes de collections */
+.groupe-cat{margin:46px 0 0;scroll-margin-top:30px;}
+.groupe-entete{--teinte:184,154,92;text-align:center;margin:0 auto 24px;}
+.groupe-entete.c-jeunesse{--teinte:196,140,58;} .groupe-entete.c-amismots{--teinte:110,138,98;}
+.groupe-entete.c-poesie{--teinte:128,78,104;} .groupe-entete.c-recit{--teinte:72,98,126;} .groupe-entete.c-manifeste{--teinte:128,52,48;}
+.groupe-collection{display:block;font-size:.68rem;letter-spacing:.32em;text-transform:uppercase;color:#8a6d2f;margin-bottom:2px;}
+.groupe-titre{font-family:'Pinyon Script','Cormorant Garamond',cursive;font-weight:400;font-size:clamp(1.9rem,3.6vw,2.4rem);line-height:1.15;color:rgb(var(--teinte));filter:brightness(.78);margin:0;}
+.groupe-legende{display:flex;align-items:center;justify-content:center;gap:14px;font-style:italic;font-size:.98rem;color:#7a6a48;margin-top:4px;}
+.groupe-legende::before,.groupe-legende::after{content:'';width:54px;height:1px;background:linear-gradient(90deg,transparent,rgba(var(--teinte),.7),transparent);}
+.groupe-cat .catalogue{margin-bottom:10px;}
+
+/* === Accès rapide au catalogue === */
+.acces-catalogue{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:26px;}
+.btn-cta.btn-secondaire{background:transparent;font-size:.88rem;opacity:.85;}
+.btn-cta.btn-secondaire:hover{opacity:1;}
+.ancre-catalogue{scroll-margin-top:20px;height:0;}
+
+/* === Bloc CTA Manuscrit === */
+.cta-manuscrit{
+  margin:48px auto 36px;
+  max-width:760px;
+  padding:42px 48px;
+  background:linear-gradient(135deg, rgba(246,239,216,.85), rgba(241,234,212,.65));
+  border:1px solid rgba(184,154,92,.4);
+  border-radius:2px;
+  position:relative;
+  text-align:center;
+  box-shadow:0 6px 22px rgba(90,74,48,.10);
+}
+.cta-manuscrit::before{
+  content:'✦';
+  position:absolute;
+  top:-13px;
+  left:50%;
+  transform:translateX(-50%);
+  color:#b89a5c;
+  font-size:1rem;
+  background:#ece2c8;
+  padding:0 12px;
+  line-height:1;
+}
+.cta-manuscrit h3{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:500;
+  font-size:1.5rem;
+  letter-spacing:.02em;
+  color:#3a3220;
+  margin:0 0 14px;
+}
+.cta-manuscrit p{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:1.05rem;
+  line-height:1.65;
+  color:#5a4a30;
+  margin:0 0 26px;
+}
+.btn-cta{
+  display:inline-block;
+  font-family:'Cormorant Garamond',serif;
+  font-size:1rem;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:#3a3220;
+  padding:13px 32px;
+  border:1px solid rgba(184,154,92,.55);
+  background:rgba(184,154,92,.15);
+  border-radius:2px;
+  transition:color .3s, border-color .3s, background-color .3s, transform .3s;
+  text-decoration:none;
+}
+.btn-cta::after{content:' →';letter-spacing:0;}
+.btn-cta:hover{border-color:#b89a5c;background:rgba(184,154,92,.28);transform:translateY(-2px);}
+
+/* === Encadré manifeste librairies === */
+.encadre-manifeste{
+  margin:48px auto 36px;
+  max-width:760px;
+  padding:42px 48px;
+  background:linear-gradient(160deg, rgba(241,234,212,.78), rgba(246,239,216,.60));
+  border:1px solid rgba(184,154,92,.38);
+  border-radius:2px;
+  position:relative;
+  text-align:center;
+  box-shadow:0 6px 22px rgba(90,74,48,.09);
+}
+.encadre-manifeste::before{
+  content:'❦';
+  position:absolute;
+  top:-14px;
+  left:50%;
+  transform:translateX(-50%);
+  color:#b89a5c;
+  font-size:1.1rem;
+  background:#ece2c8;
+  padding:0 12px;
+  line-height:1;
+}
+.encadre-manifeste::after{content:'';position:absolute;bottom:6px;right:6px;width:18px;height:18px;border:1px solid rgba(184,154,92,.38);border-left:0;border-top:0;pointer-events:none;}
+.encadre-manifeste .encadre-surtitre{
+  display:block;
+  font-family:'Cormorant Garamond',serif;
+  font-size:.7rem;
+  letter-spacing:.32em;
+  text-transform:uppercase;
+  color:#8a6d2f;
+  margin-bottom:14px;
+}
+.encadre-manifeste h3{
+  font-family:'Cormorant Garamond',serif;
+  font-weight:500;
+  font-size:clamp(1.25rem,2.4vw,1.6rem);
+  letter-spacing:.02em;
+  color:#3a3220;
+  margin:0 0 18px;
+  line-height:1.25;
+}
+.encadre-manifeste p{
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:1.05rem;
+  line-height:1.75;
+  color:#5a4a30;
+  margin:0 0 28px;
+}
+.btn-manifeste{
+  display:inline-block;
+  font-family:'Cormorant Garamond',serif;
+  font-size:.95rem;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:#3a3220;
+  padding:12px 30px;
+  border:1px solid rgba(184,154,92,.55);
+  background:rgba(184,154,92,.12);
+  border-radius:2px;
+  transition:color .3s, border-color .3s, background-color .3s, transform .3s;
+  text-decoration:none;
+}
+.btn-manifeste::after{content:' →';letter-spacing:0;}
+.btn-manifeste:hover{border-color:#b89a5c;background:rgba(184,154,92,.26);transform:translateY(-2px);}
+@media(max-width:600px){.encadre-manifeste{padding:32px 22px;}}
+
+/* === Lien de retour discret === */
+.retour-discret{text-align:center;margin:32px auto 0;}
+.retour-discret a{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.98rem;color:#7a6a48;border-bottom:1px solid rgba(184,154,92,.3);padding-bottom:.1em;transition:color .3s, border-color .3s;}
+.retour-discret a::before{content:'← ';font-style:normal;}
+.retour-discret a:hover{color:#b89a5c;border-color:#b89a5c;}
+
+/* === PLAN DU SITE === */
+.plan-site{background:transparent;padding:48px 24px 36px;max-width:1080px;margin:0 auto;text-align:center;font-family:'Cormorant Garamond',Georgia,serif;color:#3a3220;border-top:1px solid rgba(184,154,92,.25);}
+.plan-site .filet-haut{display:flex;align-items:center;justify-content:center;gap:14px;margin:0 auto 28px;max-width:200px;}
+.plan-site .filet-haut::before,.plan-site .filet-haut::after{content:'';flex:1;height:1px;background:linear-gradient(90deg,transparent,rgba(184,154,92,.55),transparent);}
+.plan-site .filet-haut .etoile{color:#b89a5c;font-size:.85rem;line-height:1;}
+.plan-site-grille{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px 32px;text-align:left;margin-bottom:28px;}
+.plan-categorie h2{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:#5a4a30;margin:0 0 10px;padding-bottom:6px;border-bottom:1px solid rgba(184,154,92,.22);}
+.plan-categorie ul{list-style:none;margin:0;padding:0;}
+.plan-categorie li{font-size:.92rem;line-height:1.65;margin-bottom:2px;}
+.plan-categorie a{color:#3a3220;text-decoration:none;transition:color .3s;border-bottom:1px solid transparent;}
+.plan-categorie a:hover{color:#b89a5c;border-bottom-color:rgba(184,154,92,.4);}
+.plan-mentions{font-family:'Cormorant Garamond',serif;font-size:.78rem;letter-spacing:.16em;color:#7a6a48;text-transform:uppercase;margin:0;}
+.plan-mentions .etoile{color:#b89a5c;margin:0 .6em;}
+.plan-webmaster{
+  margin:14px auto 0;
+  max-width:340px;
+  padding-top:10px;
+  border-top:1px solid rgba(184,154,92,.18);
+  font-family:'Cormorant Garamond',serif;
+  font-style:italic;
+  font-size:.78rem;
+  letter-spacing:.08em;
+  color:#8a6d2f;
+  text-align:center;
+}
+.plan-webmaster a{color:inherit;border-bottom:1px solid rgba(184,154,92,.3);transition:color .3s, border-color .3s;}
+.plan-webmaster a:hover{color:#b89a5c;border-bottom-color:#b89a5c;}
+
+@media(max-width:560px){.plan-site{padding:32px 18px 24px;}.plan-site-grille{gap:18px;text-align:center;}.plan-categorie h2{text-align:center;}.plan-mentions{font-size:.7rem;letter-spacing:.12em;}}
+
+/* === Révélation au scroll === */
+.reveler{opacity:0;transform:translateY(18px);transition:opacity .9s ease, transform .9s ease;}
+.reveler.visible{opacity:1;transform:translateY(0);}
+@media(prefers-reduced-motion: reduce){.reveler{opacity:1;transform:none;transition:none;}}
+
+/* ============================================================
+   BILINGUE FR/EN — sans traduction automatique
+   ============================================================ */
+.t-en{display:none !important;}
+body.lang-en .t-fr{display:none !important;}
+body.lang-en span.t-en{display:inline !important;}
+body.lang-en p.t-en{display:block !important;}
+.entete-retour{gap:16px;}
+.toggle-langue{display:flex;gap:8px;align-items:center;}
+.toggle-langue button{
+  background:transparent;border:1px solid rgba(184,154,92,.4);padding:4px 10px;border-radius:2px;
+  cursor:pointer;font-family:'Cormorant Garamond',Georgia,serif;font-size:0.8rem;color:#5a4a30;
+  transition:all 0.3s;letter-spacing:.08em;text-transform:uppercase;
+}
+.toggle-langue button.active{background:#b89a5c;color:white;border-color:#b89a5c;}
+.toggle-langue button:hover{background:rgba(184,154,92,.1);}
+@media(max-width:760px){
+  .toggle-langue{gap:6px;}
+  .toggle-langue button{padding:3px 8px;font-size:0.7rem;}
+}
+</style>
+</head>
+
+<body>
+
+  <!-- HEADER COMMUN -->
+  <header class="entete-site" role="banner">
+    <div class="entete-logo">
+      <a href="index.html" aria-label="Retour à l'accueil de L'AMagie">
+        <img src="images/logo-amagie.png" alt="L'AMagie" onerror="this.style.display='none'"/>
+      </a>
+    </div>
+    <a href="index.html" class="entete-titre" aria-label="L'AMagie — Accueil">L&rsquo;AMagie</a>
+    <div class="entete-retour">
+      <div class="toggle-langue">
+        <button class="lang-btn active" data-lang="fr">FR</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+      </div>
+            <a href="index.html"><span><span class="t-fr">Retour à l&rsquo;accueil</span><span class="t-en">Back to home</span></span></a>
+    </div>
+  </header>
+
+  <!-- HÉROS DE PAGE -->
+  <section class="heros-page">
+    <nav class="fil-ariane" aria-label="Fil d'ariane">
+      <a href="index.html"><span class="t-fr">Accueil</span><span class="t-en">Home</span></a>
+      <span class="sep">·</span>
+      <span class="t-fr">Édition</span><span class="t-en">Publishing</span>
+    </nav>
+    <h1 class="titre-page"><span class="t-fr">Éditions</span><span class="t-en">Publishing</span></h1>
+
+    <figure class="illustration-titre reveler">
+      <img src="images/editions.jpeg"
+           alt="Vol d'oiseau au-dessus de l'horizon — illustration de Meichelus pour L'AMagie"
+           loading="eager"
+           decoding="async"
+           onerror="this.style.display='none'"/>
+      <figcaption><span class="t-fr">S&rsquo;élever, en silence, au-dessus de l&rsquo;horizon.</span><span class="t-en">To rise, in silence, above the horizon.</span></figcaption>
+    </figure>
+
+    <p class="sous-titre-page t-fr">Cinq collections qui accueillent des écritures variées — du récit de vie au roman, de la jeunesse à la poésie — réunies par une même exigence : un élan poétique et libre.</p>
+        <p class="sous-titre-page t-en">Five collections welcoming a wide range of writing — from life stories to novels, from children&rsquo;s books to poetry — united by the same standard: a free, poetic impulse.</p>
+    <div class="medaillon-titre" aria-hidden="true">✦</div>
+  </section>
+
+  <!-- CONTENU -->
+  <main class="contenu" role="main">
+
+    <!-- ============================================================
+         INTRODUCTION
+         ============================================================ -->
+    <article class="carte reveler">
+      <p class="t-fr">L&rsquo;AMagie publie des ouvrages organisés en collections thématiques, chacune avec son propre univers&nbsp;: récits de vie, romans noirs, poésie, jeunesse, hommages animaliers, voyages en imaginaire…</p>
+        <p class="t-en">L&rsquo;AMagie publishes books organised into themed collections, each with its own world: life stories, noir novels, poetry, children&rsquo;s books, tributes to animals, journeys into the imagination…</p>
+      <p class="t-fr">Découvrez-les, et choisissez celle qui vous parle.</p>
+        <p class="t-en">Discover them, and choose the one that speaks to you.</p>
+      <div class="acces-catalogue">
+        <a class="btn-cta" href="#catalogue"><span class="t-fr">Parcourir le catalogue</span><span class="t-en">Browse the catalogue</span></a>
+        <a class="btn-cta btn-secondaire" href="contact.html"><span class="t-fr">Proposer un manuscrit</span><span class="t-en">Submit a manuscript</span></a>
+      </div>
+    </article>
+
+    <!-- ============================================================
+         LES SIX COLLECTIONS
+         ============================================================ -->
+    <div class="section-titre reveler">
+      <h2><span class="t-fr">Nos collections</span><span class="t-en">Our collections</span></h2>
+      <span class="legende"><span class="t-fr">Cinq univers à explorer</span><span class="t-en">Five worlds to explore</span></span>
+    </div>
+
+    <div class="grille-collections reveler">
+
+      <article class="collection-carte" id="raconter-le-monde">
+        <span class="numero-romain">I</span>
+        <h3><span class="t-fr">Collection Raconter le monde</span><span class="t-en">&ldquo;Telling the World&rdquo; Collection (Raconter le monde)</span></h3>
+        <p class="t-fr">Récits &amp; témoignages — la mémoire vivante des voix singulières.</p>
+        <p class="t-en">Life stories &amp; testimonies — the living memory of singular voices.</p>
+        <a class="lien-action" href="collection-raconter-le-monde.html"><span class="t-fr">Découvrir</span><span class="t-en">Discover</span></a>
+      </article>
+
+      <article class="collection-carte" id="immersion">
+        <span class="numero-romain">II</span>
+        <h3><span class="t-fr">Collection Immersion</span><span class="t-en">Immersion Collection</span></h3>
+        <p class="t-fr">Romans, polars, thrillers — pour adultes en quête d&rsquo;ombre et de profondeur.</p>
+        <p class="t-en">Novels, crime fiction, thrillers — for adult readers in search of shadow and depth.</p>
+        <a class="lien-action" href="collection-immersion.html"><span class="t-fr">Découvrir</span><span class="t-en">Discover</span></a>
+      </article>
+
+      <article class="collection-carte" id="romans-jeunesse">
+        <span class="numero-romain">III</span>
+        <h3><span class="t-fr">Romans jeunesse : collection de La Terre à la Lune</span><span class="t-en">Young Adult Novels: &ldquo;From the Earth to the Moon&rdquo; Collection</span></h3>
+        <p class="t-fr">Aventures, courage, imaginaire et merveilleux — pour les lecteurs qui grandissent.</p>
+        <p class="t-en">Adventure, courage, imagination and wonder — for readers who are growing up.</p>
+        <a class="lien-action" href="collection-jeunesse.html"><span class="t-fr">Découvrir</span><span class="t-en">Discover</span></a>
+      </article>
+
+      <article class="collection-carte" id="amis-mots-coll">
+        <span class="numero-romain">V</span>
+        <h3><span class="t-fr">Collection Amis-Mots</span><span class="t-en">Friends-Words Collection (Amis-Mots)</span></h3>
+        <p class="t-fr">Là où les animaux deviennent les héros discrets de nos vies.</p>
+        <p class="t-en">Where animals become the quiet heroes of our lives.</p>
+        <a class="lien-action" href="amis-mots.html"><span class="t-fr">Découvrir</span><span class="t-en">Discover</span></a>
+      </article>
+
+      <article class="collection-carte" id="lune-a-la-plume">
+        <span class="numero-romain">VI</span>
+        <h3><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection (De la Lune à la Plume)</span></h3>
+        <p class="t-fr">Recueils poétiques — légers comme une plume, intenses comme la Lune.</p>
+        <p class="t-en">Poetry collections — light as a feather, intense as the Moon.</p>
+        <a class="lien-action" href="poesie.html"><span class="t-fr">Découvrir</span><span class="t-en">Discover</span></a>
+      </article>
+
+    </div>
+
+    <!-- ============================================================
+         CATALOGUE — TITRES PUBLIÉS (22 ouvrages)
+         Chaque carte est entièrement cliquable (lien « Découvrir l'ouvrage »).
+         Les liens mènent aux fiches existantes du site : ajuster les href si une page dédiée est créée.
+         ============================================================ -->
+    <div id="catalogue" class="ancre-catalogue" aria-hidden="true"></div>
+    <div class="section-titre reveler" id="manifestes">
+      <h2><span class="t-fr">Notre catalogue</span><span class="t-en">Our catalogue</span></h2>
+      <span class="legende"><span class="t-fr">22 titres publiés aux Éditions L&rsquo;AMagie</span><span class="t-en">22 titles published by Éditions L&rsquo;AMagie</span></span>
+    </div>
+
+    <nav class="sommaire-cat reveler" aria-label="Collections du catalogue">
+      <a href="#cat-jeunesse" class="c-jeunesse"><span class="t-fr">Romans jeunesse</span><span class="t-en">Young adult novels</span> <span class="compte">7</span></a>
+      <a href="#cat-amis-mots" class="c-amismots"><span class="t-fr">Amis-Mots</span><span class="t-en">Amis-Mots</span> <span class="compte">3</span></a>
+      <a href="#cat-poesie" class="c-poesie"><span class="t-fr">Poésie</span><span class="t-en">Poetry</span> <span class="compte">8</span></a>
+      <a href="#cat-raconter" class="c-recit"><span class="t-fr">Récits &amp; témoignages</span><span class="t-en">Life stories &amp; testimonies</span> <span class="compte">2</span></a>
+      <a href="#cat-immersion" class="c-manifeste"><span class="t-fr">Romans</span><span class="t-en">Novels</span> <span class="compte">1</span></a>
+    </nav>
+
+    <div class="catalogue reveler">
+      <!-- À LA UNE — LIEN : collection-jeunesse.html#les-vers-magiques -->
+      <article class="livre-cat c-jeunesse a-la-une">
+        <div class="couv"><img src="images/les-vers-magiques.jpg" alt="Couverture du roman Les Vers magiques" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','V');this.remove();"/></div>
+        <div class="texte">
+          <div class="pastilles">
+            <span class="pastille nouveau"><span class="t-fr">Nouveauté</span><span class="t-en">New</span></span>
+            <span class="pastille"><span class="t-fr">ePub disponible</span><span class="t-en">ePub available</span></span>
+            <span class="pastille"><span class="t-fr">Dès 9 ans</span><span class="t-en">Ages 9+</span></span>
+          </div>
+          <span class="numero-romain">I</span>
+          <span class="surtitre"><span class="t-fr">Collections De la Terre à la Lune · Amis-Mots</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; &amp; Friends-Words Collections</span></span>
+          <h4>Les Vers magiques</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus · 2026</span>
+          <p class="accroche-cat t-fr">Un roman où un alexandrin peut sauver une vie.</p>
+          <p class="accroche-cat t-en">A novel where an alexandrine can save a life.</p>
+          <p class="t-fr">Roman jeunesse — la veille de l&rsquo;opération de sa petite sœur, Nino part à la recherche de Truffe, leur beagle disparu, jusqu&rsquo;au monde d&rsquo;<em>Orionis</em>, où seuls des vers bien comptés tiennent tête au terrible Monsieur Onze. Réédition revue, enrichie et illustrée de <em>À la recherche de Truffe</em>.</p>
+          <p class="t-en">Young adult novel — on the eve of his little sister&rsquo;s operation, Nino sets out to find Truffe, their missing beagle, all the way to the world of <em>Orionis</em>, where only well-counted verses can stand up to the terrible Monsieur Onze. A revised, expanded and illustrated new edition of <em>À la recherche de Truffe</em>.</p>
+          <a class="lien-livre" href="collection-jeunesse.html#les-vers-magiques"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+    </div>
+
+    <section class="groupe-cat reveler" id="cat-jeunesse" aria-labelledby="cat-jeunesse-titre">
+      <header class="groupe-entete c-jeunesse">
+        <span class="groupe-collection"><span class="t-fr">Collection De la Terre à la Lune</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection</span></span>
+        <h3 class="groupe-titre" id="cat-jeunesse-titre"><span class="t-fr">Romans jeunesse</span><span class="t-en">Young adult novels</span></h3>
+        <span class="groupe-legende"><span class="t-fr">Aventures, énigmes et mystères</span><span class="t-en">Adventures, riddles and mysteries</span></span>
+      </header>
+      <div class="catalogue">
+      <article class="livre-cat c-jeunesse">
+        <div class="couv"><img src="images/serment-lionne.jpg" alt="Couverture de Le Serment de la lionne" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">II</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune · Valrêve, le refuge des animaux libres — Tome 1</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection · Valrêve, the refuge of free animals — Volume 1</span></span>
+          <h4>Le Serment de la lionne</h4>
+          <span class="auteur">Anouk Journo</span>
+          <p class="t-fr">Roman jeunesse — en Normandie, le refuge de Valrêve accueille des animaux sauvages rescapés. Izia et Jawau y découvrent que <em>certains animaux n&rsquo;ont pas oublié</em>…</p>
+          <p class="t-en">Young adult novel — in Normandy, the Valrêve refuge takes in rescued wild animals. There, Izia and Jawau discover that <em>some animals have not forgotten</em>…</p>
+          <a class="lien-livre" href="collection-jeunesse.html#serment-lionne"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-jeunesse">
+        <div class="couv"><img src="images/reve-sauvage.jpg" alt="Couverture de Le Rêve sauvage" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">III</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune · Valrêve, le refuge des animaux libres — Tome 2</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection · Valrêve, the refuge of free animals — Volume 2</span></span>
+          <h4>Le Rêve sauvage</h4>
+          <span class="auteur">Anouk Journo</span>
+          <p class="t-fr">Roman jeunesse — Gala la lionne, une légende templière et le rêve de liberté&nbsp;: le second et dernier tome de la saga de Valrêve.</p>
+          <p class="t-en">Young adult novel — Gala the lioness, a Templar legend and a dream of freedom: the second and final volume of the Valrêve saga.</p>
+          <a class="lien-livre" href="collection-jeunesse.html#reve-sauvage"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-jeunesse">
+        <div class="couv"><img src="images/%20bermudes.jpg" alt="Couverture de Le Mystère du Triangle des Bermudes" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">IV</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection</span></span>
+          <h4>Le Mystère du Triangle des Bermudes</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus</span>
+          <p class="t-fr">Roman jeunesse — Mattéo, 13&nbsp;ans, enquête sur <em>le mystère le plus célèbre des océans</em>… et sur un homme aux yeux étrangement lumineux.</p>
+          <p class="t-en">Young adult novel — 13-year-old Mattéo investigates <em>the most famous mystery of the oceans</em>… and a man with strangely glowing eyes.</p>
+          <a class="lien-livre" href="collection-jeunesse.html#bermudes"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-jeunesse">
+        <div class="couv"><img src="images/loch-ness.jpg" alt="Couverture de Le Mystère du Loch Ness" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">V</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection</span></span>
+          <h4>Le Mystère du Loch Ness</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus</span>
+          <p class="t-fr">Roman jeunesse — au cœur des Highlands, une enquête entre brume, légende et réalité, <em>là où chaque reflet porte un secret</em>.</p>
+          <p class="t-en">Young adult novel — deep in the Highlands, an investigation between mist, legend and reality, <em>where every reflection holds a secret</em>.</p>
+          <a class="lien-livre" href="collection-jeunesse.html#loch-ness"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-jeunesse">
+        <div class="couv"><img src="images/templiers.png" alt="Couverture de Le Mystère du Trésor des Templiers" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">VI</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection</span></span>
+          <h4>Le Mystère du Trésor des Templiers</h4>
+          <span class="auteur">Anouk Journo</span>
+          <p class="t-fr">Roman jeunesse — pierres anciennes, symboles oubliés et indices cryptés&nbsp;: <em>une aventure à la lueur des torches</em>.</p>
+          <p class="t-en">Young adult novel — ancient stones, forgotten symbols and coded clues: <em>an adventure by torchlight</em>.</p>
+          <a class="lien-livre" href="collection-jeunesse.html#templiers"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-jeunesse">
+        <div class="couv"><img src="images/strass-stress.png" alt="Couverture de Strass et Stress" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','S');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">VII</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection</span></span>
+          <h4>Strass et Stress</h4>
+          <span class="auteur">Anouk Journo</span>
+          <p class="t-fr">Roman jeunesse — Jade, 18&nbsp;ans, entre dans une école de stylisme à Londres&nbsp;: <em>la mode, oui, mais pas à n&rsquo;importe quel prix</em>.</p>
+          <p class="t-en">Young adult novel — 18-year-old Jade joins a fashion school in London: <em>fashion, yes, but not at any price</em>.</p>
+          <a class="lien-livre" href="collection-jeunesse.html#strass-stress"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-jeunesse">
+        <div class="couv"><img src="images/truffe.png" alt="Couverture de À la recherche de Truffe ou les alexandrins magiques" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono',' ');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">VIII</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Terre à la Lune</span><span class="t-en">&ldquo;From the Earth to the Moon&rdquo; Collection</span></span>
+          <h4>À la recherche de Truffe ou les alexandrins magiques</h4>
+          <span class="auteur">Anouk Journo</span>
+          <p class="t-fr">Roman jeunesse — une quête où <em>les alexandrins deviennent une arme magique</em>. Première édition, devenue <em>Les Vers magiques</em>.</p>
+          <p class="t-en">Young adult novel — a quest in which <em>alexandrines become a magic weapon</em>. First edition, now reborn as <em>Les Vers magiques</em>.</p>
+          <a class="lien-livre" href="collection-jeunesse.html#truffe"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="groupe-cat reveler" id="cat-amis-mots" aria-labelledby="cat-amis-mots-titre">
+      <header class="groupe-entete c-amismots">
+        <span class="groupe-collection"><span class="t-fr">Collection Amis-Mots</span><span class="t-en">Friends-Words Collection</span></span>
+        <h3 class="groupe-titre" id="cat-amis-mots-titre"><span class="t-fr">Amis-Mots</span><span class="t-en">Amis-Mots</span></h3>
+        <span class="groupe-legende"><span class="t-fr">Quand les animaux deviennent les héros de nos vies</span><span class="t-en">When animals become the heroes of our lives</span></span>
+      </header>
+      <div class="catalogue">
+      <article class="livre-cat c-amismots">
+        <div class="couv"><img src="images/chat-sans-nom.jpg" alt="Couverture de Le chat qui n’avait pas de nom" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','e');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">IX</span>
+          <span class="surtitre"><span class="t-fr">Collection Amis-Mots</span><span class="t-en">Friends-Words Collection</span></span>
+          <h4>Le chat qui n&rsquo;avait pas de nom</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus</span>
+          <p class="t-fr">Conte illustré — un grand chat noir, roi sans royaume, découvre qu&rsquo;<em>exister, c&rsquo;est être attendu quelque part</em>. D&rsquo;après une histoire vraie.</p>
+          <p class="t-en">Illustrated tale — a big black cat, a king without a kingdom, discovers that <em>to exist is to be expected somewhere</em>. Based on a true story.</p>
+          <a class="lien-livre" href="amis-mots.html#chat-qui-n-avait-pas-de-nom"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-amismots">
+        <div class="couv"><img src="images/The_Cat_Who_Had_No_Name.png" alt="Couverture de The Cat Who Had No Name" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','T');this.remove();"/></div>
+        <div class="texte">
+          <div class="pastilles"><span class="pastille"><span class="t-fr">Édition anglaise</span><span class="t-en">English edition</span></span></div>
+          <span class="numero-romain">X</span>
+          <span class="surtitre"><span class="t-fr">Collection Amis-Mots</span><span class="t-en">Friends-Words Collection</span></span>
+          <h4>The Cat Who Had No Name</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus</span>
+          <p class="t-fr">L&rsquo;édition anglaise du <em>Chat qui n&rsquo;avait pas de nom</em> — un conte tendre sur l&rsquo;adoption, le courage et l&rsquo;espoir.</p>
+          <p class="t-en">The English edition of <em>Le chat qui n&rsquo;avait pas de nom</em> — a tender tale of adoption, courage and hope.</p>
+          <a class="lien-livre" href="amis-mots.html#the-cat-who-had-no-name"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-amismots">
+        <div class="couv"><img src="images/Moustache.png" alt="Couverture de Moustache, le roi des coussins" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','M');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">XI</span>
+          <span class="surtitre"><span class="t-fr">Collection Amis-Mots</span><span class="t-en">Friends-Words Collection</span></span>
+          <h4>Moustache, le roi des coussins</h4>
+          <span class="auteur">Anouk Journo</span>
+          <p class="t-fr">Conte — un chat noir fier et espiègle, inspiré d&rsquo;une histoire vraie. Ce titre vit aujourd&rsquo;hui sous le nom <em>Le chat qui n&rsquo;avait pas de nom</em>.</p>
+          <p class="t-en">Tale — a proud, mischievous black cat, inspired by a true story. This title now lives on as <em>Le chat qui n&rsquo;avait pas de nom</em>.</p>
+          <a class="lien-livre" href="amis-mots.html#moustache"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="groupe-cat reveler" id="cat-poesie" aria-labelledby="cat-poesie-titre">
+      <header class="groupe-entete c-poesie">
+        <span class="groupe-collection"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
+        <h3 class="groupe-titre" id="cat-poesie-titre"><span class="t-fr">Poésie</span><span class="t-en">Poetry</span></h3>
+        <span class="groupe-legende"><span class="t-fr">Légers comme une plume, intenses comme la Lune</span><span class="t-en">Light as a feather, intense as the Moon</span></span>
+      </header>
+      <div class="catalogue">
+      <article class="livre-cat c-poesie">
+        <div class="couv"><img src="images/roseaux.jpg" alt="Couverture de Roseaux" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','R');this.remove();"/></div>
+        <div class="texte">
+          <div class="pastilles"><span class="pastille nouveau"><span class="t-fr">Nouveauté</span><span class="t-en">New</span></span></div>
+          <span class="numero-romain">XII</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume · Recueil n° 8</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection · Collection no. 8</span></span>
+          <h4>Roseaux</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus · 2026</span>
+          <p class="t-fr">Un souffle de toute vie traverse l&rsquo;arbre, le vent, la pierre et l&rsquo;oiseau&nbsp;: des poèmes qui font de <em>l&rsquo;attention un acte doux et radical</em>.</p>
+          <p class="t-en">A breath of all life runs through the tree, the wind, the stone and the bird: poems that make <em>attention a gentle, radical act</em>.</p>
+          <a class="lien-livre" href="poesie.html#roseaux"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-poesie">
+        <div class="couv"><img src="images/lucide.png" alt="Couverture de Lucide" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','u');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">XIII</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
+          <h4>Lucide</h4>
+          <span class="auteur">Meichelus &amp; Anouk Journo</span>
+          <p class="t-fr">Deux voix, deux façons d&rsquo;habiter le monde, et les illustrations graphite, encre et aquarelle de Meichelus. <em>Voir, peut-être, est déjà une manière de résister.</em></p>
+          <p class="t-en">Two voices, two ways of inhabiting the world, with Meichelus&rsquo;s graphite, ink and watercolour illustrations. <em>To see, perhaps, is already a way of resisting.</em></p>
+          <a class="lien-livre" href="poesie.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-poesie">
+        <div class="couv"><img src="images/abecedaire.jpg" alt="Couverture de Abécédaire des étoiles" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','A');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">XIV</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
+          <h4>Abécédaire des étoiles</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus</span>
+          <p class="t-fr">Né au pied de la Montagne Noire, un abécédaire poétique où <em>chaque lettre devient un point lumineux dans le ciel</em>, chaque poème accompagné d&rsquo;un dessin.</p>
+          <p class="t-en">Born at the foot of the Montagne Noire, a poetic alphabet in which <em>each letter becomes a point of light in the sky</em>, each poem paired with a drawing.</p>
+          <a class="lien-livre" href="poesie.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-poesie">
+        <div class="couv"><img src="images/hautpoul.png" alt="Couverture de Où est passé l’Ô d’Hautpoul" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','O');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">XV</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
+          <h4>Où est passé l&rsquo;Ô d&rsquo;Hautpoul</h4>
+          <span class="auteur">Anouk Journo</span>
+          <p class="t-fr">Les mystères d&rsquo;un lieu et d&rsquo;une voix perdue&nbsp;: un voyage poétique où <em>la quête elle-même devient source de beauté</em>.</p>
+          <p class="t-en">The mysteries of a place and a lost voice: a poetic journey in which <em>the quest itself becomes a source of beauty</em>.</p>
+          <a class="lien-livre" href="poesie.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-poesie">
+        <div class="couv"><img src="images/ozro.png" alt="Couverture de En quête d’Hozro" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','E');this.remove();"/></div>
+        <div class="texte">
+          <div class="pastilles"><span class="pastille"><span class="t-fr">Beau-livre</span><span class="t-en">Fine art book</span></span></div>
+          <span class="numero-romain">XVI</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
+          <h4>En quête d&rsquo;Hozro</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus · 2024</span>
+          <p class="t-fr">Vingt poèmes et vingt peintures&nbsp;: <em>une conversation intime entre la parole et l&rsquo;image</em>, vers un monde imaginaire.</p>
+          <p class="t-en">Twenty poems and twenty paintings: <em>an intimate conversation between word and image</em>, towards an imaginary world.</p>
+          <a class="lien-livre" href="poesie.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-poesie">
+        <div class="couv"><img src="images/lame-en-selle.png" alt="Couverture de L’Âme en selle / Riding Soul" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','Â');this.remove();"/></div>
+        <div class="texte">
+          <div class="pastilles"><span class="pastille"><span class="t-fr">Bilingue</span><span class="t-en">Bilingual</span></span></div>
+          <span class="numero-romain">XVII</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
+          <h4>L&rsquo;Âme en selle / Riding Soul</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus</span>
+          <p class="t-fr">Poésie en deux éditions, française et anglaise — <em>le galop, la liberté, l&rsquo;âme qui chevauche au-delà des frontières</em>.</p>
+          <p class="t-en">Poetry in two editions, French and English — <em>the gallop, freedom, the soul riding beyond borders</em>.</p>
+          <a class="lien-livre" href="poesie.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-poesie">
+        <div class="couv"><img src="images/Van_Life_Poetry.jpg" alt="Couverture de Van Life Poetry" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','V');this.remove();"/></div>
+        <div class="texte">
+          <div class="pastilles"><span class="pastille"><span class="t-fr">Édition anglaise</span><span class="t-en">English edition</span></span></div>
+          <span class="numero-romain">XVIII</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume · A Dog, a Cat and us</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection · A Dog, a Cat and us</span></span>
+          <h4>Van Life Poetry</h4>
+          <span class="auteur">Anouk Journo &amp; Meichelus</span>
+          <p class="t-fr">Poèmes et photographies en noir et blanc d&rsquo;une vie sur la route — <em>un souffle de simplicité, une étincelle d&rsquo;émerveillement</em>.</p>
+          <p class="t-en">Poems and black-and-white photographs of a life on the road — <em>a breath of simplicity, a spark of wonder</em>.</p>
+          <a class="lien-livre" href="collection-jeunesse.html#van-life-poetry"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-poesie">
+        <div class="couv"><img src="images/mots-en-aparte.jpg" alt="Couverture de Mots en aparté" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','M');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">XIX</span>
+          <span class="surtitre"><span class="t-fr">Collection De la Lune à la Plume</span><span class="t-en">&ldquo;From the Moon to the Quill&rdquo; Collection</span></span>
+          <h4>Mots en aparté</h4>
+          <span class="auteur">Michel Bonnin</span>
+          <p class="t-fr">Poésie et peinture dans un même souffle, nourries par la course et le rêve — l&rsquo;ouvrage singulier d&rsquo;<em>un poète, peintre… et champion</em>.</p>
+          <p class="t-en">Poetry and painting in a single breath, fed by running and dreaming — the singular book of <em>a poet, painter… and champion</em>.</p>
+          <a class="lien-livre" href="poesie.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="groupe-cat reveler" id="cat-raconter" aria-labelledby="cat-raconter-titre">
+      <header class="groupe-entete c-recit">
+        <span class="groupe-collection"><span class="t-fr">Collection Raconter le monde</span><span class="t-en">&ldquo;Telling the World&rdquo; Collection</span></span>
+        <h3 class="groupe-titre" id="cat-raconter-titre"><span class="t-fr">Récits &amp; témoignages</span><span class="t-en">Life stories &amp; testimonies</span></h3>
+        <span class="groupe-legende"><span class="t-fr">La mémoire vivante des voix singulières</span><span class="t-en">The living memory of singular voices</span></span>
+      </header>
+      <div class="catalogue">
+      <article class="livre-cat c-recit">
+        <div class="couv"><img src="images/la-baraka.jpg" alt="Couverture de La Baraka" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','a');this.remove();"/></div>
+        <div class="texte">
+          <div class="pastilles"><span class="pastille nouveau"><span class="t-fr">Nouveauté</span><span class="t-en">New</span></span></div>
+          <span class="numero-romain">XX</span>
+          <span class="surtitre"><span class="t-fr">Collection Raconter le monde</span><span class="t-en">&ldquo;Telling the World&rdquo; Collection</span></span>
+          <h4>La Baraka</h4>
+          <span class="auteur">Olivier Julien · 2026</span>
+          <p class="t-fr">Six années de combat contre la maladie, et de rencontres extraordinaires&nbsp;: un récit émouvant, plein de tendresse et d&rsquo;humour, <em>sur la maladie, et surtout sur la vie</em>.</p>
+          <p class="t-en">Six years of fighting illness, and of extraordinary encounters: a moving account, full of tenderness and humour, <em>about illness, and above all about life</em>.</p>
+          <a class="lien-livre" href="collection-raconter-le-monde.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      <article class="livre-cat c-recit">
+        <div class="couv"><img src="images/paroles-de-felinoises.jpeg" alt="Couverture de Paroles de Félinoises" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','P');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">XXI</span>
+          <span class="surtitre"><span class="t-fr">Collection Raconter le monde</span><span class="t-en">&ldquo;Telling the World&rdquo; Collection</span></span>
+          <h4>Paroles de Félinoises</h4>
+          <span class="auteur">Recueilli par Anouk Journo · ill. Meichelus</span>
+          <p class="t-fr">Une cinquantaine d&rsquo;entretiens qui donnent voix aux femmes de Félines-Minervois — <em>leurs parcours, leurs gestes, leurs silences</em>.</p>
+          <p class="t-en">Some fifty interviews giving a voice to the women of Félines-Minervois — <em>their paths, their gestures, their silences</em>.</p>
+          <a class="lien-livre" href="collection-raconter-le-monde.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <section class="groupe-cat reveler" id="cat-immersion" aria-labelledby="cat-immersion-titre">
+      <header class="groupe-entete c-manifeste">
+        <span class="groupe-collection"><span class="t-fr">Collection Immersion</span><span class="t-en">Immersion Collection</span></span>
+        <h3 class="groupe-titre" id="cat-immersion-titre"><span class="t-fr">Romans</span><span class="t-en">Novels</span></h3>
+        <span class="groupe-legende"><span class="t-fr">Là où la lumière côtoie l&rsquo;ombre</span><span class="t-en">Where light meets shadow</span></span>
+      </header>
+      <div class="catalogue">
+      <article class="livre-cat c-manifeste">
+        <div class="couv"><img src="images/mort-en-prison.png" alt="Couverture de Mort en prison" loading="lazy" decoding="async" onerror="this.parentNode.setAttribute('data-mono','M');this.remove();"/></div>
+        <div class="texte">
+          <span class="numero-romain">XXII</span>
+          <span class="surtitre"><span class="t-fr">Collection Immersion</span><span class="t-en">Immersion Collection</span></span>
+          <h4>Mort en prison</h4>
+          <span class="auteur">Jean-Pierre Montaron</span>
+          <p class="t-fr">Roman — un ancien enseignant en milieu carcéral accompagne de jeunes détenus vers le brevet&nbsp;; peu à peu, <em>quelque chose se dérègle</em>. Un récit sobre et profond.</p>
+          <p class="t-en">Novel — a former prison teacher guides young inmates towards their exams; little by little, <em>something comes undone</em>. A sober, profound story.</p>
+          <a class="lien-livre" href="collection-immersion.html"><span class="etendu" aria-hidden="true"></span><span class="t-fr">Découvrir l&rsquo;ouvrage</span><span class="t-en">Discover the book</span></a>
+        </div>
+      </article>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         CTA MANUSCRIT
+         ============================================================ -->
+    <div class="cta-manuscrit reveler">
+      <h3><span class="t-fr">Une voix qui cherche son livre&nbsp;?</span><span class="t-en">A voice in search of its book?</span></h3>
+      <p class="t-fr">Vous portez un texte qui vous tient à cœur&nbsp;? Confiez-le-nous. Notre comité de lecture étudiera votre manuscrit avec attention et bienveillance, et nous cheminerons ensemble vers la publication qui lui ressemble.</p>
+        <p class="t-en">Do you have a text close to your heart? Entrust it to us. Our reading committee will study your manuscript with care and kindness, and together we will find our way to the publication that suits it.</p>
+      <a class="btn-cta" href="contact.html"><span class="t-fr">Envoyer un manuscrit</span><span class="t-en">Submit a manuscript</span></a>
+    </div>
+
+    <!-- ============================================================
+         ENCADRÉ MANIFESTE LIBRAIRIES
+         ============================================================ -->
+    <aside class="encadre-manifeste reveler" aria-label="Notre engagement pour les librairies indépendantes">
+      <span class="encadre-surtitre"><span class="t-fr">Engagement</span><span class="t-en">Commitment</span></span>
+      <h3><span class="t-fr">Pourquoi L&rsquo;AMagie soutient les librairies indépendantes</span><span class="t-en">Why L&rsquo;AMagie supports independent bookshops</span></h3>
+      <p class="t-fr">À l&rsquo;heure où l&rsquo;on peut commander un livre en quelques clics et le recevoir dès le lendemain, certains pourraient penser que la librairie indépendante appartient à un autre temps. Pourtant, partout en France, des femmes et des hommes continuent chaque jour à faire vivre ces lieux précieux où les livres ne sont pas seulement vendus, mais partagés, conseillés et défendus.</p>
+        <p class="t-en">At a time when a book can be ordered in a few clicks and delivered the next day, some might think the independent bookshop belongs to another era. Yet all over France, women and men keep these precious places alive every day — places where books are not just sold, but shared, recommended and championed.</p>
+      <a href="engagements-librairies.html" class="btn-manifeste"><span class="t-fr">Lire notre manifeste de soutien complet</span><span class="t-en">Read our full statement of support</span></a>
+    </aside>
+
+    <!-- ============================================================
+         RETOUR DISCRET
+         ============================================================ -->
+    <div class="retour-discret reveler">
+      <a href="index.html"><span class="t-fr">Retour à l&rsquo;accueil</span><span class="t-en">Back to home</span></a>
+    </div>
+
+  </main>
+
+  <!-- PLAN DU SITE -->
+  <section class="plan-site" aria-label="Plan du site">
+    <div class="filet-haut" aria-hidden="true"><span class="etoile">✦</span></div>
+    <div class="plan-site-grille">
+      <div class="plan-categorie">
+        <h2><span class="t-fr">Qui sommes-nous&nbsp;?</span><span class="t-en">About Us</span></h2>
+        <ul>
+          <li><a href="qui-sommes-nous.html"><span class="t-fr">Qui sommes-nous</span><span class="t-en">About Us</span></a></li>
+          <li><a href="fonctionnement.html"><span class="t-fr">Fonctionnement de l&rsquo;association</span><span class="t-en">How the Association Works</span></a></li>
+          <li><a href="anouk-journo.html">Anouk Journo</a></li>
+          <li><a href="peintures.html">Meichelus</a></li>
+        </ul>
+      </div>
+      <div class="plan-categorie">
+        <h2><span class="t-fr">Ateliers &amp; Coaching</span><span class="t-en">Workshops &amp; Coaching</span></h2>
+        <ul>
+          <li><a href="ateliers.html"><span class="t-fr">Ateliers &amp; Coaching</span><span class="t-en">Workshops &amp; Coaching</span></a></li>
+          <li><a href="mots-pour-maux.html"><span class="t-fr">Écriture thérapeutique</span><span class="t-en">Therapeutic Writing</span></a></li>
+          <li><a href="mediation-animale.html"><span class="t-fr">Médiation animale</span><span class="t-en">Animal Mediation</span></a></li>
+          <li><a href="amis-mots.html"><span class="t-fr">Collection Amis-Mots</span><span class="t-en">Friends-Words Collection (Collection Amis-Mots)</span></a></li>
+        </ul>
+      </div>
+      <div class="plan-categorie">
+        <h2><span class="t-fr">Éditions</span><span class="t-en">Editions</span></h2>
+        <ul>
+          <li><a href="edition.html#catalogue"><span class="t-fr">Catalogue des éditions</span><span class="t-en">Publishing catalogue</span></a></li>
+          <li><a href="edition.html"><span class="t-fr">Manuscrits &amp; projets</span><span class="t-en">Manuscripts &amp; Projects</span></a></li>
+          <li><a href="edition.html#raconter-le-monde"><span class="t-fr">Collection Raconter le monde</span><span class="t-en">Collection: Telling the World (Raconter le monde)</span></a></li>
+          <li><a href="edition.html#immersion"><span class="t-fr">Collection Immersion</span><span class="t-en">Immersion Collection</span></a></li>
+          <li><a href="edition.html#manifestes"><span class="t-fr">Collection Manifestes</span><span class="t-en">Manifestos Collection</span></a></li>
+          <li><a href="edition.html#romans-jeunesse"><span class="t-fr">Romans jeunesse</span><span class="t-en">Young Adult Novels</span></a></li>
+          <li><a href="lire-partout.html"><span class="t-fr">Lire partout : numérique &amp; éditions en langue anglaise</span><span class="t-en">Read worldwide: ebooks &amp; English-language editions</span></a></li>
+        </ul>
+      </div>
+      <div class="plan-categorie">
+        <h2><span class="t-fr">Poésie &amp; Arts</span><span class="t-en">Poetry &amp; Arts</span></h2>
+        <ul>
+          <li><a href="poesie.html"><span class="t-fr">Poésie au jour le jour</span><span class="t-en">Poetry Day by Day</span></a></li>
+          <li><a href="peintures.html"><span class="t-fr">Peintures &amp; Dessins</span><span class="t-en">Paintings &amp; Drawings</span></a></li>
+          <li><a href="evenements.html"><span class="t-fr">Événements &amp; Presse</span><span class="t-en">Events &amp; Press</span></a></li>
+        </ul>
+      </div>
+      <div class="plan-categorie">
+        <h2><span class="t-fr">Liens utiles</span><span class="t-en">Useful Links</span></h2>
+        <ul>
+          <li><a href="boutique.html"><span class="t-fr">Boutique</span><span class="t-en">Shop</span></a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="youtube.html"><span class="t-fr">Chaîne Youtube</span><span class="t-en">Youtube Channel</span></a></li>
+          <li><a href="mentions-legales.html"><span class="t-fr">Mentions légales</span><span class="t-en">Legal Notice</span></a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="plan-mentions">© L&rsquo;AMagie <span class="etoile">✦</span> <span class="t-fr">Maison d&rsquo;édition indépendante</span><span class="t-en">Independent Publishing House</span> <span class="etoile">✦</span> Félines-Minervois</p>
+    <p class="plan-webmaster">© Webmaster Meichelus : <a href="mailto:meichelus@l-amagie.art">meichelus@l-amagie.art</a></p>
+  </section>
+
+  <script>
+  /* ===== Langue FR / EN (mémorisée pour tout le site) ===== */
+  function setLanguage(lang) {
+    document.body.classList.toggle('lang-en', lang === 'en');
+    document.documentElement.lang = lang;
+    document.querySelectorAll('.lang-btn').forEach(function(b){
+      b.classList.toggle('active', b.getAttribute('data-lang') === lang);
+    });
+    try { localStorage.setItem('l-amagie-lang', lang); } catch(e) {}
+    
+  }
+  document.querySelectorAll('.lang-btn').forEach(function(b){
+    b.addEventListener('click', function(){ setLanguage(this.getAttribute('data-lang')); });
+  });
+  (function(){
+    var l = 'fr';
+    try { l = localStorage.getItem('l-amagie-lang') || 'fr'; } catch(e) {}
+    setLanguage(l);
+  })();
+
+    if ('IntersectionObserver' in window) {
+      var obs = new IntersectionObserver(function(entries){
+        entries.forEach(function(e){
+          if (e.isIntersecting){
+            e.target.classList.add('visible');
+            obs.unobserve(e.target);
+          }
+        });
+      }, { threshold:.08, rootMargin:'0px 0px -50px 0px' });
+      document.querySelectorAll('.reveler').forEach(function(el){ obs.observe(el); });
+    } else {
+      document.querySelectorAll('.reveler').forEach(function(el){ el.classList.add('visible'); });
+    }
+  </script>
+
+</body>
+</html>

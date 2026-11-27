@@ -168,6 +168,9 @@ strong{font-weight:600;}
 @media(max-width:760px){.carte,.livre-detail{padding:32px 22px;}.titre-page{font-size:2.35rem;}.couvertures{gap:18px;}.plan-site{padding:32px 18px 24px;}.plan-site-grille{gap:18px;text-align:center;}.plan-categorie h2{text-align:center;}.plan-mentions{font-size:.7rem;letter-spacing:.12em;}}
 @media(prefers-reduced-motion: reduce){.reveler{opacity:1;transform:none;transition:none;}}
 .bientot{display:block;margin-top:10px;font-style:italic;color:#7a6a48;font-size:.95rem;}
+.bouton-inactif{opacity:.55;cursor:default;background:transparent;border-style:dashed;}
+.bouton-inactif::after{content:'';}
+.bouton-inactif:hover{transform:none;border-color:rgba(184,154,92,.55);background:transparent;}
 </style>
 </head>
 
@@ -212,6 +215,34 @@ strong{font-weight:600;}
       <h2>Les titres</h2>
       <span class="legende">Mystères, quêtes et aventures</span>
     </div>
+
+    <article class="livre-detail reveler" id="les-vers-magiques">
+      <div class="livre-haut">
+        <div class="couvertures">
+          <figure class="couverture-bloc couverture-premiere">
+            <img src="images/les-vers-magiques.jpg" alt="Couverture du roman Les Vers magiques, d'Anouk Journo et Meichelus" loading="lazy" decoding="async"/>
+            <figcaption class="couverture-legende">Première de couverture</figcaption>
+          </figure>
+        </div>
+        <div class="livre-texte">
+          <h3>Les Vers magiques</h3>
+          <span class="auteur">Anouk Journo &amp; Meichelus</span>
+          <p><strong>Nouveauté — un roman jeunesse dès 9 ans</strong></p>
+          <p>Demain, sa petite sœur sera opérée du cœur. Ce soir, leur chien a disparu. Nino, 11&nbsp;ans, ferait tout pour Lilla. Alors quand Truffe, le beagle qu&rsquo;elle aime tant, s&rsquo;évapore la veille de son opération, il part à sa recherche. Jusqu&rsquo;à la maison d&rsquo;Alberto, le voisin excentrique qui parle en vers… et jusqu&rsquo;au cœur d&rsquo;un tourbillon d&rsquo;abeilles.</p>
+          <p>De l&rsquo;autre côté s&rsquo;étend Orionis, un monde où les arbres bougent, où les araignées pleurent et où les chiens parlent. Mais là-bas rôdent aussi les créatures du Gloups et leur chef, le terrible Monsieur Onze, qui compte, compte sans fin… sans jamais réussir à dire «&nbsp;douze&nbsp;».</p>
+          <div class="resume-original">
+            <p class="accroche">Pour leur échapper, Nino n&rsquo;a qu&rsquo;une arme&nbsp;: les mots. À condition de les compter juste.</p>
+            <p>Un roman plein d&rsquo;émotion, d&rsquo;humour et de poésie, où un alexandrin peut sauver une vie.</p>
+          </div>
+          <p><em>Nouvelle édition revue, enrichie et illustrée de <a href="#truffe">«&nbsp;À la recherche de Truffe ou les alexandrins magiques&nbsp;»</a>.</em></p>
+          <div class="boutons-achat">
+            <a class="bouton" href="https://l-amagie.sumupstore.com/product/les-vers-magiques" target="_blank" rel="noopener noreferrer">Acheter l&rsquo;ePub — 8,49&nbsp;€</a>
+            <span class="bouton bouton-inactif" aria-disabled="true">Livre papier — bientôt disponible</span>
+          </div>
+          <span class="bientot">L&rsquo;ePub vous est envoyé par e-mail après votre paiement. Livre papier&nbsp;: 12&nbsp;€.</span>
+        </div>
+      </div>
+    </article>
 
     <article class="livre-detail reveler" id="serment-lionne">
       <div class="livre-haut">

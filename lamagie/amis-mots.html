@@ -471,6 +471,9 @@ padding:11px 24px;
 background:transparent;
 }
 .bouton-discret:hover{opacity:1;}
+.bouton-inactif{opacity:.55;cursor:default;background:transparent;border-style:dashed;}
+.bouton-inactif::after{content:'';}
+.bouton-inactif:hover{transform:none;border-color:rgba(184,154,92,.55);background:transparent;}
 
 .plan-site{
 background:transparent;
@@ -631,6 +634,45 @@ text-align:center;
 <span class="legende" data-lang="fr">Les livres de la collection</span>
 <span class="legende" data-lang="en">Books from the collection</span>
 </div>
+
+<article class="livre-detail reveler" id="les-vers-magiques">
+<div class="livre-haut">
+<div class="couvertures">
+<figure class="couverture-bloc couverture-premiere">
+<img src="images/les-vers-magiques.jpg" alt="Front cover of Les Vers magiques, by Anouk Journo and Meichelus" loading="lazy" decoding="async"/>
+<figcaption class="couverture-legende" data-lang="fr">Première de couverture</figcaption>
+<figcaption class="couverture-legende" data-lang="en">Front cover</figcaption>
+</figure>
+<figure class="couverture-bloc couverture-premiere">
+<img src="images/4Magique.jpg" alt="Back cover of Les Vers magiques" loading="lazy" decoding="async"/>
+<figcaption class="couverture-legende" data-lang="fr">Quatrième de couverture</figcaption>
+<figcaption class="couverture-legende" data-lang="en">Back cover</figcaption>
+</figure>
+</div>
+<div class="livre-texte">
+<h3>Les Vers magiques</h3>
+<span class="auteur">Anouk Journo &amp; Meichelus</span>
+<p data-lang="fr"><em>«&nbsp;Un roman où un alexandrin peut sauver une vie.&nbsp;»</em> Les Éditions L&rsquo;AMagie accueillent dans la Collection Amis-Mots un roman d&rsquo;aventure et de poésie porté par un beagle inoubliable&nbsp;: Truffe, inspiré de Pogo, le compagnon d&rsquo;Anouk et de Meichelus.</p>
+<p data-lang="en"><em>“A novel where an alexandrine can save a life.”</em> The Éditions L&rsquo;AMagie welcome into the Amis-Mots Collection a novel of adventure and poetry, led by an unforgettable beagle: Truffe, inspired by Pogo, Anouk and Meichelus&rsquo;s own companion.</p>
+<p data-lang="fr">Demain, sa petite sœur sera opérée du cœur. Ce soir, leur chien a disparu. Nino, 11&nbsp;ans, ferait tout pour Lilla. Alors quand Truffe s&rsquo;évapore la veille de l&rsquo;opération, il part à sa recherche, jusqu&rsquo;à la maison d&rsquo;Alberto, le voisin excentrique qui parle en vers… et jusqu&rsquo;au cœur d&rsquo;un tourbillon d&rsquo;abeilles.</p>
+<p data-lang="en">Tomorrow, his little sister will have heart surgery. Tonight, their dog has vanished. Eleven-year-old Nino would do anything for Lilla. So when Truffe disappears on the eve of the operation, he sets out to find him, all the way to the house of Alberto, the eccentric neighbour who speaks in verse… and into the heart of a whirlwind of bees.</p>
+<div class="resume-original">
+<p data-lang="fr">De l&rsquo;autre côté s&rsquo;étend Orionis, un monde où les arbres bougent, où les araignées pleurent et où les chiens parlent. Mais là-bas rôdent aussi les créatures du Gloups et leur chef, le terrible Monsieur Onze, qui compte sans fin… sans jamais réussir à dire «&nbsp;douze&nbsp;».</p>
+<p data-lang="en">On the other side lies Orionis, a world where trees move, spiders weep and dogs can talk. But the creatures of the Gloups prowl there too, led by the terrible Monsieur Onze, who counts and counts without end… yet never manages to say “twelve.”</p>
+<p class="accroche" data-lang="fr">Pour leur échapper, Nino n&rsquo;a qu&rsquo;une arme&nbsp;: les mots. À condition de les compter juste.</p>
+<p class="accroche" data-lang="en">To escape them, Nino has only one weapon: words. As long as he counts them right.</p>
+</div>
+<p class="disponibilite" data-lang="fr">✦ Version ePub disponible dès maintenant (8,49&nbsp;€), envoyée par e-mail après votre paiement. Livre papier (12&nbsp;€) bientôt disponible.</p>
+<p class="disponibilite" data-lang="en">✦ ePub edition available now (€8.49), sent by email once your payment is received. Paperback (€12) coming soon.</p>
+<div class="cta-double" style="justify-content:flex-start;">
+<a class="bouton" data-lang="fr" href="https://l-amagie.sumupstore.com/product/les-vers-magiques" target="_blank" rel="noopener noreferrer">Acheter l&rsquo;ePub</a>
+<a class="bouton" data-lang="en" href="https://l-amagie.sumupstore.com/product/les-vers-magiques" target="_blank" rel="noopener noreferrer">Buy the ePub</a>
+<span class="bouton bouton-inactif" data-lang="fr" aria-disabled="true">Livre papier — bientôt disponible</span>
+<span class="bouton bouton-inactif" data-lang="en" aria-disabled="true">Paperback — coming soon</span>
+</div>
+</div>
+</div>
+</article>
 
 <article class="livre-detail livre-annonce reveler" id="chat-qui-n-avait-pas-de-nom">
 <figure class="couverture-hero">

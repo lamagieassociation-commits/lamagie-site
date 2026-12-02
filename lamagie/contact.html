@@ -385,6 +385,22 @@ em{font-style:italic;color:#5a4a30;}
 
 @media(max-width:560px){.plan-site{padding:32px 18px 24px;}.plan-site-grille{gap:18px;text-align:center;}.plan-categorie h2{text-align:center;}.plan-mentions{font-size:.7rem;letter-spacing:.12em;}}
 
+/* === Soutien à une galerie === */
+.soutien-galerie{max-width:760px;margin:0 auto 36px;padding:36px 44px;background:rgba(246,239,216,.6);border:1px solid rgba(184,154,92,.25);border-radius:2px;position:relative;text-align:center;box-shadow:0 4px 14px rgba(90,74,48,.06);}
+.soutien-galerie::before,.soutien-galerie::after{content:'';position:absolute;width:18px;height:18px;border:1px solid rgba(184,154,92,.45);pointer-events:none;}
+.soutien-galerie::before{top:6px;left:6px;border-right:0;border-bottom:0;}
+.soutien-galerie::after{bottom:6px;right:6px;border-left:0;border-top:0;}
+.soutien-galerie h3{font-family:'Cormorant Garamond',serif;font-weight:500;font-size:1.3rem;letter-spacing:.02em;color:#3a3220;margin:0 0 12px;}
+.soutien-galerie p{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.02rem;line-height:1.7;color:#5a4a30;margin:0 0 22px;}
+.soutien-galerie .btn-soutien{display:inline-block;font-family:'Cormorant Garamond',serif;font-size:1rem;letter-spacing:.18em;text-transform:uppercase;color:#3a3220;padding:13px 32px;border:1px solid rgba(184,154,92,.55);background:rgba(184,154,92,.15);border-radius:2px;transition:border-color .3s, background-color .3s, transform .3s;}
+.soutien-galerie .btn-soutien::after{content:' →';letter-spacing:0;}
+.soutien-galerie .btn-soutien:hover{border-color:#b89a5c;background:rgba(184,154,92,.28);transform:translateY(-2px);}
+.soutien-medaillon{width:150px;height:150px;margin:0 auto 22px;border-radius:50%;overflow:hidden;border:2px solid rgba(184,154,92,.38);box-shadow:0 6px 18px rgba(90,74,48,.14),0 0 0 6px rgba(241,234,212,.72);}
+.soutien-medaillon img{width:100%;height:100%;object-fit:cover;display:block;}
+.soutien-galerie .soutien-contact{margin:18px 0 0;font-style:normal;font-size:.98rem;}
+.soutien-galerie .soutien-contact a{color:#3a3220;border-bottom:1px solid rgba(184,154,92,.4);}
+@media(max-width:600px){.soutien-galerie{padding:28px 22px;}}
+
 /* === Révélation au scroll === */
 .reveler{opacity:0;transform:translateY(18px);transition:opacity .9s ease, transform .9s ease;}
 .reveler.visible{opacity:1;transform:translateY(0);}
@@ -592,6 +608,25 @@ body.lang-en p.t-en{display:block !important;}
       </a>
 
     </div>
+
+    <!-- ============================================================
+         SOUTIEN — GALERIE LECOINDART (OLONZAC)
+         ============================================================ -->
+    <div class="section-titre reveler">
+      <h2><span class="t-fr">Soutenir</span><span class="t-en">Support</span></h2>
+      <span class="legende"><span class="t-fr">Une galerie d&rsquo;art à Olonzac</span><span class="t-en">An art gallery in Olonzac</span></span>
+    </div>
+
+    <article class="soutien-galerie reveler">
+      <a class="soutien-medaillon" href="https://lecoindart.wordpress.com/" target="_blank" rel="noopener" aria-label="Le Coin d'Art — galerie d'art contemporain, Olonzac">
+        <img src="images/galerie-coindart-medaillon.jpg" alt="Le Coin d&rsquo;Art, galerie d&rsquo;art contemporain à Olonzac" loading="lazy" decoding="async"/>
+      </a>
+      <h3>Le Coin d&rsquo;Art</h3>
+      <p class="t-fr">La galerie Le Coin d&rsquo;Art, à Olonzac, vous invite à découvrir et soutenir la création. Pour la soutenir, rendez-vous sur sa page.</p>
+      <p class="t-en">The Le Coin d&rsquo;Art gallery, in Olonzac, invites you to discover and support creative work. To support it, visit its page.</p>
+      <p class="soutien-contact"><span class="t-fr">Contact de la galerie&nbsp;:</span><span class="t-en">Gallery contact:</span> <a href="mailto:lecoindartgalerie@gmail.com">lecoindartgalerie@gmail.com</a></p>
+      <a class="btn-soutien" href="https://lecoindart.wordpress.com/" target="_blank" rel="noopener"><span class="t-fr">Soutenir la galerie</span><span class="t-en">Support the gallery</span></a>
+    </article>
 
   </main>
 

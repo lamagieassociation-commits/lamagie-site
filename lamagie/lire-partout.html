@@ -309,6 +309,17 @@ body.lang-en .t-en{display:inline;}
 .cadre-ecran{position:absolute;left:10%;top:16.6667%;width:80%;height:66.6667%;background:#000;}
 .cadre-ecran iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
 .cadre-video figcaption{margin-top:12px;text-align:center;font-style:italic;color:#5a4a30;font-size:.95rem;}
+
+/* === Bloc QR code (ePub) === */
+.bloc-qr{display:flex;align-items:center;gap:22px;margin:4px 0 18px;padding:18px 22px;
+background:rgba(241,234,212,.44);border:1px solid rgba(184,154,92,.4);border-radius:2px;
+box-shadow:0 3px 10px rgba(90,74,48,.05);text-align:left;}
+.bloc-qr a.qr-lien{flex:0 0 auto;display:block;line-height:0;}
+.bloc-qr img{width:128px;height:128px;background:#fff;padding:6px;border:1px solid rgba(184,154,92,.55);
+box-shadow:0 0 0 5px rgba(255,253,245,.7),0 6px 16px rgba(90,74,48,.14);image-rendering:pixelated;}
+.bloc-qr .qr-texte p{margin:0 0 .45rem !important;font-size:1rem;line-height:1.6;color:#3a3220;}
+.bloc-qr .qr-texte p:last-child{margin-bottom:0 !important;font-style:italic;color:#8a6d2f;}
+@media(max-width:600px){.bloc-qr{flex-direction:column;text-align:center;}.bloc-qr .qr-texte p{text-align:center !important;}}
 </style>
 </head>
 
@@ -542,6 +553,12 @@ const CATALOGUE = [
         appleImg: "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/36/aa/ef/36aaef13-df45-124f-4888-92439ffb9bc2/9791098117077.jpg/400x600bb.jpg",
         couvertureEn: "9791098117015",
         imgEn: "https://raw.githubusercontent.com/lamagieassociation-commits/lamagie-site/main/lamagie/images/The_Cat_Who_Had_No_Name.png",
+        qr: {
+          image: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAkQAAAJEAQAAAADfmwb3AAADY0lEQVR4Xu2dQY6jMBAAYbX35Af7/2fND8ILWNG4MRAyW9nhgJyqw4iAxdglZLVMu+nH7hyGX+fcp+s678TQE0NPDD0x9MTQE0NPDD0x9MS4oqdunHjq/y1OTzyma7epSZ47bvy44ujsE0NPDD0x9MQ431OduHNa7yd23en7e5nWK9nk/D79HPvE0BNDTww9Mc7z9Lv+wzJp3yICj+n60fXd7XgB/anxiX06b3TeiaEnhp4YemKc52k1j7+kzNnDPjrfcl6fvBNDTww9MfTEuKKn1/P4Lg6Pn9/N5FccnX1i6ImhJ4aeGOd5Ws3jRwso9Vy/WnDpuoPG5/XJOzH0xNATQ0+MK3sa4rVmIYYT7zTri831EJ8bm/WNufJT8HMcHUNPDD0x5nj8+F1mUq4O/Xz0orHGGXpi6ImhJ0bbnjJ/fJd3GAnjyzw+J5FPU/iSTr4+N+eZt+3J0TH0xNATQ0+M53h8uHfjkptS3m7exiXRcDpzmLmicYaeGHpi6InRtqdVPF4i7tgHFOF5buWMo/Jnc3XTpG1Pjo6hJ4aeGHpiZL5KhNi5BSji8XGOwvMoeMo7rIG6xiE+mQw9MfTEaNvTZn281lJJSvWVrK+yq7RSr7o+jmn7eXJ0DD0x9AQ5qpO1q45VFlzq4kocZRWtPNI4Q08MPTH0xGjb0z7i3uWm7Gb5dQ3EffpK254cHUNPDD0x9MQ43Jc/TkkrWVVlqnCYC+d1fbw0cX38bXwyGXpi6InRtqfNvvz5ZeeSYxgvNrPe4e4VZ1yIc5lo3rYnR8fQE0NPDD0xNvnjOWfXmlglcyWC8mATmW92dmqcoSeGnhh6YnyCp3VxleC+7N2MSit/Sk55GCs1V5L8+QmezkBPDD0x9MRo21Ouq9SvR9Q08Vg5qTF67uI8KmhrnSxM28+To2PoiaEnxspTCcqXJZRVxF2/8JalDp8jc40z9MTQE0NPjM/1NPT9OH5Nf5ZPvc3krv246rrKe3zu8/QeemLoidG2p8O8wzWxrlI/0lnXX+aExJrc0rYnR8fQE0NPDD0x/vE9oEpNNOyWKXyDxhl6YuiJoSdG2542dbI21ITxdZp4pphH8VrzDv+Dtp8nR8fQE0NPjP77TwFxBo0z9MTQE0NPDD0x9MTQE0NPDD0x2vb0F633aGYfr3BGAAAAAElFTkSuQmCC",
+          url: "https://payhip.com/b/Z9Mdr",
+          fr: ["Découvrez Le chat qui n’avait pas de nom, paru aux éditions L’AMagie, désormais disponible en version numérique.", "Scannez le QR code pour accéder à l’ouvrage depuis votre smartphone ou votre tablette.", "Une histoire à découvrir, à offrir et à partager…"],
+          en: ["Discover The Cat Who Had No Name, published by Éditions L’AMagie, now available as an ebook.", "Scan the QR code to get the French ebook on your smartphone or tablet.", "A story to discover, to give and to share…"]
+        },
         editions: [
           { format: "broche", langue: "fr", isbn: "9791098117039",
             liens: { librairies: "https://www.librairiesindependantes.com/product/9791098117039/" } },
@@ -588,6 +605,12 @@ const CATALOGUE = [
           en: "Revised, expanded and illustrated new edition of À la recherche de Truffe ou les alexandrins magiques (Tapage, 2024)."
         },
         image: "images/les-vers-magiques.jpg",
+        qr: {
+          image: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAkQAAAJEAQAAAADfmwb3AAADXElEQVR4Xu2d0W6jMBAA8ene0///u/uD8gWcWOysA/Q0uaRSZWYeSEvdCI+QtVp2TVmm9zD/es/3TNPkNzH0xNATQ08MPTH0xNATQ08MPTF+oqdpWTlc/60/V4fc4vN88LJ8/sTZeU0MPTH0xNAT4/2e2iJ9WKljRZ9LWZbPaSrlY73A08Hvv6bX8ZoYemLoiaEnxrd4KhuxUgctKI9zcYjFPDgM/p5repFv8fQiXhNDTww9Ma7qaVn+lJKhePzUr/J7rurpWfTE0BNDT4yresocyi48/4KrenoWPTH0xNATY2xPv1PC7mnnMs0f27lyH5NDjo9Gx/bk7Bh6YuiJoSfIP+pVIj9+dtgRjz2tV4F4ZzL0xNATY2xPWzx+jK7Xc3PZDmtqvP36xWC7dzBj30/OjqEnhp4gfXF4K0apZMH4F+Xk/TjjcYh3JkNPDD0xxvbU4vEIu28ncfmcdYj3uD3OxX904fnYnpwdQ08MPTH0BDlv1mwB+C57XuvHd381P/4M3pkMPTH0xLiGpywO31ble89PtHIGkXXJJTzaO8taYr5xDU+voyeGnhh6YoztqYvHdzr6hftYtJLUNn3z45Cx7ydnx9ATQ0+QzJxk033mWvq6wzUXvgXqsVlWxu1btK5xhp4YemLoiTG2p64PKKiNP7e+dCUj9dI9Cm3POUsdPLYnZ8fQE0NPDD0xmqesLIyE+J96iC+pW2RFFB559FK3P8x0uflxjHcmQ08MPTHG9tTF4xFs18NZN/5DBWIdFw1CG2N7cnYMPTH0xNATo+vnjAU5Dy1fsu6vcvtsm6y0hEvuudLQOENPDD0x9MS4gqeaLEla80/NocQOtg/bkQfxgLPtZXsFT+9ATww9MfTEGNtTy6s8PNiswfa2q0pd0utOK8f9VcyrPMfY95OzY+iJoSfGQ348yBU9sinRqx+J86BVqRzROENPDD0x9MTQU/9SoG2pv7d3du8I0hNDTww9MfTEGNvTvn48yX1rly4ezxLzPWN7cnYMPTH0xNATo/PUb6PSwu74zDe81ZbPuX/s2dA4Q08MPTH0xBjbU4vHj3nvSIhnKJ5veKs581Y63ioQx/bk7Bh6YuiJoSdGOXsV0P8wa5yhJ4aeGHpi6ImhJ4aeGHpi6Ikxtqe/DiWJavrGwK4AAAAASUVORK5CYII=",
+          url: "https://payhip.com/b/QyiW9",
+          fr: ["Découvrez Les Vers magiques, paru aux éditions L’AMagie, désormais disponible en version numérique.", "Scannez le QR code pour accéder à l’ouvrage depuis votre smartphone ou votre tablette.", "Une aventure à découvrir, à offrir et à partager…"],
+          en: ["Discover Les Vers magiques, published by Éditions L’AMagie, now available as an ebook.", "Scan the QR code to get the book on your smartphone or tablet.", "An adventure to discover, to give and to share…"]
+        },
         editions: [
           { format: "ebook", langue: "fr", isbn: "9782489653038",
             liens: { payhip: "https://payhip.com/b/QyiW9", apple: "https://books.apple.com/fr/book/les-vers-magiques/id6839842442" } },
@@ -753,6 +776,19 @@ function render(lang){
       txt.appendChild(el('p', 'resume', o.resume[lang]));
       if (o.note) txt.appendChild(el('p', 'note', o.note[lang]));
       if (o.tele) txt.appendChild(televiseur(lang));
+      if (o.qr) {
+        const bq = el('div', 'bloc-qr');
+        const aq = el('a', 'qr-lien');
+        aq.href = o.qr.url; aq.target = '_blank'; aq.rel = 'noopener';
+        const iq = document.createElement('img');
+        iq.src = o.qr.image; iq.width = 128; iq.height = 128; iq.loading = 'lazy';
+        iq.alt = lang === 'en' ? `QR code to the ${titre} ebook` : `QR code vers l’ePub ${titre}`;
+        aq.appendChild(iq); bq.appendChild(aq);
+        const tq = el('div', 'qr-texte');
+        o.qr[lang].forEach(p => tq.appendChild(el('p', null, p)));
+        bq.appendChild(tq);
+        txt.appendChild(bq);
+      }
 
       const ul = el('ul', 'editions');
       o.editions.forEach(ed => {

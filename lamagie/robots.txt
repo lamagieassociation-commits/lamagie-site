@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /modele/
 
-Sitemap: https://anoukjourno.fr/sitemap.xml
+Sitemap: https://www.l-amagie.art/sitemap.xml

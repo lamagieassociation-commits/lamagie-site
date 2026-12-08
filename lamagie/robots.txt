@@ -3,3 +3,4 @@ Allow: /
 Disallow: /modele/
 
 Sitemap: https://www.l-amagie.art/sitemap.xml
+Sitemap: https://www.l-amagie.art/sitemap-galerie.xml

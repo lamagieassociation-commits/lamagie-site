@@ -531,7 +531,7 @@ body.lang-en p.t-en{display:block !important;}
       <span class="legende"><span class="t-fr">Adressez-nous un message</span><span class="t-en">Send us a message</span></span>
     </div>
 
-    <form class="formulaire-contact reveler" action="https://formspree.io/f/myeezzbn" method="POST">
+    <form id="formulaire" class="formulaire-contact reveler" action="https://formspree.io/f/myeezzbn" method="POST">
 
       <div class="champ-formulaire">
         <label for="nom"><span class="t-fr">Votre nom</span><span class="t-en">Your name</span></label>
@@ -707,7 +707,20 @@ body.lang-en p.t-en{display:block !important;}
   (function(){
     var l = 'fr';
     try { l = localStorage.getItem('l-amagie-lang') || 'fr'; } catch(e) {}
+    try { var q = new URLSearchParams(location.search).get('lang'); if (q === 'fr' || q === 'en') l = q; } catch(e) {}
     setLanguage(l);
+  })();
+  /* ===== Demande depuis la galerie : objet et message pré-remplis ===== */
+  (function(){
+    var p; try { p = new URLSearchParams(location.search); } catch(e) { return; }
+    var objet = document.getElementById('objet'), msg = document.getElementById('message');
+    var o = p.get('objet');
+    if (o && objet) for (var i = 0; i < objet.options.length; i++) if (objet.options[i].value === o) objet.value = o;
+    var w = (p.get('oeuvre') || '').slice(0, 120);
+    if (msg && !msg.value && o === 'peintures') {
+      var en = document.body.classList.contains('lang-en');
+      msg.value = w ? (en ? 'Acquisition enquiry: ' : 'Demande d\u2019acquisition : ') + w + '\n\n' : (en ? 'Acquisition enquiry\n\n' : 'Demande d\u2019acquisition\n\n');
+    }
   })();
 
     if ('IntersectionObserver' in window) {

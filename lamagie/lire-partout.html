@@ -6,7 +6,6 @@
 <meta name="google" content="notranslate"/>
 <meta http-equiv="Content-Language" content="fr"/>
 <title>Lire partout — L'AMagie</title>
-<link rel="canonical" href="https://www.l-amagie.art/lire-partout"/>
 <meta name="description" content="Les livres des éditions L'AMagie en numérique et en langue anglaise : poésie, albums et romans d'Anouk Journo et Meichelus, disponibles en France et outre-Atlantique."/>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -238,7 +237,6 @@ body.lang-en .t-en{display:inline;}
 }
 .btn:hover{background:#b89a5c;color:#fff;}
 .bientot{font-size:.9rem;font-style:italic;color:#8a7a58;}
-.pastille-nouveau{display:inline-block;margin-bottom:8px;font-size:.66rem;letter-spacing:.22em;text-transform:uppercase;padding:3px 11px;border-radius:20px;background:linear-gradient(135deg,#c9a45c,#a8823e);color:#fffaf0;box-shadow:0 2px 8px rgba(168,130,62,.35);}
 
 .pied-intro{max-width:760px;margin:40px auto 0;text-align:center;color:#5a4a30;}
 .pied-intro a{border-bottom:1px solid rgba(184,154,92,.6);}
@@ -310,17 +308,6 @@ body.lang-en .t-en{display:inline;}
 .cadre-ecran{position:absolute;left:10%;top:16.6667%;width:80%;height:66.6667%;background:#000;}
 .cadre-ecran iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
 .cadre-video figcaption{margin-top:12px;text-align:center;font-style:italic;color:#5a4a30;font-size:.95rem;}
-
-/* === Bloc QR code (ePub) === */
-.bloc-qr{display:flex;align-items:center;gap:22px;margin:4px 0 18px;padding:18px 22px;
-background:rgba(241,234,212,.44);border:1px solid rgba(184,154,92,.4);border-radius:2px;
-box-shadow:0 3px 10px rgba(90,74,48,.05);text-align:left;}
-.bloc-qr a.qr-lien{flex:0 0 auto;display:block;line-height:0;}
-.bloc-qr img{width:128px;height:128px;background:#fff;padding:6px;border:1px solid rgba(184,154,92,.55);
-box-shadow:0 0 0 5px rgba(255,253,245,.7),0 6px 16px rgba(90,74,48,.14);image-rendering:pixelated;}
-.bloc-qr .qr-texte p{margin:0 0 .45rem !important;font-size:1rem;line-height:1.6;color:#3a3220;}
-.bloc-qr .qr-texte p:last-child{margin-bottom:0 !important;font-style:italic;color:#8a6d2f;}
-@media(max-width:600px){.bloc-qr{flex-direction:column;text-align:center;}.bloc-qr .qr-texte p{text-align:center !important;}}
 </style>
 </head>
 
@@ -329,26 +316,26 @@ box-shadow:0 0 0 5px rgba(255,253,245,.7),0 6px 16px rgba(90,74,48,.14);image-re
   <!-- HEADER CONSTANT — identique aux autres pages -->
   <header class="entete-site" role="banner">
     <div class="entete-logo">
-      <a href="/" aria-label="Retour à l'accueil de L'AMagie">
+      <a href="index.html" aria-label="Retour à l'accueil de L'AMagie">
         <img src="images/logo-amagie.png" alt="Monogramme L'AMagie" onerror="this.style.display='none'"/>
       </a>
     </div>
-    <a href="/" class="entete-titre" aria-label="L'AMagie — Accueil">L&rsquo;AMagie</a>
+    <a href="index.html" class="entete-titre" aria-label="L'AMagie — Accueil">L&rsquo;AMagie</a>
     <div class="entete-retour">
       <div class="toggle-langue">
         <button class="lang-btn active" data-lang="fr">FR</button>
         <button class="lang-btn" data-lang="en">EN</button>
       </div>
-      <a href="/"><span class="libelle"><span class="t-fr">Retour à l&rsquo;accueil</span><span class="t-en">Back to home</span></span></a>
+      <a href="index.html"><span class="libelle"><span class="t-fr">Retour à l&rsquo;accueil</span><span class="t-en">Back to home</span></span></a>
     </div>
   </header>
 
   <!-- HÉROS DE PAGE -->
   <section class="heros-page">
     <nav class="fil-ariane" aria-label="Fil d'ariane">
-      <a href="/"><span class="t-fr">Accueil</span><span class="t-en">Home</span></a>
+      <a href="index.html"><span class="t-fr">Accueil</span><span class="t-en">Home</span></a>
       <span class="sep">·</span>
-      <a href="/edition"><span class="t-fr">Éditions</span><span class="t-en">Editions</span></a>
+      <a href="edition.html"><span class="t-fr">Éditions</span><span class="t-en">Editions</span></a>
       <span class="sep">·</span>
       <span class="t-fr">Lire partout</span><span class="t-en">Read worldwide</span>
     </nav>
@@ -392,8 +379,8 @@ box-shadow:0 0 0 5px rgba(255,253,245,.7),0 6px 16px rgba(90,74,48,.14);image-re
     <div id="catalogue"></div>
 
     <p class="pied-intro">
-      <span class="t-fr">Nos éditions papier en français se commandent aussi dans votre librairie ou depuis notre <a href="/boutique">boutique</a>.</span>
-      <span class="t-en">Our French print editions can also be ordered from your local bookshop or from our <a href="/boutique">shop</a>.</span>
+      <span class="t-fr">Nos éditions papier en français se commandent aussi dans votre librairie ou depuis notre <a href="boutique.html">boutique</a>.</span>
+      <span class="t-en">Our French print editions can also be ordered from your local bookshop or from our <a href="boutique.html">shop</a>.</span>
     </p>
 
   </main>
@@ -407,51 +394,51 @@ box-shadow:0 0 0 5px rgba(255,253,245,.7),0 6px 16px rgba(90,74,48,.14);image-re
       <div class="plan-categorie">
         <h2><span class="t-fr">Qui sommes-nous&nbsp;?</span><span class="t-en">About Us</span></h2>
         <ul>
-          <li><a href="/qui-sommes-nous"><span class="t-fr">Qui sommes-nous</span><span class="t-en">About Us</span></a></li>
-          <li><a href="/fonctionnement"><span class="t-fr">Fonctionnement de l&rsquo;association</span><span class="t-en">How the Association Works</span></a></li>
-          <li><a href="/anouk-journo">Anouk Journo</a></li>
+          <li><a href="qui-sommes-nous.html"><span class="t-fr">Qui sommes-nous</span><span class="t-en">About Us</span></a></li>
+          <li><a href="fonctionnement.html"><span class="t-fr">Fonctionnement de l&rsquo;association</span><span class="t-en">How the Association Works</span></a></li>
+          <li><a href="anouk-journo.html">Anouk Journo</a></li>
         </ul>
       </div>
 
       <div class="plan-categorie">
         <h2><span class="t-fr">Ateliers &amp; Coaching</span><span class="t-en">Workshops &amp; Coaching</span></h2>
         <ul>
-          <li><a href="/ateliers"><span class="t-fr">Ateliers &amp; Coaching</span><span class="t-en">Workshops &amp; Coaching</span></a></li>
-          <li><a href="/mots-pour-maux"><span class="t-fr">Écriture thérapeutique</span><span class="t-en">Therapeutic Writing</span></a></li>
-          <li><a href="/mediation-animale"><span class="t-fr">Médiation animale</span><span class="t-en">Animal Mediation</span></a></li>
-          <li><a href="/amis-mots"><span class="t-fr">Collection Amis-Mots</span><span class="t-en">Friends-Words Collection (Collection Amis-Mots)</span></a></li>
+          <li><a href="ateliers.html"><span class="t-fr">Ateliers &amp; Coaching</span><span class="t-en">Workshops &amp; Coaching</span></a></li>
+          <li><a href="mots-pour-maux.html"><span class="t-fr">Écriture thérapeutique</span><span class="t-en">Therapeutic Writing</span></a></li>
+          <li><a href="mediation-animale.html"><span class="t-fr">Médiation animale</span><span class="t-en">Animal Mediation</span></a></li>
+          <li><a href="amis-mots.html"><span class="t-fr">Collection Amis-Mots</span><span class="t-en">Friends-Words Collection (Collection Amis-Mots)</span></a></li>
         </ul>
       </div>
 
       <div class="plan-categorie">
         <h2><span class="t-fr">Éditions</span><span class="t-en">Editions</span></h2>
         <ul>
-          <li><a href="/edition"><span class="t-fr">Manuscrits &amp; projets</span><span class="t-en">Manuscripts &amp; Projects</span></a></li>
-          <li><a href="/edition#raconter-le-monde"><span class="t-fr">Collection Raconter le monde</span><span class="t-en">Collection: Telling the World (Raconter le monde)</span></a></li>
-          <li><a href="/edition#immersion"><span class="t-fr">Collection Immersion</span><span class="t-en">Immersion Collection</span></a></li>
-          <li><a href="/edition#manifestes"><span class="t-fr">Collection Manifestes</span><span class="t-en">Manifestos Collection</span></a></li>
-          <li><a href="/edition#romans-jeunesse"><span class="t-fr">Romans jeunesse</span><span class="t-en">Young Adult Novels</span></a></li>
-          <li><a href="/lire-partout"><span class="t-fr">Lire partout : numérique &amp; éditions en langue anglaise</span><span class="t-en">Read worldwide: ebooks &amp; English-language editions</span></a></li>
+          <li><a href="edition.html"><span class="t-fr">Manuscrits &amp; projets</span><span class="t-en">Manuscripts &amp; Projects</span></a></li>
+          <li><a href="edition.html#raconter-le-monde"><span class="t-fr">Collection Raconter le monde</span><span class="t-en">Collection: Telling the World (Raconter le monde)</span></a></li>
+          <li><a href="edition.html#immersion"><span class="t-fr">Collection Immersion</span><span class="t-en">Immersion Collection</span></a></li>
+          <li><a href="edition.html#manifestes"><span class="t-fr">Collection Manifestes</span><span class="t-en">Manifestos Collection</span></a></li>
+          <li><a href="edition.html#romans-jeunesse"><span class="t-fr">Romans jeunesse</span><span class="t-en">Young Adult Novels</span></a></li>
+          <li><a href="lire-partout.html"><span class="t-fr">Lire partout : numérique &amp; éditions en langue anglaise</span><span class="t-en">Read worldwide: ebooks &amp; English-language editions</span></a></li>
         </ul>
       </div>
 
       <div class="plan-categorie">
         <h2><span class="t-fr">Poésie &amp; Arts</span><span class="t-en">Poetry &amp; Arts</span></h2>
         <ul>
-          <li><a href="/poesie"><span class="t-fr">Poésie au jour le jour</span><span class="t-en">Poetry Day by Day</span></a></li>
-          <li><a href="/peintures"><span class="t-fr">Peintures &amp; Dessins</span><span class="t-en">Paintings &amp; Drawings</span></a></li>
-          <li><a href="/evenements"><span class="t-fr">Événements &amp; Presse</span><span class="t-en">Events &amp; Press</span></a></li>
+          <li><a href="poesie.html"><span class="t-fr">Poésie au jour le jour</span><span class="t-en">Poetry Day by Day</span></a></li>
+          <li><a href="peintures.html"><span class="t-fr">Peintures &amp; Dessins</span><span class="t-en">Paintings &amp; Drawings</span></a></li>
+          <li><a href="evenements.html"><span class="t-fr">Événements &amp; Presse</span><span class="t-en">Events &amp; Press</span></a></li>
         </ul>
       </div>
 
       <div class="plan-categorie">
         <h2><span class="t-fr">Liens utiles</span><span class="t-en">Useful Links</span></h2>
         <ul>
-          <li><a href="/boutique"><span class="t-fr">Boutique</span><span class="t-en">Shop</span></a></li>
-          <li><a href="/faq">FAQ</a></li>
-          <li><a href="/contact">Contact</a></li>
-          <li><a href="/youtube"><span class="t-fr">Chaîne Youtube</span><span class="t-en">Youtube Channel</span></a></li>
-          <li><a href="/mentions-legales"><span class="t-fr">Mentions légales</span><span class="t-en">Legal Notice</span></a></li>
+          <li><a href="boutique.html"><span class="t-fr">Boutique</span><span class="t-en">Shop</span></a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="youtube.html"><span class="t-fr">Chaîne Youtube</span><span class="t-en">Youtube Channel</span></a></li>
+          <li><a href="mentions-legales.html"><span class="t-fr">Mentions légales</span><span class="t-en">Legal Notice</span></a></li>
         </ul>
       </div>
 
@@ -480,7 +467,6 @@ const CATALOGUE = [
 
       {
         titre: { fr: "Roseaux", en: "Roseaux" },
-        nouveaute: true,
         auteurs: { fr: "Anouk Journo & Meichelus", en: "Anouk Journo & Meichelus" },
         resume: {
           fr: "Recueil n° 8 de la collection De la Lune à la Plume. Un souffle de toute vie traverse l'arbre, le vent, la pierre et l'oiseau : des poèmes qui refusent un monde plat et font de l'attention un acte doux et radical.",
@@ -490,8 +476,8 @@ const CATALOGUE = [
         editions: [
           { format: "broche", langue: "fr", isbn: "9782489653014",
             liens: { librairies: "https://www.librairiesindependantes.com/product/9782489653014/" } },
-          { format: "ebook", langue: "fr", isbn: "9782489653007",
-            liens: { payhip: "https://payhip.com/b/cR5ot", apple: "https://books.apple.com/fr/book/roseaux/id6829564502" } }
+          { format: "ebook", langue: "fr",
+            liens: { apple: "https://books.apple.com/fr/book/roseaux/id6829564502" } }
         ]
       },
       {
@@ -507,7 +493,7 @@ const CATALOGUE = [
           { format: "broche", langue: "en", titre: "Van Life Poetry: a Dog, a Cat and Us", isbn: "9791098117008",
             liens: { bookshop: "https://bookshop.org/search?keywords=9791098117008" } },
           { format: "ebook", langue: "en", isbn: "9791098117053",
-            liens: { apple: "https://books.apple.com/fr/book/van-life-poetry/id6818923737" } }
+            liens: { apple: "https://books.apple.com/fr/book/van-life-poetry/id6818923737", payhip: "https://payhip.com/b/KXJ0a" } }
         ]
       },
       {
@@ -521,7 +507,7 @@ const CATALOGUE = [
         tele: true,
         editions: [
           { format: "broche", langue: "fr", isbn: "9791098116988", liens: { boutique: "boutique.html" } },
-          { format: "ebook", langue: "fr", isbn: "9791098117060", liens: { payhip: "https://payhip.com/b/2cTf9", apple: "https://books.apple.com/fr/book/lucide/id6821196269" } }
+          { format: "ebook", langue: "fr", isbn: "9791098117060", liens: { payhip: "https://payhip.com/b/2cTf9" } }
         ]
       },
       {
@@ -554,22 +540,16 @@ const CATALOGUE = [
         appleImg: "https://is1-ssl.mzstatic.com/image/thumb/Publication221/v4/36/aa/ef/36aaef13-df45-124f-4888-92439ffb9bc2/9791098117077.jpg/400x600bb.jpg",
         couvertureEn: "9791098117015",
         imgEn: "https://raw.githubusercontent.com/lamagieassociation-commits/lamagie-site/main/lamagie/images/The_Cat_Who_Had_No_Name.png",
-        qr: {
-          image: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAkQAAAJEAQAAAADfmwb3AAADY0lEQVR4Xu2dQY6jMBAAYbX35Af7/2fND8ILWNG4MRAyW9nhgJyqw4iAxdglZLVMu+nH7hyGX+fcp+s678TQE0NPDD0x9MTQE0NPDD0x9MS4oqdunHjq/y1OTzyma7epSZ47bvy44ujsE0NPDD0x9MQ431OduHNa7yd23en7e5nWK9nk/D79HPvE0BNDTww9Mc7z9Lv+wzJp3yICj+n60fXd7XgB/anxiX06b3TeiaEnhp4YemKc52k1j7+kzNnDPjrfcl6fvBNDTww9MfTEuKKn1/P4Lg6Pn9/N5FccnX1i6ImhJ4aeGOd5Ws3jRwso9Vy/WnDpuoPG5/XJOzH0xNATQ0+MK3sa4rVmIYYT7zTri831EJ8bm/WNufJT8HMcHUNPDD0x5nj8+F1mUq4O/Xz0orHGGXpi6ImhJ0bbnjJ/fJd3GAnjyzw+J5FPU/iSTr4+N+eZt+3J0TH0xNATQ0+M53h8uHfjkptS3m7exiXRcDpzmLmicYaeGHpi6InRtqdVPF4i7tgHFOF5buWMo/Jnc3XTpG1Pjo6hJ4aeGHpiZL5KhNi5BSji8XGOwvMoeMo7rIG6xiE+mQw9MfTEaNvTZn281lJJSvWVrK+yq7RSr7o+jmn7eXJ0DD0x9AQ5qpO1q45VFlzq4kocZRWtPNI4Q08MPTH0xGjb0z7i3uWm7Gb5dQ3EffpK254cHUNPDD0x9MQ43Jc/TkkrWVVlqnCYC+d1fbw0cX38bXwyGXpi6InRtqfNvvz5ZeeSYxgvNrPe4e4VZ1yIc5lo3rYnR8fQE0NPDD0xNvnjOWfXmlglcyWC8mATmW92dmqcoSeGnhh6YnyCp3VxleC+7N2MSit/Sk55GCs1V5L8+QmezkBPDD0x9MRo21Ouq9SvR9Q08Vg5qTF67uI8KmhrnSxM28+To2PoiaEnxspTCcqXJZRVxF2/8JalDp8jc40z9MTQE0NPjM/1NPT9OH5Nf5ZPvc3krv246rrKe3zu8/QeemLoidG2p8O8wzWxrlI/0lnXX+aExJrc0rYnR8fQE0NPDD0x/vE9oEpNNOyWKXyDxhl6YuiJoSdG2542dbI21ITxdZp4pphH8VrzDv+Dtp8nR8fQE0NPjP77TwFxBo0z9MTQE0NPDD0x9MTQE0NPDD0x2vb0F633aGYfr3BGAAAAAElFTkSuQmCC",
-          url: "https://payhip.com/b/Z9Mdr",
-          fr: ["Découvrez Le chat qui n’avait pas de nom, paru aux éditions L’AMagie, désormais disponible en version numérique.", "Scannez le QR code pour accéder à l’ouvrage depuis votre smartphone ou votre tablette.", "Une histoire à découvrir, à offrir et à partager…"],
-          en: ["Discover The Cat Who Had No Name, published by Éditions L’AMagie, now available as an ebook.", "Scan the QR code to get the French ebook on your smartphone or tablet.", "A story to discover, to give and to share…"]
-        },
         editions: [
           { format: "broche", langue: "fr", isbn: "9791098117039",
             liens: { librairies: "https://www.librairiesindependantes.com/product/9791098117039/" } },
           { format: "ebook", langue: "fr", titre: "Le chat qui n'avait pas de nom", isbn: "9791098117077",
-            liens: { payhip: "https://payhip.com/b/Z9Mdr", apple: "https://books.apple.com/fr/book/le-chat-qui-navait-pas-de-nom/id6818930557" } },
+            liens: { apple: "https://books.apple.com/fr/book/le-chat-qui-navait-pas-de-nom/id6818930557" } },
           { format: "broche", langue: "en", titre: "The Cat Who Had No Name", isbn: "9791098117015",
             vignette: "images/livres/9791098117015.jpg", vignetteSecours: "https://raw.githubusercontent.com/lamagieassociation-commits/lamagie-site/main/lamagie/images/The_Cat_Who_Had_No_Name.png",
             liens: { bookshop: "https://bookshop.org/search?keywords=9791098117015" } },
           { format: "ebook", langue: "en", titre: "The Cat Who Had No Name", isbn: "9791098117022",
-            liens: { payhip: "https://payhip.com/b/hYSp3", apple: "" } }
+            liens: { apple: "" } }
         ]
       },
       {
@@ -593,32 +573,6 @@ const CATALOGUE = [
   {
     rubrique: "romans",
     oeuvres: [
-      {
-        titre: { fr: "Les Vers magiques", en: "Les Vers magiques" },
-        nouveaute: true,
-        auteurs: { fr: "Anouk Journo · illustrations de Meichelus", en: "Anouk Journo · illustrated by Meichelus" },
-        resume: {
-          fr: "Demain, sa petite sœur sera opérée du cœur. Ce soir, leur chien a disparu. Nino, 11 ans, part à la recherche de Truffe jusqu'à Orionis, un monde où les arbres bougent et où les chiens parlent. Pour échapper au terrible Monsieur Onze, il n'a qu'une arme : les mots, à condition de les compter juste. Un roman plein d'émotion, d'humour et de poésie, dès 9 ans.",
-          en: "Tomorrow, his little sister will have heart surgery. Tonight, their dog has vanished. Eleven-year-old Nino sets out to find Truffe, all the way to Orionis, a world where trees move and dogs can talk. To escape the terrible Monsieur Onze, he has only one weapon: words, as long as he counts them right. A novel full of feeling, humour and poetry, for ages 9 and up. In French."
-        },
-        note: {
-          fr: "Réédition revue, enrichie et illustrée de À la recherche de Truffe ou les alexandrins magiques (Tapage, 2024).",
-          en: "Revised, expanded and illustrated new edition of À la recherche de Truffe ou les alexandrins magiques (Tapage, 2024)."
-        },
-        image: "images/les-vers-magiques.jpg",
-        qr: {
-          image: "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAkQAAAJEAQAAAADfmwb3AAADXElEQVR4Xu2d0W6jMBAA8ene0///u/uD8gWcWOysA/Q0uaRSZWYeSEvdCI+QtVp2TVmm9zD/es/3TNPkNzH0xNATQ08MPTH0xNATQ08MPTF+oqdpWTlc/60/V4fc4vN88LJ8/sTZeU0MPTH0xNAT4/2e2iJ9WKljRZ9LWZbPaSrlY73A08Hvv6bX8ZoYemLoiaEnxrd4KhuxUgctKI9zcYjFPDgM/p5repFv8fQiXhNDTww9Ma7qaVn+lJKhePzUr/J7rurpWfTE0BNDT4yresocyi48/4KrenoWPTH0xNATY2xPv1PC7mnnMs0f27lyH5NDjo9Gx/bk7Bh6YuiJoSfIP+pVIj9+dtgRjz2tV4F4ZzL0xNATY2xPWzx+jK7Xc3PZDmtqvP36xWC7dzBj30/OjqEnhp4gfXF4K0apZMH4F+Xk/TjjcYh3JkNPDD0xxvbU4vEIu28ncfmcdYj3uD3OxX904fnYnpwdQ08MPTH0BDlv1mwB+C57XuvHd381P/4M3pkMPTH0xLiGpywO31ble89PtHIGkXXJJTzaO8taYr5xDU+voyeGnhh6YoztqYvHdzr6hftYtJLUNn3z45Cx7ydnx9ATQ0+QzJxk033mWvq6wzUXvgXqsVlWxu1btK5xhp4YemLoiTG2p64PKKiNP7e+dCUj9dI9Cm3POUsdPLYnZ8fQE0NPDD0xmqesLIyE+J96iC+pW2RFFB559FK3P8x0uflxjHcmQ08MPTHG9tTF4xFs18NZN/5DBWIdFw1CG2N7cnYMPTH0xNATo+vnjAU5Dy1fsu6vcvtsm6y0hEvuudLQOENPDD0x9MS4gqeaLEla80/NocQOtg/bkQfxgLPtZXsFT+9ATww9MfTEGNtTy6s8PNiswfa2q0pd0utOK8f9VcyrPMfY95OzY+iJoSfGQ348yBU9sinRqx+J86BVqRzROENPDD0x9MTQU/9SoG2pv7d3du8I0hNDTww9MfTEGNvTvn48yX1rly4ezxLzPWN7cnYMPTH0xNATo/PUb6PSwu74zDe81ZbPuX/s2dA4Q08MPTH0xBjbU4vHj3nvSIhnKJ5veKs581Y63ioQx/bk7Bh6YuiJoSdGOXsV0P8wa5yhJ4aeGHpi6ImhJ4aeGHpi6Ikxtqe/DiWJavrGwK4AAAAASUVORK5CYII=",
-          url: "https://payhip.com/b/QyiW9",
-          fr: ["Découvrez Les Vers magiques, paru aux éditions L’AMagie, désormais disponible en version numérique.", "Scannez le QR code pour accéder à l’ouvrage depuis votre smartphone ou votre tablette.", "Une aventure à découvrir, à offrir et à partager…"],
-          en: ["Discover Les Vers magiques, published by Éditions L’AMagie, now available as an ebook.", "Scan the QR code to get the book on your smartphone or tablet.", "An adventure to discover, to give and to share…"]
-        },
-        editions: [
-          { format: "ebook", langue: "fr", isbn: "9782489653038",
-            liens: { payhip: "https://payhip.com/b/QyiW9", apple: "https://books.apple.com/fr/book/les-vers-magiques/id6839842442" } },
-          { format: "broche", langue: "fr", isbn: "9782489653021",
-            liens: { librairies: "https://www.librairiesindependantes.com/product/9782489653021/" } }
-        ]
-      },
       {
         titre: { fr: "Le serment de la lionne", en: "Le serment de la lionne" },
         serie: { fr: "Le refuge des animaux libres — tome 1", en: "Le refuge des animaux libres — book 1" },
@@ -679,9 +633,8 @@ const TEXTES = {
     formats: { ebook: "Livre numérique", broche: "Livre broché" },
     langues: { fr: "en français", en: "en anglais" },
     premiere: "première version",
-    boutiques: { apple: "Apple Books", bookshop: "Bookshop.org", bookshopEn: "Bookshop.org (en anglais)", librairies: "Librairies indépendantes", boutique: "Notre boutique", vivlio: "Vivlio", payhip: "Acheter l’ePub · téléchargement immédiat" },
-    bientot: "Bientôt disponible",
-    nouveaute: "Nouveauté"
+    boutiques: { apple: "Apple Books", payhip: "Télécharger l’epub", bookshop: "Bookshop.org", bookshopEn: "Bookshop.org (en anglais)", librairies: "Librairies indépendantes", boutique: "Notre boutique", vivlio: "Vivlio" },
+    bientot: "Bientôt disponible"
   },
   en: {
     titreDoc: "Read worldwide",
@@ -689,9 +642,8 @@ const TEXTES = {
     formats: { ebook: "Ebook", broche: "Paperback" },
     langues: { fr: "in French", en: "in English" },
     premiere: "first version",
-    boutiques: { apple: "Apple Books", bookshop: "Bookshop.org", bookshopEn: "Bookshop.org (English)", librairies: "Independent bookshops", boutique: "Our shop", vivlio: "Vivlio", payhip: "Buy the ePub · instant download" },
-    bientot: "Coming soon",
-    nouveaute: "New"
+    boutiques: { apple: "Apple Books", payhip: "Download the epub", bookshop: "Bookshop.org", bookshopEn: "Bookshop.org (English)", librairies: "Independent bookshops", boutique: "Our shop", vivlio: "Vivlio" },
+    bientot: "Coming soon"
   }
 };
 
@@ -770,26 +722,12 @@ function render(lang){
       art.appendChild(couverture(o, lang, titre));
 
       const txt = el('div');
-      if (o.nouveaute) txt.appendChild(el('span', 'pastille-nouveau', T.nouveaute));
       txt.appendChild(el('h3', null, titre));
       const aut = o.serie ? `${o.serie[lang]} · ${o.auteurs[lang]}` : o.auteurs[lang];
       txt.appendChild(el('p', 'auteurs', aut));
       txt.appendChild(el('p', 'resume', o.resume[lang]));
       if (o.note) txt.appendChild(el('p', 'note', o.note[lang]));
       if (o.tele) txt.appendChild(televiseur(lang));
-      if (o.qr) {
-        const bq = el('div', 'bloc-qr');
-        const aq = el('a', 'qr-lien');
-        aq.href = o.qr.url; aq.target = '_blank'; aq.rel = 'noopener';
-        const iq = document.createElement('img');
-        iq.src = o.qr.image; iq.width = 128; iq.height = 128; iq.loading = 'lazy';
-        iq.alt = lang === 'en' ? `QR code to the ${titre} ebook` : `QR code vers l’ePub ${titre}`;
-        aq.appendChild(iq); bq.appendChild(aq);
-        const tq = el('div', 'qr-texte');
-        o.qr[lang].forEach(p => tq.appendChild(el('p', null, p)));
-        bq.appendChild(tq);
-        txt.appendChild(bq);
-      }
 
       const ul = el('ul', 'editions');
       o.editions.forEach(ed => {

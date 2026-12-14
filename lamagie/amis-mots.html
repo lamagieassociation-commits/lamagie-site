@@ -6,6 +6,7 @@
 <meta name="google" content="notranslate"/>
 <meta http-equiv="Content-Language" content="fr"/>
 <title>Collection Amis-Mots — L'AMagie</title>
+<link rel="canonical" href="https://www.l-amagie.art/amis-mots"/>
 <meta name="description" content="Collection Amis-Mots de L'AMagie — contes pour enfants et romans animaliers où les animaux deviennent les héros discrets de nos vies."/>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -471,6 +472,9 @@ padding:11px 24px;
 background:transparent;
 }
 .bouton-discret:hover{opacity:1;}
+.bouton-inactif{opacity:.55;cursor:default;background:transparent;border-style:dashed;}
+.bouton-inactif::after{content:'';}
+.bouton-inactif:hover{transform:none;border-color:rgba(184,154,92,.55);background:transparent;}
 
 .plan-site{
 background:transparent;
@@ -570,6 +574,19 @@ text-align:center;
 @media(prefers-reduced-motion:reduce){
 .reveler{opacity:1;transform:none;transition:none;}
 }
+
+/* === Bloc QR code (ePub) === */
+.bloc-qr-large{grid-column:1/-1;justify-self:center;width:100%;max-width:660px;margin:34px auto 4px;}
+.bloc-qr .qr-texte p.qr-accroche{font-style:italic;color:#8a6d2f;margin-bottom:0 !important;}
+.bloc-qr{display:flex;align-items:center;gap:22px;margin:26px 0 8px;padding:18px 22px;
+background:rgba(241,234,212,.44);border:1px solid rgba(184,154,92,.4);border-radius:2px;
+box-shadow:0 3px 10px rgba(90,74,48,.05);text-align:left;}
+.bloc-qr a.qr-lien{flex:0 0 auto;display:block;line-height:0;}
+.bloc-qr img{width:128px;height:128px;background:#fff;padding:6px;border:1px solid rgba(184,154,92,.55);
+box-shadow:0 0 0 5px rgba(255,253,245,.7),0 6px 16px rgba(90,74,48,.14);image-rendering:pixelated;}
+.bloc-qr .qr-texte p{margin:0 0 .45rem !important;font-size:1rem;line-height:1.6;color:#3a3220;}
+.bloc-qr .qr-texte p:last-child{margin-bottom:0 !important;font-style:italic;color:#8a6d2f;}
+@media(max-width:600px){.bloc-qr{flex-direction:column;text-align:center;}.bloc-qr .qr-texte p{text-align:center !important;}}
 </style>
 </head>
 
@@ -577,25 +594,25 @@ text-align:center;
 
 <header class="entete-site" role="banner">
 <div class="entete-logo">
-<a href="index.html" aria-label="Retour à l'accueil de L'AMagie"><img src="images/logo-amagie.png" alt="L'AMagie" onerror="this.style.display='none'"/></a>
+<a href="/" aria-label="Retour à l'accueil de L'AMagie"><img src="images/logo-amagie.png" alt="L'AMagie" onerror="this.style.display='none'"/></a>
 </div>
-<a href="index.html" class="entete-titre" aria-label="L'AMagie — Accueil">L&rsquo;AMagie</a>
+<a href="/" class="entete-titre" aria-label="L'AMagie — Accueil">L&rsquo;AMagie</a>
 <div class="entete-retour">
 <div class="toggle-langue">
 <button class="lang-btn active" data-lang="fr">FR</button>
 <button class="lang-btn" data-lang="en">EN</button>
 </div>
-<a href="index.html"><span data-lang="fr">Accueil</span><span data-lang="en">Home</span></a>
+<a href="/"><span data-lang="fr">Accueil</span><span data-lang="en">Home</span></a>
 </div>
 </header>
 
 <section class="heros-page">
 <nav class="fil-ariane" aria-label="Fil d'ariane">
-<a href="index.html" data-lang="fr">Accueil</a>
-<a href="index.html" data-lang="en">Home</a>
+<a href="/" data-lang="fr">Accueil</a>
+<a href="/" data-lang="en">Home</a>
 <span class="sep">·</span>
-<a href="ateliers.html" data-lang="fr">Ateliers</a>
-<a href="ateliers.html" data-lang="en">Workshops</a>
+<a href="/ateliers" data-lang="fr">Ateliers</a>
+<a href="/ateliers" data-lang="en">Workshops</a>
 <span class="sep">·</span>
 <span data-lang="fr">Collection Amis-Mots</span>
 <span data-lang="en">Amis-Mots Collection</span>
@@ -632,6 +649,56 @@ text-align:center;
 <span class="legende" data-lang="en">Books from the collection</span>
 </div>
 
+<article class="livre-detail reveler" id="les-vers-magiques">
+<div class="livre-haut">
+<div class="couvertures">
+<figure class="couverture-bloc couverture-premiere">
+<img src="images/les-vers-magiques.jpg" alt="Front cover of Les Vers magiques, by Anouk Journo and Meichelus" loading="lazy" decoding="async"/>
+<figcaption class="couverture-legende" data-lang="fr">Première de couverture</figcaption>
+<figcaption class="couverture-legende" data-lang="en">Front cover</figcaption>
+</figure>
+<figure class="couverture-bloc couverture-premiere">
+<img src="images/4Magique.jpg" alt="Back cover of Les Vers magiques" loading="lazy" decoding="async"/>
+<figcaption class="couverture-legende" data-lang="fr">Quatrième de couverture</figcaption>
+<figcaption class="couverture-legende" data-lang="en">Back cover</figcaption>
+</figure>
+</div>
+<div class="livre-texte">
+<h3>Les Vers magiques</h3>
+<span class="auteur">Anouk Journo &amp; Meichelus</span>
+<p data-lang="fr"><em>«&nbsp;Un roman où un alexandrin peut sauver une vie.&nbsp;»</em> Les Éditions L&rsquo;AMagie accueillent dans la Collection Amis-Mots un roman d&rsquo;aventure et de poésie porté par un beagle inoubliable&nbsp;: Truffe, inspiré de Pogo, le compagnon d&rsquo;Anouk et de Meichelus.</p>
+<p data-lang="en"><em>“A novel where an alexandrine can save a life.”</em> The Éditions L&rsquo;AMagie welcome into the Amis-Mots Collection a novel of adventure and poetry, led by an unforgettable beagle: Truffe, inspired by Pogo, Anouk and Meichelus&rsquo;s own companion.</p>
+<p data-lang="fr">Demain, sa petite sœur sera opérée du cœur. Ce soir, leur chien a disparu. Nino, 11&nbsp;ans, ferait tout pour Lilla. Alors quand Truffe s&rsquo;évapore la veille de l&rsquo;opération, il part à sa recherche, jusqu&rsquo;à la maison d&rsquo;Alberto, le voisin excentrique qui parle en vers… et jusqu&rsquo;au cœur d&rsquo;un tourbillon d&rsquo;abeilles.</p>
+<p data-lang="en">Tomorrow, his little sister will have heart surgery. Tonight, their dog has vanished. Eleven-year-old Nino would do anything for Lilla. So when Truffe disappears on the eve of the operation, he sets out to find him, all the way to the house of Alberto, the eccentric neighbour who speaks in verse… and into the heart of a whirlwind of bees.</p>
+<div class="resume-original">
+<p data-lang="fr">De l&rsquo;autre côté s&rsquo;étend Orionis, un monde où les arbres bougent, où les araignées pleurent et où les chiens parlent. Mais là-bas rôdent aussi les créatures du Gloups et leur chef, le terrible Monsieur Onze, qui compte sans fin… sans jamais réussir à dire «&nbsp;douze&nbsp;».</p>
+<p data-lang="en">On the other side lies Orionis, a world where trees move, spiders weep and dogs can talk. But the creatures of the Gloups prowl there too, led by the terrible Monsieur Onze, who counts and counts without end… yet never manages to say “twelve.”</p>
+<p class="accroche" data-lang="fr">Pour leur échapper, Nino n&rsquo;a qu&rsquo;une arme&nbsp;: les mots. À condition de les compter juste.</p>
+<p class="accroche" data-lang="en">To escape them, Nino has only one weapon: words. As long as he counts them right.</p>
+</div>
+<p class="disponibilite" data-lang="fr">✦ Livre papier (12&nbsp;€) disponible dans toutes les bonnes librairies. Version ePub (8,49&nbsp;€) à télécharger immédiatement après paiement.</p>
+<p class="disponibilite" data-lang="en">✦ Paperback (€12) available from all good bookshops. ePub edition (€8.49), instant download after payment.</p>
+<div class="cta-double" style="justify-content:flex-start;">
+<a class="bouton" data-lang="fr" href="https://payhip.com/b/QyiW9" target="_blank" rel="noopener noreferrer">Télécharger l’ePub</a>
+<a class="bouton" data-lang="en" href="https://payhip.com/b/QyiW9" target="_blank" rel="noopener noreferrer">Download the ePub</a>
+<a class="bouton" data-lang="fr" href="https://www.librairiesindependantes.com/product/9782489653021/" target="_blank" rel="noopener noreferrer">Commander le livre papier</a>
+<a class="bouton" data-lang="en" href="https://www.librairiesindependantes.com/product/9782489653021/" target="_blank" rel="noopener noreferrer">Order the paperback</a>
+</div>
+</div>
+</div>
+<div class="bloc-qr bloc-qr-large">
+<a class="qr-lien" href="https://payhip.com/b/QyiW9" target="_blank" rel="noopener noreferrer"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAkQAAAJEAQAAAADfmwb3AAADXElEQVR4Xu2d0W6jMBAA8ene0///u/uD8gWcWOysA/Q0uaRSZWYeSEvdCI+QtVp2TVmm9zD/es/3TNPkNzH0xNATQ08MPTH0xNATQ08MPTF+oqdpWTlc/60/V4fc4vN88LJ8/sTZeU0MPTH0xNAT4/2e2iJ9WKljRZ9LWZbPaSrlY73A08Hvv6bX8ZoYemLoiaEnxrd4KhuxUgctKI9zcYjFPDgM/p5repFv8fQiXhNDTww9Ma7qaVn+lJKhePzUr/J7rurpWfTE0BNDT4yresocyi48/4KrenoWPTH0xNATY2xPv1PC7mnnMs0f27lyH5NDjo9Gx/bk7Bh6YuiJoSfIP+pVIj9+dtgRjz2tV4F4ZzL0xNATY2xPWzx+jK7Xc3PZDmtqvP36xWC7dzBj30/OjqEnhp4gfXF4K0apZMH4F+Xk/TjjcYh3JkNPDD0xxvbU4vEIu28ncfmcdYj3uD3OxX904fnYnpwdQ08MPTH0BDlv1mwB+C57XuvHd381P/4M3pkMPTH0xLiGpywO31ble89PtHIGkXXJJTzaO8taYr5xDU+voyeGnhh6YoztqYvHdzr6hftYtJLUNn3z45Cx7ydnx9ATQ0+QzJxk033mWvq6wzUXvgXqsVlWxu1btK5xhp4YemLoiTG2p64PKKiNP7e+dCUj9dI9Cm3POUsdPLYnZ8fQE0NPDD0xmqesLIyE+J96iC+pW2RFFB559FK3P8x0uflxjHcmQ08MPTHG9tTF4xFs18NZN/5DBWIdFw1CG2N7cnYMPTH0xNATo+vnjAU5Dy1fsu6vcvtsm6y0hEvuudLQOENPDD0x9MS4gqeaLEla80/NocQOtg/bkQfxgLPtZXsFT+9ATww9MfTEGNtTy6s8PNiswfa2q0pd0utOK8f9VcyrPMfY95OzY+iJoSfGQ348yBU9sinRqx+J86BVqRzROENPDD0x9MTQU/9SoG2pv7d3du8I0hNDTww9MfTEGNvTvn48yX1rly4ezxLzPWN7cnYMPTH0xNATo/PUb6PSwu74zDe81ZbPuX/s2dA4Q08MPTH0xBjbU4vHj3nvSIhnKJ5veKs581Y63ioQx/bk7Bh6YuiJoSdGOXsV0P8wa5yhJ4aeGHpi6ImhJ4aeGHpi6Ikxtqe/DiWJavrGwK4AAAAASUVORK5CYII=" alt="QR code vers l&rsquo;ePub des Vers magiques sur Payhip" width="128" height="128" loading="lazy" decoding="async"/></a>
+<div class="qr-texte">
+<p data-lang="fr">Découvrez <em>Les Vers magiques</em>, paru aux éditions L&rsquo;AMagie, désormais disponible en version numérique.</p>
+<p data-lang="en">Discover <em>Les Vers magiques</em>, published by Éditions L&rsquo;AMagie, now available as an ebook.</p>
+<p data-lang="fr">Scannez le QR code pour accéder à l&rsquo;ouvrage depuis votre smartphone ou votre tablette.</p>
+<p data-lang="en">Scan the QR code to get the book on your smartphone or tablet.</p>
+<p class="qr-accroche" data-lang="fr">Une aventure à découvrir, à offrir et à partager…</p>
+<p class="qr-accroche" data-lang="en">An adventure to discover, to give and to share…</p>
+</div>
+</div>
+</article>
+
 <article class="livre-detail livre-annonce reveler" id="chat-qui-n-avait-pas-de-nom">
 <figure class="couverture-hero">
 <img src="images/chat-qui-n-avait-pas-de-nom.png" alt="Couverture complète (première et quatrième de couverture) du livre Le chat qui n'avait pas de nom, par Anouk Journo et Meichelus" loading="lazy" decoding="async"/>
@@ -653,15 +720,26 @@ text-align:center;
 <p class="accroche" data-lang="fr">Inspiré d&rsquo;une histoire réelle, ce conte délicat parle d&rsquo;adoption, de courage et d&rsquo;espoir.</p>
 <p class="accroche" data-lang="en">Inspired by a true story, this delicate tale speaks of adoption, courage, and hope.</p>
 </div>
-<p class="disponibilite" data-lang="fr">✦ Disponible dès à présent en librairies indépendantes.</p>
-<p class="disponibilite" data-lang="en">✦ Now available at independent bookshops.</p>
+<p class="disponibilite" data-lang="fr">✦ Disponible dès à présent en librairies indépendantes, et en ePub à télécharger immédiatement.</p>
+<p class="disponibilite" data-lang="en">✦ Now available at independent bookshops, and as an instant-download ePub.</p>
 <div class="cta cta-double">
 <a class="bouton" data-lang="fr" href="https://www.librairiesindependantes.com/product/9791098117039/" target="_blank" rel="noopener noreferrer">Commander</a>
 <a class="bouton" data-lang="en" href="https://www.librairiesindependantes.com/product/9791098117039/" target="_blank" rel="noopener noreferrer">Order Now</a>
+<a class="bouton" data-lang="fr" href="https://payhip.com/b/Z9Mdr" target="_blank" rel="noopener noreferrer">Télécharger l’ePub</a>
+<a class="bouton" data-lang="en" href="https://payhip.com/b/Z9Mdr" target="_blank" rel="noopener noreferrer">Download the ePub</a>
 <a class="bouton bouton-discret" data-lang="fr" href="https://meichelus-art.blogspot.com/2026/09/parution-aux-editions-lamagie-dans-la.html" target="_blank" rel="noopener noreferrer">Lire l&rsquo;annonce complète</a>
 <a class="bouton bouton-discret" data-lang="en" href="https://meichelus-art.blogspot.com/2026/09/parution-aux-editions-lamagie-dans-la.html" target="_blank" rel="noopener noreferrer">Read Full Announcement</a>
-<a class="bouton" data-lang="fr" href="https://payhip.com/b/Z9Mdr" target="_blank" rel="noopener noreferrer">Télécharger l’epub</a>
-<a class="bouton" data-lang="en" href="https://payhip.com/b/Z9Mdr" target="_blank" rel="noopener noreferrer">Download the epub</a>
+</div>
+<div class="bloc-qr">
+<a class="qr-lien" href="https://payhip.com/b/Z9Mdr" target="_blank" rel="noopener noreferrer"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAkQAAAJEAQAAAADfmwb3AAADY0lEQVR4Xu2dQY6jMBAAYbX35Af7/2fND8ILWNG4MRAyW9nhgJyqw4iAxdglZLVMu+nH7hyGX+fcp+s678TQE0NPDD0x9MTQE0NPDD0x9MS4oqdunHjq/y1OTzyma7epSZ47bvy44ujsE0NPDD0x9MQ431OduHNa7yd23en7e5nWK9nk/D79HPvE0BNDTww9Mc7z9Lv+wzJp3yICj+n60fXd7XgB/anxiX06b3TeiaEnhp4YemKc52k1j7+kzNnDPjrfcl6fvBNDTww9MfTEuKKn1/P4Lg6Pn9/N5FccnX1i6ImhJ4aeGOd5Ws3jRwso9Vy/WnDpuoPG5/XJOzH0xNATQ0+MK3sa4rVmIYYT7zTri831EJ8bm/WNufJT8HMcHUNPDD0x5nj8+F1mUq4O/Xz0orHGGXpi6ImhJ0bbnjJ/fJd3GAnjyzw+J5FPU/iSTr4+N+eZt+3J0TH0xNATQ0+M53h8uHfjkptS3m7exiXRcDpzmLmicYaeGHpi6InRtqdVPF4i7tgHFOF5buWMo/Jnc3XTpG1Pjo6hJ4aeGHpiZL5KhNi5BSji8XGOwvMoeMo7rIG6xiE+mQw9MfTEaNvTZn281lJJSvWVrK+yq7RSr7o+jmn7eXJ0DD0x9AQ5qpO1q45VFlzq4kocZRWtPNI4Q08MPTH0xGjb0z7i3uWm7Gb5dQ3EffpK254cHUNPDD0x9MQ43Jc/TkkrWVVlqnCYC+d1fbw0cX38bXwyGXpi6InRtqfNvvz5ZeeSYxgvNrPe4e4VZ1yIc5lo3rYnR8fQE0NPDD0xNvnjOWfXmlglcyWC8mATmW92dmqcoSeGnhh6YnyCp3VxleC+7N2MSit/Sk55GCs1V5L8+QmezkBPDD0x9MRo21Ouq9SvR9Q08Vg5qTF67uI8KmhrnSxM28+To2PoiaEnxspTCcqXJZRVxF2/8JalDp8jc40z9MTQE0NPjM/1NPT9OH5Nf5ZPvc3krv246rrKe3zu8/QeemLoidG2p8O8wzWxrlI/0lnXX+aExJrc0rYnR8fQE0NPDD0x/vE9oEpNNOyWKXyDxhl6YuiJoSdG2542dbI21ITxdZp4pphH8VrzDv+Dtp8nR8fQE0NPjP77TwFxBo0z9MTQE0NPDD0x9MTQE0NPDD0x2vb0F633aGYfr3BGAAAAAElFTkSuQmCC" alt="QR code vers l&rsquo;ePub du Chat qui n&rsquo;avait pas de nom sur Payhip" width="128" height="128" loading="lazy" decoding="async"/></a>
+<div class="qr-texte">
+<p data-lang="fr">Découvrez <em>Le chat qui n&rsquo;avait pas de nom</em>, paru aux éditions L&rsquo;AMagie, désormais disponible en version numérique.</p>
+<p data-lang="en">Discover <em>Le chat qui n&rsquo;avait pas de nom</em>, published by Éditions L&rsquo;AMagie, now available as an ebook.</p>
+<p data-lang="fr">Scannez le QR code pour accéder à l&rsquo;ouvrage depuis votre smartphone ou votre tablette.</p>
+<p data-lang="en">Scan the QR code to get the book on your smartphone or tablet.</p>
+<p class="qr-accroche" data-lang="fr">Une histoire à découvrir, à offrir et à partager…</p>
+<p class="qr-accroche" data-lang="en">A story to discover, to give and to share…</p>
+</div>
 </div>
 </div>
 </article>
@@ -683,13 +761,13 @@ text-align:center;
 <p class="accroche" data-lang="fr">Inspiré d&rsquo;une histoire réelle, ce conte délicat parle d&rsquo;adoption, de courage et d&rsquo;espoir.</p>
 <p class="accroche" data-lang="en">Inspired by a true story, this delicate tale speaks of adoption, courage, and hope.</p>
 </div>
-<p class="disponibilite" data-lang="fr">✦ Versions papier et numérique (ePub) disponibles dès à présent.</p>
-<p class="disponibilite" data-lang="en">✦ Paperback and ePub editions available now.</p>
+<p class="disponibilite" data-lang="fr">✦ Version papier disponible dès à présent. Version ePub en anglais à télécharger immédiatement après paiement.</p>
+<p class="disponibilite" data-lang="en">✦ Paperback available now. English ePub edition, instant download after payment.</p>
 <div class="cta cta-double">
 <a class="bouton" data-lang="fr" href="https://bookshop.org/p/books/the-cat-who-had-no-name/b7ab3f2e7d1474a9" target="_blank" rel="noopener noreferrer">Commander le livre papier</a>
 <a class="bouton" data-lang="en" href="https://bookshop.org/p/books/the-cat-who-had-no-name/b7ab3f2e7d1474a9" target="_blank" rel="noopener noreferrer">Order the paperback</a>
-<a class="bouton" data-lang="fr" href="https://payhip.com/b/hYSp3" target="_blank" rel="noopener noreferrer">Télécharger l’epub</a>
-<a class="bouton" data-lang="en" href="https://payhip.com/b/hYSp3" target="_blank" rel="noopener noreferrer">Download the epub</a>
+<a class="bouton" data-lang="fr" href="https://payhip.com/b/hYSp3" target="_blank" rel="noopener noreferrer">Télécharger l’ePub (en anglais)</a>
+<a class="bouton" data-lang="en" href="https://payhip.com/b/hYSp3" target="_blank" rel="noopener noreferrer">Download the ePub</a>
 </div>
 </div>
 </article>
@@ -764,8 +842,8 @@ text-align:center;
 </div>
 <a class="bouton" data-lang="fr" href="https://www.librairiesindependantes.com/product/9791098116926/" target="_blank" rel="noopener noreferrer">Commander</a>
 <a class="bouton" data-lang="en" href="https://www.librairiesindependantes.com/product/9791098116926/" target="_blank" rel="noopener noreferrer">Order Now</a>
-<a class="bouton" data-lang="fr" href="https://payhip.com/b/xXJqR" target="_blank" rel="noopener noreferrer">Télécharger l’epub</a>
-<a class="bouton" data-lang="en" href="https://payhip.com/b/xXJqR" target="_blank" rel="noopener noreferrer">Download the epub</a>
+<a class="bouton" data-lang="fr" href="https://payhip.com/b/xXJqR" target="_blank" rel="noopener noreferrer">Télécharger l’ePub</a>
+<a class="bouton" data-lang="en" href="https://payhip.com/b/xXJqR" target="_blank" rel="noopener noreferrer">Download the ePub</a>
 </div>
 </div>
 </article>
@@ -805,8 +883,8 @@ text-align:center;
 </div>
 <a class="bouton" data-lang="fr" href="https://www.librairiesindependantes.com/product/9791098116957/" target="_blank" rel="noopener noreferrer">Commander</a>
 <a class="bouton" data-lang="en" href="https://www.librairiesindependantes.com/product/9791098116957/" target="_blank" rel="noopener noreferrer">Order Now</a>
-<a class="bouton" data-lang="fr" href="https://payhip.com/b/Mp0Ku" target="_blank" rel="noopener noreferrer">Télécharger l’epub</a>
-<a class="bouton" data-lang="en" href="https://payhip.com/b/Mp0Ku" target="_blank" rel="noopener noreferrer">Download the epub</a>
+<a class="bouton" data-lang="fr" href="https://payhip.com/b/Mp0Ku" target="_blank" rel="noopener noreferrer">Télécharger l’ePub</a>
+<a class="bouton" data-lang="en" href="https://payhip.com/b/Mp0Ku" target="_blank" rel="noopener noreferrer">Download the ePub</a>
 </div>
 </div>
 </article>
@@ -828,8 +906,8 @@ text-align:center;
 <p data-lang="fr">Écrire sur les animaux, c&rsquo;est apprendre à les écouter, à reconnaître leur présence silencieuse et la place qu&rsquo;ils occupent dans nos vies.</p>
 <p data-lang="en">Writing about animals means learning to listen to them, to recognize their silent presence and the place they hold in our lives.</p>
 <div class="cta">
-<a href="mediation-animale.html" class="bouton" data-lang="fr">Découvrir les ateliers</a>
-<a href="mediation-animale.html" class="bouton" data-lang="en">Discover the Workshops</a>
+<a href="/mediation-animale" class="bouton" data-lang="fr">Découvrir les ateliers</a>
+<a href="/mediation-animale" class="bouton" data-lang="en">Discover the Workshops</a>
 </div>
 </article>
 
@@ -843,8 +921,8 @@ text-align:center;
 <p style="text-align:center;" data-lang="fr">Tous les titres de la Collection Amis-Mots sont disponibles dans notre boutique ou sur commande directe auprès de L&rsquo;AMagie.</p>
 <p style="text-align:center;" data-lang="en">All titles from the Amis-Mots Collection are available in our shop or by direct order from L&rsquo;AMagie.</p>
 <div class="cta">
-<a href="boutique.html" class="bouton" data-lang="fr">Visiter la boutique</a>
-<a href="boutique.html" class="bouton" data-lang="en">Visit the Shop</a>
+<a href="/boutique" class="bouton" data-lang="fr">Visiter la boutique</a>
+<a href="/boutique" class="bouton" data-lang="en">Visit the Shop</a>
 </div>
 </article>
 
@@ -857,57 +935,57 @@ text-align:center;
 <div class="plan-categorie" data-lang="fr">
 <h2>Qui sommes-nous&nbsp;?</h2>
 <ul>
-<li><a href="qui-sommes-nous.html">Qui sommes-nous</a></li>
-<li><a href="fonctionnement.html">Fonctionnement de l&rsquo;association</a></li>
-<li><a href="anouk-journo.html">Anouk Journo</a></li>
-<li><a href="peintures.html">Meichelus</a></li>
+<li><a href="/qui-sommes-nous">Qui sommes-nous</a></li>
+<li><a href="/fonctionnement">Fonctionnement de l&rsquo;association</a></li>
+<li><a href="/anouk-journo">Anouk Journo</a></li>
+<li><a href="/peintures">Meichelus</a></li>
 </ul>
 </div>
 <div class="plan-categorie" data-lang="en">
 <h2>About Us</h2>
 <ul>
-<li><a href="qui-sommes-nous.html">About Us</a></li>
-<li><a href="fonctionnement.html">How the Association Works</a></li>
-<li><a href="anouk-journo.html">Anouk Journo</a></li>
-<li><a href="peintures.html">Meichelus</a></li>
+<li><a href="/qui-sommes-nous">About Us</a></li>
+<li><a href="/fonctionnement">How the Association Works</a></li>
+<li><a href="/anouk-journo">Anouk Journo</a></li>
+<li><a href="/peintures">Meichelus</a></li>
 </ul>
 </div>
 
 <div class="plan-categorie" data-lang="fr">
 <h2>Ateliers &amp; Coaching</h2>
 <ul>
-<li><a href="ateliers.html">Ateliers &amp; Coaching</a></li>
-<li><a href="mots-pour-maux.html">Écriture thérapeutique</a></li>
-<li><a href="mediation-animale.html">Médiation animale</a></li>
-<li><a href="amis-mots.html">Collection Amis-Mots</a></li>
+<li><a href="/ateliers">Ateliers &amp; Coaching</a></li>
+<li><a href="/mots-pour-maux">Écriture thérapeutique</a></li>
+<li><a href="/mediation-animale">Médiation animale</a></li>
+<li><a href="/amis-mots">Collection Amis-Mots</a></li>
 </ul>
 </div>
 <div class="plan-categorie" data-lang="en">
 <h2>Workshops &amp; Coaching</h2>
 <ul>
-<li><a href="ateliers.html">Workshops &amp; Coaching</a></li>
-<li><a href="mots-pour-maux.html">Therapeutic Writing</a></li>
-<li><a href="mediation-animale.html">Animal Mediation</a></li>
-<li><a href="amis-mots.html">Amis-Mots Collection</a></li>
+<li><a href="/ateliers">Workshops &amp; Coaching</a></li>
+<li><a href="/mots-pour-maux">Therapeutic Writing</a></li>
+<li><a href="/mediation-animale">Animal Mediation</a></li>
+<li><a href="/amis-mots">Amis-Mots Collection</a></li>
 </ul>
 </div>
 
 <div class="plan-categorie" data-lang="fr">
 <h2>Éditions</h2>
 <ul>
-<li><a href="edition.html">Manuscrits &amp; projets</a></li>
-<li><a href="poesie.html">Poésie</a></li>
-<li><a href="boutique.html">Boutique</a></li>
-<li><a href="contact.html">Contact</a></li>
+<li><a href="/edition">Manuscrits &amp; projets</a></li>
+<li><a href="/poesie">Poésie</a></li>
+<li><a href="/boutique">Boutique</a></li>
+<li><a href="/contact">Contact</a></li>
 </ul>
 </div>
 <div class="plan-categorie" data-lang="en">
 <h2>Editions</h2>
 <ul>
-<li><a href="edition.html">Manuscripts &amp; Projects</a></li>
-<li><a href="poesie.html">Poetry</a></li>
-<li><a href="boutique.html">Shop</a></li>
-<li><a href="contact.html">Contact</a></li>
+<li><a href="/edition">Manuscripts &amp; Projects</a></li>
+<li><a href="/poesie">Poetry</a></li>
+<li><a href="/boutique">Shop</a></li>
+<li><a href="/contact">Contact</a></li>
 </ul>
 </div>
 

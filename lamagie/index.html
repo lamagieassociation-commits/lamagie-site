@@ -5,9 +5,77 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <meta name="google" content="notranslate"/>
 <meta http-equiv="Content-Language" content="fr"/>
-<title>L'AMagie — Maison d'édition indépendante, non conformiste et libre</title>
+<title>L’AMagie — Maison d’édition indépendante et galerie d’art</title>
 <link rel="canonical" href="https://www.l-amagie.art/"/>
-<meta name="description" content="L'AMagie, maison d'édition indépendante à Félines-Minervois. Poésie, romans, ateliers d'écriture, médiation animale, peintures et dessins de Meichelus."/>
+
+<!-- Partage social (Open Graph) -->
+<meta property="og:type" content="website"/>
+<meta property="og:site_name" content="L’AMagie"/>
+<meta property="og:title" content="L’AMagie — Maison d’édition indépendante et galerie d’art"/>
+<meta property="og:description" content="À Félines-Minervois, L’AMagie fait dialoguer littérature et peinture : édition indépendante, poésie, romans, ateliers d’écriture et galerie de Meichelus."/>
+<meta property="og:url" content="https://www.l-amagie.art/"/>
+<meta property="og:locale" content="fr_FR"/>
+<meta property="og:locale:alternate" content="en_GB"/>
+<meta property="og:image" content="https://www.l-amagie.art/images/partage-accueil.jpg"/>
+<meta property="og:image:width" content="1200"/>
+<meta property="og:image:height" content="630"/>
+<meta property="og:image:alt" content="L’entrée des éditions L’AMagie, entourée de livres"/>
+<meta name="twitter:card" content="summary_large_image"/>
+
+<!-- Identification de l’entité (données structurées) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://www.l-amagie.art/#organisation",
+      "name": "L’AMagie",
+      "url": "https://www.l-amagie.art/",
+      "logo": "https://www.l-amagie.art/images/logo-amagie.png",
+      "description": "Association loi 1901 et maison d’édition indépendante à Félines-Minervois : poésie, romans, ateliers d’écriture et galerie des œuvres de Meichelus.",
+      "email": "editions@l-amagie.art",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "5 rue du Puits",
+        "postalCode": "34210",
+        "addressLocality": "Félines-Minervois",
+        "addressCountry": "FR"
+      },
+      "founder": [
+        {
+          "@type": "Person",
+          "name": "Michel Foucher",
+          "alternateName": "Meichelus"
+        },
+        {
+          "@type": "Person",
+          "name": "Anouk Journo",
+          "url": "https://www.l-amagie.art/anouk-journo"
+        }
+      ],
+      "sameAs": [
+        "https://www.youtube.com/@l-amagie",
+        "https://www.helloasso.com/associations/l-amagie"
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.l-amagie.art/#site",
+      "name": "L’AMagie",
+      "url": "https://www.l-amagie.art/",
+      "inLanguage": [
+        "fr",
+        "en"
+      ],
+      "publisher": {
+        "@id": "https://www.l-amagie.art/#organisation"
+      }
+    }
+  ]
+}
+</script>
+<meta name="description" content="À Félines-Minervois, L’AMagie fait dialoguer littérature et peinture : édition indépendante, poésie, romans, ateliers d’écriture et galerie de Meichelus."/>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
@@ -210,6 +278,8 @@ em{font-style:italic;color:#5a4a30;}
   text-decoration:underline;
 }
 
+.titre-principal{font-family:'Cormorant Garamond',Georgia,serif;font-weight:500;font-size:clamp(1.35rem,2.8vw,2.1rem);line-height:1.25;color:#3a3220;text-align:center;letter-spacing:.005em;margin:26px auto 18px;padding:0 20px;max-width:900px;}
+.intro-accueil{max-width:760px;margin:6px auto 30px;padding:0 24px;text-align:center;font-style:italic;font-size:1.12rem;line-height:1.7;color:#5a4a30;}
 footer{
   text-align:center;
   padding:40px;
@@ -237,7 +307,7 @@ h1{
 
 <!-- BANDEAU LANGUE -->
 <div class="bandeau-top">
-  <span class="bandeau-text"></span>
+  <span class="bandeau-text">Les éditions L'AMagie soutiennent les librairies indépendantes</span>
   <div class="toggle-langue">
     <button class="lang-btn active" data-lang="fr">FR</button>
     <button class="lang-btn" data-lang="en">EN</button>
@@ -245,7 +315,7 @@ h1{
 </div>
 
 <!-- TITRE PRINCIPAL -->
-<h1 class="titre-principal"></h1>
+<h1 class="titre-principal">L’AMagie — Maison d’édition indépendante et galerie d’art</h1>
 
 <!-- MAQUETTE INTERACTIVE -->
 <div class="page-maquette">
@@ -279,65 +349,69 @@ h1{
   <a class="hotspot" href="/mentions-legales" style="left:35%;top:94%;width:30%;height:3.5%;" title="Mentions légales" aria-label="Mentions légales"></a>
 </div>
 
+<!-- PRÉSENTATION -->
+<p class="intro-accueil">Installée à Félines-Minervois, L’AMagie est une association et une maison d’édition indépendante où la littérature dialogue avec la peinture : poésie, romans, ateliers d’écriture et galerie des œuvres de Meichelus.</p>
+
 <!-- PLAN DU SITE -->
 <div class="plan-du-site">
   
   <div class="plan-section">
-    <h3 class="section-title-1"></h3>
+    <h3 class="section-title-1">✦ Qui sommes-nous ?</h3>
     <ul>
-      <li><a href="/qui-sommes-nous" class="link-1-1"></a></li>
-      <li><a href="/fonctionnement" class="link-1-2"></a></li>
-      <li><a href="/anouk-journo" class="link-1-3"></a></li>
-      <li><a href="/peintures" class="link-1-4"></a></li>
+      <li><a href="/qui-sommes-nous" class="link-1-1">Qui sommes-nous</a></li>
+      <li><a href="/fonctionnement" class="link-1-2">Fonctionnement de l'association</a></li>
+      <li><a href="/anouk-journo" class="link-1-3">Anouk Journo</a></li>
+      <li><a href="/peintures" class="link-1-4">Meichelus</a></li>
     </ul>
   </div>
 
   <div class="plan-section">
-    <h3 class="section-title-2"></h3>
+    <h3 class="section-title-2">✦ Ateliers & Coaching</h3>
     <ul>
-      <li><a href="/ateliers" class="link-2-1"></a></li>
-      <li><a href="/mots-pour-maux" class="link-2-2"></a></li>
-      <li><a href="/mediation-animale" class="link-2-3"></a></li>
-      <li><a href="/amis-mots" class="link-2-4"></a></li>
+      <li><a href="/ateliers" class="link-2-1">Ateliers & Coaching</a></li>
+      <li><a href="/mots-pour-maux" class="link-2-2">Écriture thérapeutique</a></li>
+      <li><a href="/mediation-animale" class="link-2-3">Médiation animale</a></li>
+      <li><a href="/amis-mots" class="link-2-4">Collection Amis-Mots</a></li>
     </ul>
   </div>
 
   <div class="plan-section">
-    <h3 class="section-title-3"></h3>
+    <h3 class="section-title-3">✦ Éditions</h3>
     <ul>
-      <li><a href="/edition" class="link-3-1"></a></li>
-      <li><a href="/edition#raconter-le-monde" class="link-3-2"></a></li>
-      <li><a href="/edition#immersion" class="link-3-3"></a></li>
-      <li><a href="/edition#manifestes" class="link-3-4"></a></li>
-      <li><a href="/edition#romans-jeunesse" class="link-3-5"></a></li>
-      <li><a href="/lire-partout" class="link-3-6"></a></li>
+      <li><a href="/edition" class="link-3-1">Manuscrits & projets</a></li>
+      <li><a href="/edition#raconter-le-monde" class="link-3-2">Collection Raconter le monde</a></li>
+      <li><a href="/edition#immersion" class="link-3-3">Collection Immersion</a></li>
+      <li><a href="/edition#manifestes" class="link-3-4">Collection Manifestes</a></li>
+      <li><a href="/edition#romans-jeunesse" class="link-3-5">Romans jeunesse</a></li>
+      <li><a href="/lire-partout" class="link-3-6">Lire partout : numérique & éditions en langue anglaise</a></li>
     </ul>
   </div>
 
   <div class="plan-section">
-    <h3 class="section-title-4"></h3>
+    <h3 class="section-title-4">✦ Poésie & Arts</h3>
     <ul>
-      <li><a href="/poesie" class="link-4-1"></a></li>
-      <li><a href="/peintures" class="link-4-2"></a></li>
-      <li><a href="/evenements" class="link-4-3"></a></li>
+      <li><a href="/poesie" class="link-4-1">Poésie au jour le jour</a></li>
+      <li><a href="/peintures" class="link-4-2">Peintures & Dessins</a></li>
+      <li><a href="/galerie/" class="link-4-4">L’AMagie Gallery</a></li>
+      <li><a href="/evenements" class="link-4-3">Événements & Presse</a></li>
     </ul>
   </div>
 
   <div class="plan-section">
-    <h3 class="section-title-5"></h3>
+    <h3 class="section-title-5">✦ Liens utiles</h3>
     <ul>
-      <li><a href="/boutique" class="link-5-1"></a></li>
-      <li><a href="/faq" class="link-5-2"></a></li>
-      <li><a href="/contact" class="link-5-3"></a></li>
-      <li><a href="/youtube" class="link-5-4"></a></li>
-      <li><a href="/mentions-legales" class="link-5-5"></a></li>
+      <li><a href="/boutique" class="link-5-1">Boutique</a></li>
+      <li><a href="/faq" class="link-5-2">FAQ</a></li>
+      <li><a href="/contact" class="link-5-3">Contact</a></li>
+      <li><a href="/youtube" class="link-5-4">Chaîne Youtube</a></li>
+      <li><a href="/mentions-legales" class="link-5-5">Mentions légales</a></li>
     </ul>
   </div>
 
 </div>
 
 <footer>
-  <span class="footer-text"></span><br/>
+  <span class="footer-text">© L'AMagie ✦ Maison d'édition indépendante ✦ Félines-Minervois</span><br/>
   © Webmaster Meichelus
 </footer>
 
@@ -345,7 +419,9 @@ h1{
 
 const contentFR = {
   bandeau: "Les éditions L'AMagie soutiennent les librairies indépendantes",
-  titre: "",
+  titre: "L’AMagie — Maison d’édition indépendante et galerie d’art",
+  intro: "Installée à Félines-Minervois, L’AMagie est une association et une maison d’édition indépendante où la littérature dialogue avec la peinture : poésie, romans, ateliers d’écriture et galerie des œuvres de Meichelus.",
+  link4_4: "L’AMagie Gallery",
   section1: "✦ Qui sommes-nous ?",
   link1_1: "Qui sommes-nous",
   link1_2: "Fonctionnement de l'association",
@@ -378,7 +454,9 @@ const contentFR = {
 
 const contentEN = {
   bandeau: "L'AMagie editions support independent bookstores worldwide",
-  titre: "L'AMagie — Independent, non-conformist Publishing House",
+  titre: "L’AMagie — Independent publishing house and art gallery",
+  intro: "Based in Félines-Minervois, in the south of France, L’AMagie is an association and independent publishing house where literature meets painting: poetry, novels, writing workshops and a gallery of Meichelus’s artworks.",
+  link4_4: "L’AMagie Gallery",
   section1: "✦ About Us",
   link1_1: "About Us",
   link1_2: "How the Association Works",
@@ -435,6 +513,9 @@ function setLanguage(lang) {
   document.querySelector('.link-4-1').textContent = content.link4_1;
   document.querySelector('.link-4-2').textContent = content.link4_2;
   document.querySelector('.link-4-3').textContent = content.link4_3;
+  document.querySelector('.link-4-4').textContent = content.link4_4;
+  document.querySelector('.link-4-4').setAttribute('href', lang === 'fr' ? '/galerie/' : '/en/gallery/');
+  document.querySelector('.intro-accueil').textContent = content.intro;
   document.querySelector('.section-title-5').textContent = content.section5;
   document.querySelector('.link-5-1').textContent = content.link5_1;
   document.querySelector('.link-5-2').textContent = content.link5_2;

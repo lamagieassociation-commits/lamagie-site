@@ -274,8 +274,21 @@ def page(variante, final=False):
 
 <section class="bloc" id="rencontres" aria-labelledby="titre-rencontres">
   <h2 id="titre-rencontres"><span class="orn" aria-hidden="true">❦</span> {both('Rencontrer nos auteurs', 'Meet our authors')}</h2>
-  <p class="t-fr">L’AMagie souhaite développer des relations privilégiées avec les libraires et les acteurs culturels. Selon les disponibilités de nos auteurs et illustrateurs, nous pouvons envisager des rencontres littéraires, des séances de dédicaces, des lectures ou des animations autour de nos publications. N’hésitez pas à nous contacter pour construire ensemble un projet adapté à votre librairie et à votre public.</p>
-  <p class="t-en">L’AMagie wishes to build close relationships with booksellers and cultural partners. Depending on our authors’ and illustrators’ availability, we can consider literary meetings, book signings, readings or events around our books. Feel free to get in touch so that we can build a project suited to your bookshop and your audience.</p>
+  <p class="t-fr">L’AMagie souhaite développer des relations privilégiées avec les libraires et les acteurs culturels. Des rencontres, dédicaces, lectures ou animations autour de nos publications peuvent être envisagées près de Félines-Minervois (Occitanie) ou à distance, en visioconférence. Les modalités, les frais de déplacement et la rémunération de l’intervention se décident ensemble, selon les disponibilités de nos auteurs et illustrateurs.</p>
+  <p class="t-en">L’AMagie wishes to build close relationships with booksellers and cultural partners. Meetings, signings, readings or events around our books can be considered near Félines-Minervois (Occitanie, France) or remotely, by video call. Arrangements, travel expenses and the fee for the appearance are decided together, depending on our authors’ and illustrators’ availability.</p>
+</section>
+
+<section class="bloc rdv" id="rendez-vous" aria-labelledby="titre-rdv">
+  <div class="cadre rdv-cadre">
+    <p class="rdv-surtitre">{both('L’AMagie · Relations professionnelles', 'L’AMagie · Professional relations')}</p>
+    <h2 id="titre-rdv">{both('Rencontrons-nous', 'Let’s meet')}</h2>
+    <p class="rdv-accroche">{both('Un temps d’échange privilégié avec notre maison d’édition.', 'A dedicated opportunity to connect with our independent publishing house.')}</p>
+    <p class="rdv-texte">{both('Découverte du catalogue, conditions commerciales, rencontres d’auteurs et projets de partenariat.', 'Explore our catalogue, trade terms, author events and partnership opportunities.')}</p>
+    <p class="rdv-infos">{both('15 ou 30 minutes · Entretien gratuit', '15 or 30 minutes · Free appointment')}</p>
+    <p class="rdv-action"><a class="bouton clair" href="https://cal.com/lamagie/libraires" target="_blank" rel="noopener noreferrer">{both('Prendre rendez-vous', 'Book an appointment')}<span class="sr">{both(' (s’ouvre dans un nouvel onglet)', ' (opens in a new tab)')}</span></a></p>
+    <p class="rdv-mention">{both('En visioconférence ou en présentiel à Félines-Minervois, sur confirmation.', 'By video call or in person in Félines-Minervois, subject to confirmation.')}</p>
+    <p class="rdv-conf">{both('La réservation s’effectue sur Cal.com, un service externe. Le lien s’ouvre dans un nouvel onglet.', 'Appointments are booked through Cal.com, an external service. The link opens in a new tab.')}</p>
+  </div>
 </section>
 
 <section class="bloc" id="contact" aria-labelledby="titre-contact">

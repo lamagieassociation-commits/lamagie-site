@@ -128,6 +128,19 @@ dl.tech dd{font-size:1.02rem;font-feature-settings:"lnum" 1;}
 .retour-editions a{font-style:italic;color:var(--douce);border-bottom:1px solid var(--filet);}
 .retour-editions a::before{content:'← ';font-style:normal;}
 
+/* ---- rendez-vous professionnel (lien vers Cal.com) ---- */
+.rdv-cadre{text-align:center;padding:34px 32px 30px;}
+.rdv-cadre h2{border:0;padding:0;margin:0 0 8px;font-size:clamp(1.8rem,3.2vw,2.4rem);}
+.rdv-surtitre{font-size:.76rem !important;letter-spacing:.3em;text-transform:uppercase;font-weight:700;color:var(--vert);margin:0 0 8px !important;}
+.rdv-accroche{font-style:italic;color:var(--douce);font-size:1.15rem !important;}
+.rdv-texte{max-width:560px;margin-left:auto !important;margin-right:auto !important;}
+.rdv-infos{font-variant-numeric:lining-nums;font-feature-settings:"lnum" 1;font-size:.82rem !important;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--douce);}
+.rdv-action{margin:16px 0 12px !important;}
+.rdv-action .bouton{min-height:44px;}
+@media(max-width:480px){.rdv-cadre{padding:26px 16px 24px;}.rdv-action .bouton{white-space:nowrap;letter-spacing:.1em;padding:11px 16px;}.rdv-surtitre{letter-spacing:.2em;}}
+.rdv-mention{font-size:1rem !important;}
+.rdv-conf{font-size:.88rem !important;font-style:italic;color:var(--douce);}
+
 /* ---- sélection libraire ---- */
 .barre-selection{position:fixed;left:0;right:0;bottom:0;z-index:40;background:var(--ivoire);border-top:1px solid var(--or);padding:10px 20px;display:flex;gap:20px;align-items:center;justify-content:center;box-shadow:0 -4px 16px rgba(61,50,36,.12);}
 .barre-selection[hidden]{display:none;}

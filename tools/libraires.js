@@ -186,5 +186,31 @@
   $$('.lang-btn').forEach(function(b){ b.addEventListener('click',function(){setLanguage(this.getAttribute('data-lang'));}); });
   (function(){var l='fr';try{l=localStorage.getItem('l-amagie-lang')||'fr';}catch(e){}setLanguage(l);})();
 
+  /* Réservation Cal.com : fenêtre à la demande. Aucun script tiers avant le clic ; lien direct en secours. */
+  (function(){
+    var btn=document.getElementById('btn-rdv'); if(!btn) return;
+    var LIEN='https://cal.com/lamagie/libraires', ORIGINE='https://app.cal.com', SRC='https://app.cal.com/embed/embed.js', NS='libraires';
+    var charge=false, ouvert=false, minuteur=null;
+    function secours(){ ouvert=false; if(minuteur){clearTimeout(minuteur);minuteur=null;} try{ if(window.Cal&&window.Cal.ns&&window.Cal.ns[NS]) window.Cal.ns[NS]('closeModal'); }catch(e){} window.open(LIEN,'_blank','noopener'); }
+    function amorcer(){
+      if(charge) return; charge=true;
+      (function (C, A, L) { var p=function(a,ar){a.q.push(ar);}; var d=C.document; C.Cal=C.Cal||function(){ var cal=C.Cal; var ar=arguments; if(!cal.loaded){cal.ns={};cal.q=cal.q||[];var sc=d.createElement('script');sc.src=A;sc.onerror=secours;d.head.appendChild(sc);cal.loaded=true;} if(ar[0]===L){ var api=function(){p(api,arguments);}; var ns=ar[1]; api.q=api.q||[]; if(typeof ns==='string'){cal.ns[ns]=cal.ns[ns]||api;p(cal.ns[ns],ar);p(cal,['initNamespace',ns]);} else p(cal,ar); return; } p(cal,ar); }; })(window, SRC, 'init');
+      window.Cal('init', NS, {origin:ORIGINE});
+      window.Cal.ns[NS]('ui',{hideEventTypeDetails:false,layout:'month_view'});
+      window.Cal.ns[NS]('on',{action:'linkReady',callback:function(){ if(minuteur){clearTimeout(minuteur);minuteur=null;} }});
+      window.Cal.ns[NS]('on',{action:'linkFailed',callback:secours});
+    }
+    btn.addEventListener('click',function(e){
+      if(e.ctrlKey||e.metaKey||e.shiftKey||e.button===1) return;      /* ouverture classique laissée au navigateur */
+      if(!window.fetch||!window.Promise){ return; }                  /* navigateur ancien : lien direct */
+      e.preventDefault();
+      try{
+        amorcer(); ouvert=true;
+        window.Cal.ns[NS]('modal',{calLink:'lamagie/libraires',config:{layout:'month_view'}});
+        minuteur=setTimeout(secours,10000);
+      }catch(err){ secours(); }
+    });
+  })();
+
   surHash();
 })();

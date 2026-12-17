@@ -276,7 +276,6 @@ def page(variante, final=False):
   <h2 id="titre-rencontres"><span class="orn" aria-hidden="true">❦</span> {both('Rencontrer nos auteurs', 'Meet our authors')}</h2>
   <p class="t-fr">L’AMagie souhaite développer des relations privilégiées avec les libraires et les acteurs culturels. Des rencontres, dédicaces, lectures ou animations autour de nos publications peuvent être envisagées près de Félines-Minervois (Occitanie) ou à distance, en visioconférence. Les modalités, les frais de déplacement et la rémunération de l’intervention se décident ensemble, selon les disponibilités de nos auteurs et illustrateurs.</p>
   <p class="t-en">L’AMagie wishes to build close relationships with booksellers and cultural partners. Meetings, signings, readings or events around our books can be considered near Félines-Minervois (Occitanie, France) or remotely, by video call. Arrangements, travel expenses and the fee for the appearance are decided together, depending on our authors’ and illustrators’ availability.</p>
-<p class="autres-moyens"><span class="t-fr">Visioconférence avec Cal Video, ou par WhatsApp ou FaceTime si vous le préférez (précisez-le dans les notes de votre réservation). Les liens de connexion vous sont envoyés avec la confirmation du rendez-vous.</span><span class="t-en">Video call with Cal Video, or by WhatsApp or FaceTime if you prefer (please say so in the notes of your booking). Connection links are sent with the confirmation of your appointment.</span></p>
 </section>
 
 <section class="bloc rdv" id="rendez-vous" aria-labelledby="titre-rdv">
@@ -284,11 +283,9 @@ def page(variante, final=False):
     <p class="rdv-surtitre">{both('L’AMagie · Relations professionnelles', 'L’AMagie · Professional relations')}</p>
     <h2 id="titre-rdv">{both('Rencontrons-nous', 'Let’s meet')}</h2>
     <p class="rdv-accroche">{both('Un temps d’échange privilégié avec notre maison d’édition.', 'A dedicated opportunity to connect with our independent publishing house.')}</p>
-    <p class="rdv-texte">{both('Découverte du catalogue, conditions commerciales, rencontres d’auteurs et projets de partenariat.', 'Explore our catalogue, trade terms, author events and partnership opportunities.')}</p>
-    <p class="rdv-infos">{both('15 ou 30 minutes · Entretien gratuit', '15 or 30 minutes · Free appointment')}</p>
-    <p class="rdv-action"><a class="bouton clair" href="https://cal.com/lamagie/libraires" target="_blank" rel="noopener noreferrer">{both('Prendre rendez-vous', 'Book an appointment')}<span class="sr">{both(' (s’ouvre dans un nouvel onglet)', ' (opens in a new tab)')}</span></a></p>
-    <p class="rdv-mention">{both('En visioconférence ou en présentiel à Félines-Minervois, sur confirmation.', 'By video call or in person in Félines-Minervois, subject to confirmation.')}</p>
-    <p class="rdv-conf">{both('La réservation s’effectue sur Cal.com, un service externe. Le lien s’ouvre dans un nouvel onglet.', 'Appointments are booked through Cal.com, an external service. The link opens in a new tab.')}</p>
+    <p class="rdv-texte">{both('Vous souhaitez découvrir notre catalogue, échanger sur les conditions commerciales, organiser une rencontre d’auteur ou envisager un partenariat ? Nous vous proposons un entretien gratuit de 15 à 30 minutes, en visioconférence (Cal Video, WhatsApp ou FaceTime) ou en présentiel à Félines-Minervois, sur rendez-vous et après confirmation.', 'Would you like to explore our catalogue, discuss trade terms, arrange an author event or explore a partnership? Book a complimentary 15- or 30-minute meeting via Cal Video, WhatsApp or FaceTime, or in person in Félines-Minervois, France. All appointments are subject to confirmation.')}</p>
+        <p class="rdv-action"><a class="bouton clair" id="btn-rdv" href="https://cal.com/lamagie/libraires" target="_blank" rel="noopener noreferrer" aria-haspopup="dialog">{both('Prendre rendez-vous', 'Book a meeting')}<span class="sr">{both(' (s’ouvre dans un nouvel onglet)', ' (opens in a new tab)')}</span></a></p>
+        <p class="rdv-conf">{both('La réservation est gérée par Cal.com, service externe : une fenêtre de réservation s’ouvre à votre demande. Votre demande sera confirmée par notre équipe.', 'Booking is handled by Cal.com, an external service: a booking window opens on request. Our team will confirm your request.')}</p>
   </div>
 </section>
 

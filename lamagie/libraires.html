@@ -292,7 +292,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #8a6d2f;outline-offset:3p
 .fiche:target,.fiche.surligne{border-color:#b89a5c;box-shadow:0 0 0 3px rgba(184,154,92,.35),0 6px 20px rgba(90,74,48,.12);}
 .fiche[hidden]{display:none;}
 .fiche .couv{flex:0 0 110px;}
-.fiche .couv img{width:110px;height:auto;aspect-ratio:2/3;object-fit:cover;border:1px solid rgba(184,154,92,.3);background:#f1ead4;}
+.fiche .couv img{width:110px;height:auto;border:1px solid rgba(184,154,92,.3);background:#f1ead4;}
 .fiche .corps{flex:1;min-width:0;}
 .fiche h3{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:1.28rem;line-height:1.2;margin:0 0 2px;color:#3a3220;}
 .fiche .sous-titre{font-style:italic;color:#7a6a48;font-size:.98rem;line-height:1.35;margin:0 0 4px;}
@@ -381,7 +381,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #8a6d2f;outline-offset:3p
       <p class="compteur" id="compteur" aria-live="polite"></p>
       <div class="grille-livres" id="grille"></div>
       <noscript>
-        <p class="t-fr">Le catalogue s&rsquo;affiche avec JavaScript. Titres : Le serment de la lionne (9791098116926), Le rêve sauvage (9791098116957), Les Vers magiques (9782489653021), Le chat qui n&rsquo;avait pas de nom (9791098117039), L&rsquo;Âme en selle (9782959874635), Riding Soul (9782959874659), Roseaux (9782489653014).</p>
+        <p class="t-fr">Le catalogue s&rsquo;affiche avec JavaScript. Titres : Le serment de la lionne (9791098116926), Le rêve sauvage (9791098116957), Les Vers magiques (9782489653021), Le chat qui n&rsquo;avait pas de nom (9791098117039), L&rsquo;Âme en selle (9782959874635), Où es passé l&rsquo;Ô d&rsquo;Hautpoul ? (9782959874673), Riding Soul (9782959874659), Abécédaire des étoiles (9782959874697), Lucide (9791098116988), Roseaux (9782489653014).</p>
       </noscript>
       <p class="note-dispo"><span class="t-fr">Prix publics TTC. Disponibilité et conditions de commande : voir « Commander nos ouvrages ».</span><span class="t-en">Retail prices incl. VAT. Availability and ordering terms: see &ldquo;Order our books&rdquo;.</span></p>
     </section>
@@ -557,7 +557,7 @@ a:focus-visible,button:focus-visible{outline:2px solid #8a6d2f;outline-offset:3p
       d+='<dt>'+both('Prix TTC','Price incl. VAT')+'</dt><dd>'+prix(o.prix)+'</dd>';
       var coll=o.collection?bi(o.collection)+(o.tome?' · '+both('tome '+o.tome,'vol. '+o.tome):''):'';
       var h='<article class="fiche" id="'+o.id+'" data-cats="'+o.categories.join(' ')+'">';
-      h+='<div class="couv"><img src="'+esc(o.couverture)+'" alt="'+esc('Couverture de '+o.titre.fr+' — '+o.auteur)+'" width="110" height="165" loading="lazy" decoding="async"/></div>';
+      h+='<div class="couv"><img src="'+esc(o.couverture)+'" alt="'+esc('Couverture de '+o.titre.fr+' — '+o.auteur)+'" width="110" loading="lazy" decoding="async"/></div>';
       h+='<div class="corps"><h3>'+bi(o.titre)+'</h3>';
       if(o.sousTitre) h+='<p class="sous-titre">'+bi(o.sousTitre)+'</p>';
       h+='<p class="auteurs">'+esc(o.auteur)+(o.illustrateur?' — '+both('illustrations de '+o.illustrateur,'illustrations by '+o.illustrateur):'')+'</p>';

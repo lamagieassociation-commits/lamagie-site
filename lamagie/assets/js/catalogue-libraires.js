@@ -151,6 +151,31 @@ window.CATALOGUE_LIBRAIRES = {
     },
 
     {
+      id: "9782959874673",
+      isbn: "9782959874673",
+      titre: { fr: "Où es passé l'Ô d'Hautpoul ?", en: "Où es passé l'Ô d'Hautpoul ?" },
+      sousTitre: null,
+      auteur: "Anouk Journo & Meichelus",
+      illustrateur: null,
+      collection: { fr: "De la Lune à la Plume", en: "From the Moon to the Quill" },
+      tome: 3,
+      resume: {
+        fr: "Recueil de poésie entre enquête douce, fable rurale et chronique tendre : Hautpoul est devenu Félines-Minervois, et une lettre manquante, l'Ô, devient le fil rouge d'un territoire en quête de sens. Bêtes rescapées, personnages attachants, enfants qui observent et questionnent.",
+        en: "A poetry collection halfway between a gentle investigation, a rural fable and a tender chronicle: Hautpoul has become Félines-Minervois, and a missing letter, the Ô, becomes the common thread of a territory searching for meaning. Rescued animals, endearing characters, and children who observe and question."
+      },
+      publicConseille: null,
+      langue: "fr",
+      pages: 82,
+      format: null,
+      prix: 17.00,
+      couverture: "images/hautpoul.png",
+      categories: ["poesie"],
+      fichePublique: "/poesie",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
       id: "9782959874659",
       isbn: "9782959874659",
       titre: { fr: "Riding Soul", en: "Riding Soul" },
@@ -170,6 +195,56 @@ window.CATALOGUE_LIBRAIRES = {
       prix: 17.00,
       couverture: "images/Riding-%20Soul.jpg",
       categories: ["poesie", "animaux-nature", "anglais"],
+      fichePublique: "/poesie",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
+      id: "9782959874697",
+      isbn: "9782959874697",
+      titre: { fr: "Abécédaire des étoiles", en: "Abécédaire des étoiles" },
+      sousTitre: null,
+      auteur: "Anouk Journo & Meichelus",
+      illustrateur: null,
+      collection: { fr: "De la Lune à la Plume", en: "From the Moon to the Quill" },
+      tome: 6,
+      resume: {
+        fr: "Poésie illustrée à quatre mains, un « chant d'élévation intime » pour se dépasser et gagner en conscience.",
+        en: "Illustrated poetry written by two hands, an \u201cintimate song of elevation\u201d about going beyond oneself and gaining awareness."
+      },
+      publicConseille: null,
+      langue: "fr",
+      pages: 102,
+      format: null,
+      prix: 17.00,
+      couverture: "images/abecedaire.jpg",
+      categories: ["poesie"],
+      fichePublique: "/poesie",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
+      id: "9791098116988",
+      isbn: "9791098116988",
+      titre: { fr: "Lucide", en: "Lucide" },
+      sousTitre: null,
+      auteur: "Meichelus & Anouk Journo",
+      illustrateur: null,
+      collection: { fr: "De la Lune à la Plume", en: "From the Moon to the Quill" },
+      tome: 7,
+      resume: {
+        fr: "Une traversée des grandes traditions (catharisme, gnose, bouddhisme, kabbale) pour interroger ce que signifie rester lucide sans se durcir, résister sans juger, puis des textes plus intimes : le désir, l'amour, la rupture. Des poèmes tournés vers le vivant, avec les illustrations de Meichelus (graphite, aquarelle, encre).",
+        en: "A crossing of the great traditions (Catharism, Gnosticism, Buddhism, Kabbalah) asking what it means to stay lucid without hardening and to resist without judging, followed by more intimate texts on desire, love and separation. Poems turned towards the living world, with illustrations by Meichelus (graphite, watercolour, ink)."
+      },
+      publicConseille: null,
+      langue: "fr",
+      pages: 116,
+      format: "21 × 21 cm",
+      prix: 17.00,
+      couverture: "images/lucide.png",
+      categories: ["poesie"],
       fichePublique: "/poesie",
       distribution: "BoD (réseau SODIS)",
       verification: { statut: "a-confirmer", date: null }

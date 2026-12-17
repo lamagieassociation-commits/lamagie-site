@@ -169,7 +169,7 @@ window.CATALOGUE_LIBRAIRES = {
       format: null,
       prix: 17.00,
       couverture: "images/libraires/9782959874673.jpg",
-      categories: ["poesie", "animaux-nature"],
+      categories: ["poesie"],
       fichePublique: "/poesie",
       distribution: "BoD (réseau SODIS)",
       verification: { statut: "a-confirmer", date: null }

@@ -201,6 +201,31 @@ window.CATALOGUE_LIBRAIRES = {
     },
 
     {
+      id: "9782959874666",
+      isbn: "9782959874666",
+      titre: { fr: "Mots en aparté", en: "Mots en aparté" },
+      sousTitre: null,
+      auteur: "Michel Bonnin",
+      illustrateur: null,
+      collection: { fr: "De la Lune à la Plume", en: "From the Moon to the Quill" },
+      tome: 5,
+      resume: {
+        fr: "Un regard sensible sur le monde qui nous entoure : dans le vent d’automne, la valse d’une feuille tourmente le ciel. Poésie et peinture avancent dans un même souffle, au rythme de la nature et de la mémoire.",
+        en: "A sensitive look at the world around us: in the autumn wind, the waltz of a leaf stirs the sky. Poetry and painting move in a single breath, to the rhythm of nature and memory."
+      },
+      publicConseille: null,
+      langue: "fr",
+      pages: 62,
+      format: "Couverture souple",
+      prix: 17.00, /* PROVISOIRE : à confirmer avec BoD avant publication */
+      couverture: "images/libraires/9782959874666.jpg",
+      categories: ["poesie"],
+      fichePublique: "/poesie",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
       id: "9782959874697",
       isbn: "9782959874697",
       titre: { fr: "Abécédaire des étoiles", en: "Abécédaire des étoiles" },
@@ -271,6 +296,56 @@ window.CATALOGUE_LIBRAIRES = {
       couverture: "images/libraires/9782489653014.jpg",
       categories: ["poesie", "nouveautes"],
       fichePublique: "/poesie",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
+      id: "9782959874680",
+      isbn: "9782959874680",
+      titre: { fr: "Mort en prison", en: "Mort en prison" },
+      sousTitre: null,
+      auteur: "Jean-Pierre Montaron",
+      illustrateur: null,
+      collection: { fr: "Immersion", en: "Immersion" },
+      tome: 1,
+      resume: {
+        fr: "Jour de rentrée à la prison de Fleury-Mérogis : le narrateur prépare de jeunes détenus au brevet des collèges. Peu à peu, il sent que quelque chose ne tourne pas rond, jusqu’au jour où un collègue est retrouvé mort dans sa classe. Un roman inspiré en partie de faits réels.",
+        en: "First day of term at Fleury-Mérogis prison: the narrator is preparing young inmates for their school-leaving exam. Little by little he senses that something is wrong, until a colleague is found dead in his classroom. A novel partly inspired by real events."
+      },
+      publicConseille: null,
+      langue: "fr",
+      pages: 102,
+      format: "Couverture souple",
+      prix: 12.00,
+      couverture: "images/libraires/9782959874680.jpg",
+      categories: ["temoignages"],
+      fichePublique: "/collection-immersion",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
+      id: "9791098117091",
+      isbn: "9791098117091",
+      titre: { fr: "La Baraka", en: "La Baraka" },
+      sousTitre: null,
+      auteur: "Olivier Julien",
+      illustrateur: null,
+      collection: { fr: "Raconter le monde", en: "Telling the world" },
+      tome: 3,
+      resume: {
+        fr: "Mars 2020 : Olivier Julien apprend qu’il est atteint d’un cancer du rein de stade IV. Six années de combat, de rechutes et d’espoirs, portées par l’amour des siens et des rencontres extraordinaires. Un témoignage lumineux sur la maladie, et surtout sur la vie.",
+        en: "March 2020: Olivier Julien learns he has stage IV kidney cancer. Six years of struggle, relapses and hope, carried by the love of his family and by extraordinary encounters. A luminous testimony about illness, and above all about life."
+      },
+      publicConseille: null,
+      langue: "fr",
+      pages: 134,
+      format: "Couverture souple",
+      prix: 14.90,
+      couverture: "images/libraires/9791098117091.jpg",
+      categories: ["temoignages", "nouveautes"],
+      fichePublique: "/collection-raconter-le-monde",
       distribution: "BoD (réseau SODIS)",
       verification: { statut: "a-confirmer", date: null }
     }

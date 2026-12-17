@@ -32,6 +32,7 @@ def section_de(o):
     c = (o.get('collection') or {}).get('fr', '').lower()
     if 'lune' in c: return 'poesie'
     if c.startswith('valrêve') or c.startswith('amis-mots'): return 'jeunesse'
+    if c.startswith('immersion') or c.startswith('raconter'): return 'temoignages'
     return 'autres'
 
 SECTIONS = [
@@ -40,8 +41,11 @@ SECTIONS = [
      ('Des histoires pour découvrir, comprendre et aimer le monde animal.', 'Stories to discover, understand and love the animal world.')),
     ('poesie', 'collection-poesie', '02',
      ('De la lune à la plume', 'De la lune à la plume'),
-     ("Poésie illustrée d'Anouk Journo et de Meichelus.", 'Illustrated poetry by Anouk Journo and Meichelus.')),
-    ('autres', 'collection-autres', '03',
+     ("Poésie et poésie illustrée : Anouk Journo, Meichelus et auteurs accompagnés par L’AMagie.", 'Poetry and illustrated poetry: Anouk Journo, Meichelus and authors supported by L’AMagie.')),
+    ('temoignages', 'collection-temoignages', '03',
+     ('Témoignages et récits', 'Testimonies and narratives'),
+     ('Des voix d’auteurs accompagnés par L’AMagie, pour un lectorat adulte.', 'Voices of authors supported by L’AMagie, for adult readers.')),
+    ('autres', 'collection-autres', '04',
      ('Autres collections et publications', 'Other collections and publications'),
      ("D'autres univers, d'autres collections.", 'Other worlds, other collections.')),
 ]
@@ -51,6 +55,7 @@ CATS = [
     ('romans-albums', 'Romans et albums', 'Novels and picture books'),
     ('animaux-nature', 'Animaux et nature', 'Animals and nature'),
     ('poesie', 'Poésie illustrée', 'Illustrated poetry'),
+    ('temoignages', 'Témoignages et récits', 'Testimonies and narratives'),
     ('anglais', 'Ouvrages en anglais', 'English-language books'),
     ('nouveautes', 'Nouveautés', 'New titles'),
 ]

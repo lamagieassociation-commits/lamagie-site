@@ -329,7 +329,8 @@ def page(variante, final=False):
 if __name__ == '__main__':
     if '--final' in sys.argv:
         v = sys.argv[sys.argv.index('--final') + 1]
-        open(os.path.join(SITE, 'libraires.html'), 'w', encoding='utf8').write(page(v, final=True))
+        contenu = page(v, final=True)   # calculé avant l'ouverture du fichier (le pied de page est lu dans l'ancienne version)
+        open(os.path.join(SITE, 'libraires.html'), 'w', encoding='utf8').write(contenu)
         print('libraires.html écrit (variante %s)' % v)
     else:
         for v in 'AB':

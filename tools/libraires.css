@@ -139,6 +139,7 @@ dl.tech dd{font-size:1.02rem;font-feature-settings:"lnum" 1;}
 .liste-selection{list-style:none;}
 .liste-selection li{display:grid;grid-template-columns:1fr auto auto;gap:4px 16px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--filet);}
 .liste-selection .t{font-weight:600;}
+.liste-selection .lien{justify-self:start;}
 .liste-selection .m{font-variant-numeric:lining-nums tabular-nums;font-size:.95rem;color:var(--douce);}
 .vide{font-style:italic;color:var(--douce);}
 .panneau-actions{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:18px;}

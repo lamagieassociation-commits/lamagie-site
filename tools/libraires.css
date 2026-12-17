@@ -133,6 +133,7 @@ dl.tech dd{font-size:1.02rem;font-feature-settings:"lnum" 1;}
 .autres-moyens a{border-bottom:1px solid var(--or);color:var(--vert);font-weight:700;padding:2px 0;}
 .autres-moyens a:hover{color:var(--encre);}
 .autres-moyens a::after{content:' ↗';}
+.autres-moyens a.ft::after{content:none;}
 
 /* ---- rendez-vous professionnel (lien vers Cal.com) ---- */
 .rdv-cadre{text-align:center;padding:34px 32px 30px;}

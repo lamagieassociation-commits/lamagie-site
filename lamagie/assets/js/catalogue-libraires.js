@@ -217,7 +217,7 @@ window.CATALOGUE_LIBRAIRES = {
       langue: "fr",
       pages: 62,
       format: "Couverture souple",
-      prix: 17.00, /* PROVISOIRE : à confirmer avec BoD avant publication */
+      prix: 17.00,
       couverture: "images/libraires/9782959874666.jpg",
       categories: ["poesie"],
       fichePublique: "/poesie",

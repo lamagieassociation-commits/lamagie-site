@@ -1,0 +1,204 @@
+/* =====================================================================
+   L'AMagie — Catalogue professionnel (Espace libraires)
+   Source unique de la page /libraires  (V1 — option B : fichier autonome).
+
+   COMMENT AJOUTER UN OUVRAGE
+   1. Copier un bloc { ... } dans OEUVRES_LIBRAIRES, en changer les valeurs.
+   2. L'ISBN papier (13 chiffres, sans tiret) sert d'identifiant ET d'ancre :
+      https://www.l-amagie.art/libraires#<ISBN>
+   3. Déposer la couverture dans lamagie/images/ et renseigner "couverture".
+   4. Un champ inconnu reste à null : il n'est alors pas affiché.
+   5. Ne mettre "verification.statut" à "confirme" qu'après confirmation
+      écrite du référencement (Dilicom/Électre) et de la commande (SODIS).
+
+   CATÉGORIES (filtres et ancres de campagne) :
+   jeunesse · romans-albums · animaux-nature · poesie · anglais · nouveautes
+   ===================================================================== */
+
+window.CATALOGUE_LIBRAIRES = {
+
+  /* Catalogue PDF : renseigner l'URL (ex. "/assets/catalogue-lamagie.pdf")
+     pour faire apparaître le bouton de téléchargement. null = rien d'affiché. */
+  cataloguePdf: null,
+
+  derniereMiseAJour: "2026-12-17",
+
+  oeuvres: [
+
+    {
+      id: "9791098116926",
+      isbn: "9791098116926",
+      titre: { fr: "Le serment de la lionne", en: "Le serment de la lionne" },
+      sousTitre: { fr: "Valrêve, le refuge des animaux libres", en: "Valrêve, the sanctuary of free animals" },
+      auteur: "Anouk Journo",
+      illustrateur: null,
+      collection: { fr: "Valrêve, le refuge des animaux libres", en: "Valrêve, the sanctuary of free animals" },
+      tome: 1,
+      resume: {
+        fr: "En Normandie, le refuge de Valrêve accueille des animaux sauvages marqués par la souffrance et l'enfermement. Le vétérinaire Antoine Beaucaire s'y installe avec ses enfants, Izia et Jawau, dont le regard sur le monde va changer. Un roman inspiré de faits réels, sur la protection animale et la puissance du lien.",
+        en: "In Normandy, the Valrêve sanctuary takes in wild animals scarred by suffering and captivity. Vet Antoine Beaucaire moves there with his children, Izia and Jawau, and their view of the world is about to change. A novel inspired by real events about animal protection and the power of bonds."
+      },
+      publicConseille: null,
+      langue: "fr",
+      pages: 332,
+      format: "Couverture souple",
+      prix: 16.90,
+      couverture: "images/serment-lionne.jpg",
+      categories: ["jeunesse", "romans-albums", "animaux-nature"],
+      fichePublique: "/collection-jeunesse",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
+      id: "9791098116957",
+      isbn: "9791098116957",
+      titre: { fr: "Le rêve sauvage", en: "Le rêve sauvage" },
+      sousTitre: { fr: "Valrêve, le refuge des animaux libres", en: "Valrêve, the sanctuary of free animals" },
+      auteur: "Anouk Journo",
+      illustrateur: null,
+      collection: { fr: "Valrêve, le refuge des animaux libres", en: "Valrêve, the sanctuary of free animals" },
+      tome: 2,
+      resume: {
+        fr: "Au cœur de Valrêve, un refuge où lions, éléphants et autres animaux sauvages vivent libres et protégés.",
+        en: "At the heart of Valrêve, a sanctuary where lions, elephants and other wild animals live free and protected."
+      },
+      publicConseille: null,
+      langue: "fr",
+      pages: 330,
+      format: null,
+      prix: 16.90,
+      couverture: "images/reve-sauvage.jpg",
+      categories: ["jeunesse", "romans-albums", "animaux-nature"],
+      fichePublique: "/collection-jeunesse",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
+      id: "9782489653021",
+      isbn: "9782489653021",
+      titre: { fr: "Les Vers magiques", en: "Les Vers magiques" },
+      sousTitre: null,
+      auteur: "Anouk Journo",
+      illustrateur: null,
+      collection: { fr: "Orionis", en: "Orionis" },
+      tome: null,
+      resume: {
+        fr: "La veille de l'opération du cœur de sa petite sœur, le beagle Truffe disparaît. Nino, 11 ans, part à sa recherche et découvre Orionis, un monde où les arbres bougent et où les chiens parlent. Sa seule arme : les mots.",
+        en: "The day before his little sister's heart operation, Truffe the beagle disappears. Eleven-year-old Nino sets out to find him and discovers Orionis, a world where trees move and dogs talk. His only weapon: words."
+      },
+      publicConseille: { fr: "Dès 9 ans", en: "Ages 9 and up" },
+      langue: "fr",
+      pages: 118,
+      format: null,
+      prix: 12.00,
+      couverture: "images/les-vers-magiques.jpg",
+      categories: ["jeunesse", "romans-albums", "animaux-nature"],
+      fichePublique: "/collection-jeunesse",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
+      id: "9791098117039",
+      isbn: "9791098117039",
+      titre: { fr: "Le chat qui n'avait pas de nom", en: "Le chat qui n'avait pas de nom" },
+      sousTitre: null,
+      auteur: "Anouk Journo",
+      illustrateur: "Meichelus",
+      collection: { fr: "Amis-Mots", en: "Amis-Mots" },
+      tome: 1,
+      resume: {
+        fr: "Une histoire vraie : un grand chat noir, seul dans un village, découvre ce que c'est qu'être aimé grâce à deux enfants.",
+        en: "A true story: a big black cat, alone in a village, discovers what it means to be loved, thanks to two children."
+      },
+      publicConseille: null,
+      langue: "fr",
+      pages: 36,
+      format: null,
+      prix: 12.00,
+      couverture: "images/chat-sans-nom.jpg",
+      categories: ["jeunesse", "romans-albums", "animaux-nature"],
+      fichePublique: "/collection-jeunesse",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
+      id: "9782959874635",
+      isbn: "9782959874635",
+      titre: { fr: "L'Âme en selle", en: "L'Âme en selle" },
+      sousTitre: null,
+      auteur: "Anouk Journo & Meichelus",
+      illustrateur: null,
+      collection: { fr: "De la Lune à la Plume", en: "From the Moon to the Quill" },
+      tome: 1,
+      resume: {
+        fr: "Poèmes et illustrations nés de voyages en caravane avec un chien et un chat : une ode à la nature et aux petites choses simples.",
+        en: "Poems and illustrations born of caravan journeys with a dog and a cat: an ode to nature and to life's small, simple things."
+      },
+      publicConseille: null,
+      langue: "fr",
+      pages: 78,
+      format: null,
+      prix: 12.00,
+      couverture: "images/lame-en-selle.png",
+      categories: ["poesie", "animaux-nature"],
+      fichePublique: "/poesie",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
+      id: "9782959874659",
+      isbn: "9782959874659",
+      titre: { fr: "Riding Soul", en: "Riding Soul" },
+      sousTitre: null,
+      auteur: "Anouk Journo & Meichelus",
+      illustrateur: null,
+      collection: { fr: "De la Lune à la Plume", en: "From the Moon to the Quill" },
+      tome: 4,
+      resume: {
+        fr: "Poésie illustrée en anglais, nourrie des voyages en caravane avec un chien et un chat : une ode à la nature et aux rencontres simples.",
+        en: "Illustrated poetry in English, drawn from caravan journeys with a dog and a cat: an ode to nature and to simple encounters."
+      },
+      publicConseille: null,
+      langue: "en",
+      pages: 78,
+      format: null,
+      prix: 17.00,
+      couverture: "images/Riding-%20Soul.jpg",
+      categories: ["poesie", "animaux-nature", "anglais"],
+      fichePublique: "/poesie",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
+      id: "9782489653014",
+      isbn: "9782489653014",
+      titre: { fr: "Roseaux", en: "Roseaux" },
+      sousTitre: null,
+      auteur: "Anouk Journo & Meichelus",
+      illustrateur: null,
+      collection: { fr: "De la Lune à la Plume", en: "From the Moon to the Quill" },
+      tome: 8,
+      resume: {
+        fr: "Poésie illustrée sur la nature et les animaux, avec un carnet de voyage poétique au Yukon.",
+        en: "Illustrated poetry about nature and animals, including a poetic travel journal from the Yukon."
+      },
+      publicConseille: null,
+      langue: "fr",
+      pages: 124,
+      format: null,
+      prix: 15.00,
+      couverture: "images/roseaux.jpg",
+      categories: ["poesie", "animaux-nature", "nouveautes"],
+      fichePublique: "/poesie",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    }
+
+  ]
+};

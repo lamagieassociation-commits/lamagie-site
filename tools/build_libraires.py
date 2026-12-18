@@ -234,6 +234,11 @@ def page(variante, final=False):
   <p class="acces-commande"><a href="#commander">{both('Commandes professionnelles : voir les modalités', 'Professional orders: how to order')}</a></p>
 </section>
 
+<div class="bandeau-journal" id="bandeau-journal" aria-hidden="true">
+  <img src="/media/journal-amagie.jpg" alt="" width="1280" height="720" decoding="async">
+  <video muted playsinline preload="none" data-src="/media/journal-amagie.mp4" data-src-webm="/media/journal-amagie.webm"></video>
+</div>
+
 <section id="catalogue" class="catalogue" aria-labelledby="titre-catalogue">
   <h2 id="titre-catalogue" class="sr">{both('Catalogue', 'Catalogue')}</h2>
   <div class="barre-filtres">

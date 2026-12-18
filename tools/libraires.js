@@ -212,5 +212,19 @@
     });
   })();
 
+  /* Bandeau animé : une seule lecture, sans son ; image fixe si l'utilisateur limite les animations ou les données */
+  (function(){
+    var b=document.getElementById('bandeau-journal'); if(!b) return;
+    var v=b.querySelector('video'); if(!v) return;
+    var cn=navigator.connection||{};
+    var sobre=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||cn.saveData||/(^|-)2g$/.test(cn.effectiveType||'');
+    if(sobre){ v.remove(); return; }
+    v.addEventListener('playing',function(){ b.classList.add('joue'); });
+    v.addEventListener('ended',function(){ b.classList.remove('joue'); b.classList.add('fini'); });
+    v.addEventListener('error',function(){ v.remove(); });
+    v.src=(v.canPlayType('video/mp4; codecs="avc1.42E01E"')||!v.getAttribute('data-src-webm'))?v.getAttribute('data-src'):v.getAttribute('data-src-webm');
+    var pr=v.play(); if(pr&&pr.catch) pr.catch(function(){ v.remove(); });
+  })();
+
   surHash();
 })();

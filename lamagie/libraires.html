@@ -263,6 +263,19 @@ body.avec-barre .annonce{bottom:74px;}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto;}.annonce{transition:none;}}
 
+/* Bandeau animé « Le Journal de L'AMagie » : bords adoucis, lecture unique */
+.bandeau-journal{position:relative;margin:22px auto 8px;max-width:1100px;aspect-ratio:16/6.2;overflow:hidden;
+  -webkit-mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);
+  -webkit-mask-composite:source-in;
+  mask-image:linear-gradient(to right,transparent,#000 7%,#000 93%,transparent),linear-gradient(to bottom,transparent,#000 14%,#000 86%,transparent);
+  mask-composite:intersect;}
+.bandeau-journal img,.bandeau-journal video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 58%;display:block;}
+.bandeau-journal video{opacity:0;transition:opacity 1.4s ease;}
+.bandeau-journal.joue video{opacity:1;}
+.bandeau-journal.fini video{opacity:0;}
+@media (max-width:600px){.bandeau-journal{aspect-ratio:16/8;margin-top:14px;}}
+@media (prefers-reduced-motion:reduce){.bandeau-journal video{display:none;}}
+
 </style>
 </head>
 <body class="v-b">
@@ -295,6 +308,11 @@ body.avec-barre .annonce{bottom:74px;}
   <p class="t-en">An independent, non-profit publishing house, L’AMagie supports authors and illustrators who explore the living world, the imagination and poetry. This space is for booksellers, book-trade networks and partner venues whose activity matches our editorial line.</p>
   <p class="acces-commande"><a href="#commander"><span class="t-fr">Commandes professionnelles : voir les modalités</span><span class="t-en">Professional orders: how to order</span></a></p>
 </section>
+
+<div class="bandeau-journal" id="bandeau-journal" aria-hidden="true">
+  <img src="/media/journal-amagie.jpg" alt="" width="1280" height="720" decoding="async">
+  <video muted playsinline preload="none" data-src="/media/journal-amagie.mp4" data-src-webm="/media/journal-amagie.webm"></video>
+</div>
 
 <section id="catalogue" class="catalogue" aria-labelledby="titre-catalogue">
   <h2 id="titre-catalogue" class="sr"><span class="t-fr">Catalogue</span><span class="t-en">Catalogue</span></h2>
@@ -928,6 +946,20 @@ body.avec-barre .annonce{bottom:74px;}
         minuteur=setTimeout(secours,10000);
       }catch(err){ secours(); }
     });
+  })();
+
+  /* Bandeau animé : une seule lecture, sans son ; image fixe si l'utilisateur limite les animations ou les données */
+  (function(){
+    var b=document.getElementById('bandeau-journal'); if(!b) return;
+    var v=b.querySelector('video'); if(!v) return;
+    var cn=navigator.connection||{};
+    var sobre=(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)||cn.saveData||/(^|-)2g$/.test(cn.effectiveType||'');
+    if(sobre){ v.remove(); return; }
+    v.addEventListener('playing',function(){ b.classList.add('joue'); });
+    v.addEventListener('ended',function(){ b.classList.remove('joue'); b.classList.add('fini'); });
+    v.addEventListener('error',function(){ v.remove(); });
+    v.src=(v.canPlayType('video/mp4; codecs="avc1.42E01E"')||!v.getAttribute('data-src-webm'))?v.getAttribute('data-src'):v.getAttribute('data-src-webm');
+    var pr=v.play(); if(pr&&pr.catch) pr.catch(function(){ v.remove(); });
   })();
 
   surHash();

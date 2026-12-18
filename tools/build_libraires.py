@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-Génère la page « Espace libraires » de L'AMagie à partir du catalogue
+Génère la page « Libraires & Partenaires » de L'AMagie à partir du catalogue
 (lamagie/assets/js/catalogue-libraires.js) : le contenu essentiel des fiches
 (titre, auteur, ISBN, prix, pages...) est écrit directement dans le HTML.
 
@@ -148,7 +148,7 @@ def selection_nature():
 
 def jsonld(canonical):
     ld = {'@context': 'https://schema.org', '@type': 'CollectionPage',
-          'name': "Espace libraires – Catalogue professionnel | Éditions L’AMagie",
+          'name': "Libraires & Partenaires – Catalogue professionnel | Éditions L’AMagie",
           'url': canonical, 'inLanguage': ['fr', 'en'],
           'isPartOf': {'@type': 'WebSite', 'name': 'L’AMagie', 'url': 'https://www.l-amagie.art/'},
           'publisher': {'@type': 'Organization', 'name': 'Éditions L’AMagie', 'url': 'https://www.l-amagie.art/'},
@@ -184,13 +184,13 @@ def page(variante, final=False):
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="google" content="notranslate">
 <meta http-equiv="Content-Language" content="fr">
-{robots}<title>Espace libraires – Catalogue professionnel | Éditions L'AMagie</title>
+{robots}<title>Libraires &amp; Partenaires – Catalogue professionnel | Éditions L'AMagie</title>
 <link rel="canonical" href="{canonical}">
-<meta name="description" content="Découvrez le catalogue professionnel des éditions L'AMagie, maison d'édition indépendante : littérature jeunesse, animaux, nature, poésie illustrée et commandes libraires.">
+<meta name="description" content="Découvrez le catalogue professionnel des éditions L'AMagie, maison d'édition indépendante : littérature jeunesse, animaux, nature, poésie illustrée, commandes libraires et partenariats.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="L'AMagie">
 <meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Espace libraires – Éditions L'AMagie">
+<meta property="og:title" content="Libraires &amp; Partenaires – Éditions L'AMagie">
 <meta property="og:description" content="Catalogue professionnel, ISBN, prix publics et commandes libraires : littérature jeunesse, animaux et nature, poésie illustrée.">
 <meta property="og:url" content="{canonical}">
 <meta property="og:image" content="https://www.l-amagie.art/images/logo-amagie.png">
@@ -213,13 +213,14 @@ def page(variante, final=False):
     <div class="toggle-langue"><button class="lang-btn active" data-lang="fr" type="button" aria-label="Français">FR</button><button class="lang-btn" data-lang="en" type="button" aria-label="English">EN</button></div>
   </div>
   <div class="hero">
-    <h1><span class="eyebrow">{both('Espace libraires', 'Booksellers’ area')}<span class="sr"> – </span></span>{both('Catalogue professionnel', 'Professional catalogue')}</h1>
+    <h1><span class="eyebrow">{both('Libraires & Partenaires', 'Booksellers & Partners')}<span class="sr"> – </span></span>{both('Catalogue professionnel', 'Professional catalogue')}</h1>
     <p class="sous-titre-page">{both('Littérature · Imaginaire · Nature · Poésie', 'Literature · Imagination · Nature · Poetry')}</p>
   </div>
   <nav class="nav-page" aria-label="Navigation de la page">
     <a href="#catalogue">{both('Le catalogue', 'The catalogue')}</a>
     <a href="#collection-jeunesse">{both('Les collections', 'Collections')}</a>
     <a href="#commander">{both('Commandes', 'Orders')}</a>
+    <a href="#partenaires">{both('Partenaires', 'Partners')}</a>
     <a href="#contact">{both('Contact', 'Contact')}</a>
     <button type="button" class="nav-selection" data-ouvrir-selection>{both('Ma sélection libraire', 'My booksellers’ selection')} <span class="compte" data-compte>0</span></button>
   </nav>
@@ -228,8 +229,8 @@ def page(variante, final=False):
 <main id="main">
 
 <section class="intro" aria-label="Présentation">
-  <p class="t-fr">Maison d’édition associative et indépendante, L’AMagie accompagne des auteurs et des illustrateurs qui explorent le vivant, l’imaginaire et la poésie. Cet espace s’adresse aux libraires et aux professionnels du livre.</p>
-  <p class="t-en">An independent, non-profit publishing house, L’AMagie supports authors and illustrators who explore the living world, the imagination and poetry. This space is for booksellers and book professionals.</p>
+  <p class="t-fr">Maison d’édition associative et indépendante, L’AMagie accompagne des auteurs et des illustrateurs qui explorent le vivant, l’imaginaire et la poésie. Cet espace s’adresse aux libraires, aux réseaux professionnels du livre et aux lieux partenaires dont l’activité rejoint notre ligne éditoriale.</p>
+  <p class="t-en">An independent, non-profit publishing house, L’AMagie supports authors and illustrators who explore the living world, the imagination and poetry. This space is for booksellers, book-trade networks and partner venues whose activity matches our editorial line.</p>
   <p class="acces-commande"><a href="#commander">{both('Commandes professionnelles : voir les modalités', 'Professional orders: how to order')}</a></p>
 </section>
 
@@ -277,6 +278,15 @@ def page(variante, final=False):
   </div>
 </section>
 
+<section class="bloc" id="partenaires" aria-labelledby="titre-partenaires">
+  <h2 id="titre-partenaires"><span class="orn" aria-hidden="true">❦</span> {both('Librairies, réseaux et lieux partenaires', 'Bookshops, networks and partner venues')}</h2>
+  <p class="t-fr">L’AMagie souhaite tisser, pas à pas, des relations durables avec des librairies indépendantes, des réseaux professionnels du livre et des lieux dont l’activité rejoint notre ligne éditoriale : nature, animaux, poésie, art, transmission. Chaque collaboration se construit au cas par cas, dans le respect de notre fonctionnement associatif et de notre indépendance éditoriale.</p>
+  <p class="t-en">L’AMagie wishes to build lasting relationships, step by step, with independent bookshops, book-trade networks and venues whose activity matches our editorial line: nature, animals, poetry, art and cultural transmission. Each collaboration is shaped case by case, in keeping with our non-profit way of working and our editorial independence.</p>
+  <p class="t-fr">Vous représentez une librairie, un réseau ou un lieu et souhaitez en parler ? Réservez un échange ci-dessous ou écrivez-nous.</p>
+  <p class="t-en">Do you represent a bookshop, a network or a venue and would like to talk? Book a conversation below or write to us.</p>
+  <p class="rdv-action"><a class="bouton clair" href="/contact?objet=partenariat">{both('Proposer un partenariat', 'Suggest a partnership')}</a></p>
+</section>
+
 <section class="bloc" id="rencontres" aria-labelledby="titre-rencontres">
   <h2 id="titre-rencontres"><span class="orn" aria-hidden="true">❦</span> {both('Rencontrer nos auteurs', 'Meet our authors')}</h2>
   <p class="t-fr">L’AMagie souhaite développer des relations privilégiées avec les libraires et les acteurs culturels. Des rencontres, dédicaces, lectures ou animations autour de nos publications peuvent être envisagées près de Félines-Minervois (Occitanie) ou à distance, en visioconférence. Les modalités, les frais de déplacement et la rémunération de l’intervention se décident ensemble, selon les disponibilités de nos auteurs et illustrateurs.</p>
@@ -304,6 +314,7 @@ def page(variante, final=False):
       lamagieeditions@gmail.com
     </address>
     <a class="bouton" href="/contact?objet=commande">{both('Contacter les éditions L’AMagie', 'Contact L’AMagie Editions')}</a>
+    <p class="rdv-conf">{both('Les informations transmises par le formulaire ne servent qu’à répondre à votre demande.', 'The information you send through the form is used only to answer your request.')}</p>
   </div>
 </section>
 

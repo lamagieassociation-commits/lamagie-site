@@ -289,6 +289,7 @@ def page(variante, final=False):
   <p class="t-fr">Vous souhaitez proposer nos ouvrages dans votre établissement ? Échangeons autour de votre projet.</p>
   <p class="t-en">Would you like to offer our books in your establishment? Let’s talk about your project.</p>
   <p class="rdv-action"><a class="bouton clair" href="/contact?objet=partenariat">{both('Proposer un partenariat', 'Suggest a partnership')}</a></p>
+  <p class="rdv-conf">{both('Un simple message suffit : nous vous répondons personnellement, sans engagement.', 'A simple message is enough: we will reply personally, with no commitment.')}</p>
 </section>
 
 <section class="bloc" id="rencontres" aria-labelledby="titre-rencontres">

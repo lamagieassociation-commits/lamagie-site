@@ -222,6 +222,7 @@
     v.addEventListener('playing',function(){ b.classList.add('joue'); });
     v.addEventListener('ended',function(){ b.classList.remove('joue'); b.classList.add('fini'); });
     v.addEventListener('error',function(){ v.remove(); });
+    b.addEventListener('click',function(){ if(!b.classList.contains('fini')) return; b.classList.remove('fini'); try{ v.currentTime=0; var q=v.play(); if(q&&q.catch) q.catch(function(){ b.classList.add('fini'); }); }catch(e){ b.classList.add('fini'); } });
     v.src=(v.canPlayType('video/mp4; codecs="avc1.42E01E"')||!v.getAttribute('data-src-webm'))?v.getAttribute('data-src'):v.getAttribute('data-src-webm');
     var pr=v.play(); if(pr&&pr.catch) pr.catch(function(){ v.remove(); });
   })();

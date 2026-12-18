@@ -236,6 +236,7 @@ def page(variante, final=False):
 
 <div class="bandeau-journal" id="bandeau-journal" aria-hidden="true">
   <img src="/media/journal-amagie.jpg" alt="" width="1280" height="720" decoding="async">
+  <span class="rejouer" aria-hidden="true">↻</span>
   <video muted playsinline preload="none" data-src="/media/journal-amagie.mp4" data-src-webm="/media/journal-amagie.webm"></video>
 </div>
 

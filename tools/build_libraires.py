@@ -280,10 +280,14 @@ def page(variante, final=False):
 
 <section class="bloc" id="partenaires" aria-labelledby="titre-partenaires">
   <h2 id="titre-partenaires"><span class="orn" aria-hidden="true">❦</span> {both('Librairies, réseaux et lieux partenaires', 'Bookshops, networks and partner venues')}</h2>
-  <p class="t-fr">L’AMagie souhaite tisser, pas à pas, des relations durables avec des librairies indépendantes, des réseaux professionnels du livre et des lieux dont l’activité rejoint notre ligne éditoriale : nature, animaux, poésie, art, transmission. Chaque collaboration se construit au cas par cas, dans le respect de notre fonctionnement associatif et de notre indépendance éditoriale.</p>
-  <p class="t-en">L’AMagie wishes to build lasting relationships, step by step, with independent bookshops, book-trade networks and venues whose activity matches our editorial line: nature, animals, poetry, art and cultural transmission. Each collaboration is shaped case by case, in keeping with our non-profit way of working and our editorial independence.</p>
-  <p class="t-fr">Vous représentez une librairie, un réseau ou un lieu et souhaitez en parler ? Réservez un échange ci-dessous ou écrivez-nous.</p>
-  <p class="t-en">Do you represent a bookshop, a network or a venue and would like to talk? Book a conversation below or write to us.</p>
+  <p class="t-fr">L’AMagie souhaite tisser, pas à pas, des relations durables avec les librairies indépendantes, les réseaux professionnels du livre et les établissements dont l’activité rejoint notre ligne éditoriale : nature, animaux, poésie, art et transmission.</p>
+  <p class="t-en">L’AMagie wishes to build lasting relationships, step by step, with independent bookshops, book-trade networks and establishments whose activity matches our editorial line: nature, animals, poetry, art and cultural transmission.</p>
+  <p class="t-fr">Librairies spécialisées, cafés animaliers, boutiques de musées, parcs animaliers, maisons de la nature ou autres lieux de découverte et de transmission : nos publications peuvent enrichir votre offre culturelle.</p>
+  <p class="t-en">Specialist bookshops, animal cafés, museum shops, animal parks, nature centres or other places of discovery and cultural transmission: our publications can enrich what you offer your visitors.</p>
+  <p class="t-fr">Chaque collaboration se construit au cas par cas, dans le respect de notre fonctionnement associatif et de notre indépendance éditoriale.</p>
+  <p class="t-en">Each collaboration is shaped case by case, in keeping with our non-profit way of working and our editorial independence.</p>
+  <p class="t-fr">Vous souhaitez proposer nos ouvrages dans votre établissement ? Échangeons autour de votre projet.</p>
+  <p class="t-en">Would you like to offer our books in your establishment? Let’s talk about your project.</p>
   <p class="rdv-action"><a class="bouton clair" href="/contact?objet=partenariat">{both('Proposer un partenariat', 'Suggest a partnership')}</a></p>
 </section>
 

@@ -31,7 +31,7 @@ def prix(p): return f'{p:.2f}'.replace('.', ',') + '\u00a0€'
 def section_de(o):
     c = (o.get('collection') or {}).get('fr', '').lower()
     if 'lune' in c: return 'poesie'
-    if c.startswith('valrêve') or c.startswith('amis-mots'): return 'jeunesse'
+    if c.startswith('valrêve') or c.startswith('amis-mots') or c.startswith('la mode'): return 'jeunesse'
     if c.startswith('immersion') or c.startswith('raconter'): return 'temoignages'
     return 'autres'
 

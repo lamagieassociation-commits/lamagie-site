@@ -101,6 +101,31 @@ window.CATALOGUE_LIBRAIRES = {
     },
 
     {
+      id: "9782959874642",
+      isbn: "9782959874642",
+      titre: { fr: "Strass et Stress", en: "Strass et Stress" },
+      sousTitre: { fr: "La mode, Londres et moi. Tome 1", en: "Fashion, London and me. Book 1" },
+      auteur: "Anouk Journo",
+      illustrateur: null,
+      collection: { fr: "La mode, Londres et moi", en: "Fashion, London and me" },
+      tome: 1,
+      resume: {
+        fr: "Passionnée de mode, Jade, 18 ans, intègre une prestigieuse école de stylisme à Londres. Elle s'installe avec son chat Didon, en colocation avec Cara, graphiste, et Sienna, mannequin. Engagée dans le mouvement « trashion » (la mode, mais pas à n'importe quel prix), elle crée et se démène, sans se douter de l'affreuse trahison qui l'attend. Tome 1 d'une trilogie inspirée de faits réels.",
+        en: "Fashion-mad Jade, 18, joins a prestigious fashion school in London. She moves in with her cat Didon and flatmates Cara, a graphic designer, and Sienna, a model. Committed to the “trashion” movement (fashion, but not at any price), she creates and strives, never suspecting the dreadful betrayal awaiting her. Book 1 of a trilogy inspired by real events."
+      },
+      publicConseille: { fr: "Dès 13 ans", en: "Ages 13 and up" },
+      langue: "fr",
+      pages: 444,
+      format: "Couverture souple",
+      prix: 20.00,
+      couverture: "images/libraires/9782959874642.jpg",
+      categories: ["jeunesse", "romans-albums"],
+      fichePublique: "/collection-jeunesse",
+      distribution: "BoD (réseau SODIS)",
+      verification: { statut: "a-confirmer", date: null }
+    },
+
+    {
       id: "9791098117039",
       isbn: "9791098117039",
       titre: { fr: "Le chat qui n'avait pas de nom", en: "Le chat qui n'avait pas de nom" },

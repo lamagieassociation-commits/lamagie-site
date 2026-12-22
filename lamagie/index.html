@@ -300,6 +300,18 @@ h1{
   .plan-du-site{grid-template-columns:1fr;gap:20px;padding:0 16px 20px;}
   .page-maquette{margin:20px auto;max-width:95%;}
 }
+/* CARTE DE VOEUX — temporaire (23→30 décembre, heure de Paris) */
+.carte-voeux{max-width:620px;margin:10px auto 34px;padding:0 24px;text-align:center;}
+.carte-voeux[hidden]{display:none;}
+.carte-voeux .cadre-voeux{border:1px solid rgba(184,154,92,.55);padding:7px;background:rgba(246,240,223,.7);box-shadow:0 6px 24px rgba(90,74,48,.08);}
+.carte-voeux video{width:100%;height:auto;display:block;aspect-ratio:16/9;object-fit:cover;background:#2a2317;}
+.carte-voeux .controles-voeux{margin-top:12px;}
+.carte-voeux button{font-family:'Cormorant Garamond',Georgia,serif;font-size:.9rem;background:transparent;border:1px solid rgba(184,154,92,.5);color:#5a4a30;padding:4px 14px;cursor:pointer;border-radius:2px;}
+.carte-voeux button:hover{background:rgba(184,154,92,.1);}
+.carte-voeux .legende-voeux{font-style:italic;font-size:.9rem;color:#5a4a30;margin-top:8px;}
+html[lang="en"] .carte-voeux .t-fr{display:none;}
+html:not([lang="en"]) .carte-voeux .t-en{display:none;}
+@media(max-width:768px){.carte-voeux{padding:0 14px;margin-bottom:26px;}}
 </style>
 </head>
 
@@ -351,6 +363,18 @@ h1{
 
 <!-- PRÉSENTATION -->
 <p class="intro-accueil">Installée à Félines-Minervois, L’AMagie est une association et une maison d’édition indépendante où la littérature dialogue avec la peinture : poésie, romans, ateliers d’écriture et galerie des œuvres de Meichelus.</p>
+
+<!-- CARTE DE VOEUX (temporaire, affichée selon la date ; médias chargés uniquement pendant la période) -->
+<section class="carte-voeux" id="carte-voeux" hidden aria-label="Carte de vœux de fin d’année">
+  <div class="cadre-voeux">
+    <video id="voeux-video" playsinline muted preload="none" aria-label="Vœux de l’équipe de L’AMagie pour le réveillon de fin d’année"></video>
+  </div>
+  <div class="controles-voeux">
+    <button type="button" id="voeux-relancer"><span class="t-fr">Revoir la carte</span><span class="t-en">Watch again</span></button>
+    <button type="button" id="voeux-son" aria-pressed="false"></button>
+  </div>
+  <p class="legende-voeux"><span class="t-fr">Toute l’équipe de L’AMagie vous souhaite un joyeux Noël</span><span class="t-en">The whole L’AMagie team wishes you a merry Christmas</span></p>
+</section>
 
 <!-- PLAN DU SITE -->
 <div class="plan-du-site">
@@ -551,5 +575,75 @@ window.addEventListener('DOMContentLoaded', function() {
 
 </script>
 
+
+<script>
+(function () {
+  // Carte de vœux de fin d’année : affichée du 22 au 26 décembre 2026 inclus, heure de Paris.
+  // Hors période : section masquée, aucun chemin de vidéo ou d’image n’est attribué, rien n’est téléchargé.
+  // Pour la carte du Nouvel An : modifier DEBUT, FIN et les chemins ci-dessous.
+  var DEBUT = 20261222, FIN = 20261226;
+  var VIDEO = 'videos/carte-voeux-noel.mp4';
+  var POSTER = 'images/carte-voeux-noel.jpg';
+
+  // Date de Paris au format entier AAAAMMJJ, lue par formatToParts (compatible anciens Safari et Chrome).
+  function dateParisEntiere() {
+    var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Paris', year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(new Date());
+    var v = {};
+    parts.forEach(function (x) { v[x.type] = x.value; });
+    return parseInt(v.year, 10) * 10000 + parseInt(v.month, 10) * 100 + parseInt(v.day, 10);
+  }
+  var jour = dateParisEntiere();
+  if (!(jour >= DEBUT && jour <= FIN)) return;
+
+  var section = document.getElementById('carte-voeux');
+  var video = document.getElementById('voeux-video');
+  var boutonSon = document.getElementById('voeux-son');
+  var boutonRevoir = document.getElementById('voeux-relancer');
+
+  // Chemins attribués seulement maintenant, donc rien n’est chargé hors période.
+  video.setAttribute('poster', POSTER);
+  var source = document.createElement('source');
+  source.src = VIDEO; source.type = 'video/mp4';
+  video.appendChild(source);
+  video.preload = 'auto';
+  section.hidden = false;
+
+  function libelleSon() {
+    var coupe = video.muted;
+    boutonSon.setAttribute('aria-pressed', coupe ? 'false' : 'true');
+    boutonSon.innerHTML = coupe
+      ? '<span class="t-fr">Activer le son</span><span class="t-en">Sound on</span>'
+      : '<span class="t-fr">Couper le son</span><span class="t-en">Sound off</span>';
+  }
+  libelleSon();
+  boutonSon.addEventListener('click', function () {
+    video.muted = !video.muted;
+    libelleSon();
+    if (video.paused) { video.play().catch(function () {}); }
+  });
+
+  function lire() {
+    video.play().catch(function () { video.controls = true; });
+  }
+  boutonRevoir.addEventListener('click', function () {
+    video.currentTime = 0; lire();
+  });
+
+  var mouvementReduit = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (mouvementReduit) { return; } // l’image fixe reste visible ; lecture au clic seulement
+
+  // Lecture déclenchée quand la carte entre à l’écran (au moins 50 % visible), une seule fois.
+  if ('IntersectionObserver' in window) {
+    var observateur = new IntersectionObserver(function (entrees, obs) {
+      entrees.forEach(function (e) {
+        if (e.isIntersecting && e.intersectionRatio >= 0.5) { lire(); obs.disconnect(); }
+      });
+    }, { threshold: [0, 0.5] });
+    observateur.observe(section);
+  } else {
+    lire();
+  }
+})();
+</script>
 </body>
 </html>

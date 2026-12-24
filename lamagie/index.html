@@ -413,7 +413,7 @@ html:not([lang="en"]) .nav-mobile .t-en{display:none !important;}
     <button type="button" id="voeux-relancer"><span class="t-fr">Revoir la carte</span><span class="t-en">Watch again</span></button>
     <button type="button" id="voeux-son" aria-pressed="false"></button>
   </div>
-  <p class="legende-voeux"><span class="t-fr">Toute l’équipe de L’AMagie vous souhaite un joyeux Noël</span><span class="t-en">The whole L’AMagie team wishes you a merry Christmas</span></p>
+  <p class="legende-voeux" id="voeux-legende"></p>
 </section>
 
 <!-- PLAN DU SITE -->
@@ -618,35 +618,35 @@ window.addEventListener('DOMContentLoaded', function() {
 
 <script>
 (function () {
-  // Carte de vœux de fin d’année : affichée du 22 au 26 décembre 2026 inclus, heure de Paris.
+  // Cartes de vœux temporaires. Une seule carte est affichée à la fois, selon la date de Paris (AAAAMMJJ).
   // Hors période : section masquée, aucun chemin de vidéo ou d’image n’est attribué, rien n’est téléchargé.
-  // Pour la carte du Nouvel An : modifier DEBUT, FIN et les chemins ci-dessous.
-  var DEBUT = 20261222, FIN = 20261226;
-  var VIDEO = 'videos/carte-voeux-noel.mp4';
-  var POSTER = 'images/carte-voeux-noel.jpg';
+  // Pour une nouvelle carte : ajouter un objet à CARTES (dates, fichiers, légende FR/EN).
+  var CARTES = [
+    { debut: 20261222, fin: 20261226,
+      video: 'videos/carte-voeux-noel.mp4', poster: 'images/carte-voeux-noel.jpg',
+      fr: 'Toute l’équipe de L’AMagie vous souhaite un joyeux Noël',
+      en: 'The whole L’AMagie team wishes you a merry Christmas' },
+    { debut: 20261231, fin: 20270123,
+      video: 'videos/voeux-2027.mp4', poster: 'images/voeux-2027.jpg',
+      fr: 'Bonne année 2027 à tous !',
+      en: 'Happy New Year 2027 to all!' }
+  ];
 
   // Date de Paris au format entier AAAAMMJJ, lue par formatToParts (compatible anciens Safari et Chrome).
-  function dateParisEntiere() {
+  function dateParis() {
     var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Paris', year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(new Date());
     var v = {};
     parts.forEach(function (x) { v[x.type] = x.value; });
     return parseInt(v.year, 10) * 10000 + parseInt(v.month, 10) * 100 + parseInt(v.day, 10);
   }
-  var jour = dateParisEntiere();
-  if (!(jour >= DEBUT && jour <= FIN)) return;
 
   var section = document.getElementById('carte-voeux');
   var video = document.getElementById('voeux-video');
   var boutonSon = document.getElementById('voeux-son');
   var boutonRevoir = document.getElementById('voeux-relancer');
-
-  // Chemins attribués seulement maintenant, donc rien n’est chargé hors période.
-  video.setAttribute('poster', POSTER);
-  var source = document.createElement('source');
-  source.src = VIDEO; source.type = 'video/mp4';
-  video.appendChild(source);
-  video.preload = 'auto';
-  section.hidden = false;
+  var legende = document.getElementById('voeux-legende');
+  var carteActive = null;
+  var observateur = null;
 
   function libelleSon() {
     var coupe = video.muted;
@@ -655,34 +655,65 @@ window.addEventListener('DOMContentLoaded', function() {
       ? '<span class="t-fr">Activer le son</span><span class="t-en">Sound on</span>'
       : '<span class="t-fr">Couper le son</span><span class="t-en">Sound off</span>';
   }
-  libelleSon();
+  function lire() {
+    video.play().catch(function () { video.controls = true; });
+  }
+
+  function activer(carte) {
+    carteActive = carte;
+    // Chemins attribués seulement maintenant : rien n’est chargé hors période.
+    video.setAttribute('poster', carte.poster);
+    video.innerHTML = '';
+    var source = document.createElement('source');
+    source.src = carte.video; source.type = 'video/mp4';
+    video.appendChild(source);
+    video.preload = 'auto';
+    video.load();
+    legende.innerHTML = '<span class="t-fr">' + carte.fr + '</span><span class="t-en">' + carte.en + '</span>';
+    section.hidden = false;
+    libelleSon();
+    var mouvementReduit = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (mouvementReduit) { return; }
+    // Lecture quand la carte est visible à l’écran (au moins 50 %), une seule fois.
+    if ('IntersectionObserver' in window) {
+      if (observateur) { observateur.disconnect(); }
+      observateur = new IntersectionObserver(function (entrees, obs) {
+        entrees.forEach(function (e) {
+          if (e.isIntersecting && e.intersectionRatio >= 0.5) { lire(); obs.disconnect(); }
+        });
+      }, { threshold: [0, 0.5] });
+      observateur.observe(section);
+    } else {
+      lire();
+    }
+  }
+
+  function verifier() {
+    var jour = dateParis();
+    var carte = null;
+    for (var k = 0; k < CARTES.length; k++) {
+      if (jour >= CARTES[k].debut && jour <= CARTES[k].fin) { carte = CARTES[k]; break; }
+    }
+    if (carte === carteActive) { return; }
+    if (!carte) {
+      // Fin de période : la section est masquée et la vidéo arrêtée.
+      carteActive = null; section.hidden = true; video.pause(); return;
+    }
+    activer(carte);
+  }
+
   boutonSon.addEventListener('click', function () {
     video.muted = !video.muted;
     libelleSon();
     if (video.paused) { video.play().catch(function () {}); }
   });
-
-  function lire() {
-    video.play().catch(function () { video.controls = true; });
-  }
   boutonRevoir.addEventListener('click', function () {
     video.currentTime = 0; lire();
   });
 
-  var mouvementReduit = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (mouvementReduit) { return; } // l’image fixe reste visible ; lecture au clic seulement
-
-  // Lecture déclenchée quand la carte entre à l’écran (au moins 50 % visible), une seule fois.
-  if ('IntersectionObserver' in window) {
-    var observateur = new IntersectionObserver(function (entrees, obs) {
-      entrees.forEach(function (e) {
-        if (e.isIntersecting && e.intersectionRatio >= 0.5) { lire(); obs.disconnect(); }
-      });
-    }, { threshold: [0, 0.5] });
-    observateur.observe(section);
-  } else {
-    lire();
-  }
+  verifier();
+  // Vérification toutes les minutes : la carte du Nouvel An apparaît à minuit même si la page est restée ouverte.
+  setInterval(verifier, 60000);
 })();
 </script>
 </body>

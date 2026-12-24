@@ -321,6 +321,16 @@ box-shadow:0 0 0 5px rgba(255,253,245,.7),0 6px 16px rgba(90,74,48,.14);image-re
 .bloc-qr .qr-texte p{margin:0 0 .45rem !important;font-size:1rem;line-height:1.6;color:#3a3220;}
 .bloc-qr .qr-texte p:last-child{margin-bottom:0 !important;font-style:italic;color:#8a6d2f;}
 @media(max-width:600px){.bloc-qr{flex-direction:column;text-align:center;}.bloc-qr .qr-texte p{text-align:center !important;}}
+
+/* MAGASIN DES EPUB — bloc de présentation */
+.magasin-epub{max-width:720px;margin:8px auto 30px;padding:26px 28px;text-align:center;border:1px solid rgba(184,154,92,.55);background:rgba(246,240,223,.6);box-shadow:0 6px 22px rgba(90,74,48,.08);}
+.magasin-epub h2{font-family:'Cormorant Garamond',Georgia,serif;font-weight:600;font-size:1.5rem;margin:0 0 10px;color:#3a3220;letter-spacing:.02em;}
+.magasin-epub h2::before{content:"✦ ";color:#b89a5c;font-size:.9rem;}
+.magasin-epub p{font-family:'Cormorant Garamond',Georgia,serif;font-size:1.05rem;line-height:1.7;color:#5a4a30;margin:0 0 18px;}
+.magasin-epub .magasin-bouton{display:inline-block;font-family:'Cormorant Garamond',Georgia,serif;font-size:1.02rem;padding:9px 22px;border:1px solid #b89a5c;color:#3a3220;text-decoration:none;background:transparent;}
+.magasin-epub .magasin-bouton:hover{background:rgba(184,154,92,.12);}
+.magasin-epub .magasin-bouton:focus-visible{outline:2px solid #b89a5c;outline-offset:3px;}
+@media(max-width:600px){.magasin-epub{padding:20px 16px;}}
 </style>
 </head>
 
@@ -369,6 +379,15 @@ box-shadow:0 0 0 5px rgba(255,253,245,.7),0 6px 16px rgba(90,74,48,.14);image-re
         <span class="t-en">Some of our books are available as ebooks, others have crossed the Atlantic in English. You will find them all here, with direct links to the online bookstores that carry them.</span>
       </p>
     </article>
+
+    <section class="magasin-epub" aria-labelledby="magasin-epub-titre">
+      <h2 id="magasin-epub-titre"><span class="t-fr">Le magasin des ebooks</span><span class="t-en">Our ebook store</span></h2>
+      <p>
+        <span class="t-fr">Retrouvez nos éditions numériques dans notre magasin en ligne, téléchargeables immédiatement après l’achat, sur liseuse, tablette ou ordinateur.</span>
+        <span class="t-en">Find our digital editions in our online store, available for immediate download after purchase, on e-reader, tablet or computer.</span>
+      </p>
+      <a class="magasin-bouton" href="https://payhip.com/EditionsLAMagie" target="_blank" rel="noopener noreferrer"><span class="t-fr">Visiter le magasin</span><span class="t-en">Visit the store</span></a>
+    </section>
 
     <figure class="cadre-video reveler">
       <div class="cadre-plan">

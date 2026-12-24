@@ -312,6 +312,23 @@ h1{
 html[lang="en"] .carte-voeux .t-fr{display:none;}
 html:not([lang="en"]) .carte-voeux .t-en{display:none;}
 @media(max-width:768px){.carte-voeux{padding:0 14px;margin-bottom:26px;}}
+
+/* NAVIGATION MOBILE — complète l'image interactive sur petit écran ; invisible au-delà de 768 px */
+.nav-mobile{display:none;}
+html[lang="en"] .nav-mobile .t-fr{display:none !important;}
+html:not([lang="en"]) .nav-mobile .t-en{display:none !important;}
+@media(max-width:768px){
+.nav-mobile{display:block;max-width:560px;margin:14px auto 22px;padding:0 14px;font-family:'Cormorant Garamond',Georgia,serif;color:#3a3220;}
+.nav-mobile a{color:#3a3220;text-decoration:none;}
+.nav-mobile a:focus-visible{outline:2px solid #b89a5c;outline-offset:2px;}
+.nav-mobile .vers-plan{display:block;text-align:center;margin-top:12px;font-style:italic;font-size:1rem;color:#5a4a30;padding:10px 0;}
+.nav-mobile .univers{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.nav-mobile .carte{border:1px solid rgba(184,154,92,.5);background:rgba(246,240,223,.65);padding:12px 12px 6px;}
+.nav-mobile .carte h2{font-weight:600;font-size:1.08rem;margin:0 0 4px;color:#3a3220;letter-spacing:.02em;}
+.nav-mobile .carte h2::before{content:"✦ ";color:#b89a5c;font-size:.8rem;}
+.nav-mobile .carte a{display:flex;align-items:center;min-height:40px;font-size:1.02rem;line-height:1.2;color:#5a4a30;border-top:1px solid rgba(184,154,92,.2);}
+@media(max-width:340px){.nav-mobile .univers{grid-template-columns:1fr;}}
+}
 </style>
 </head>
 
@@ -361,6 +378,29 @@ html:not([lang="en"]) .carte-voeux .t-en{display:none;}
   <a class="hotspot" href="/mentions-legales" style="left:35%;top:94%;width:30%;height:3.5%;" title="Mentions légales" aria-label="Mentions légales"></a>
 </div>
 
+<!-- NAVIGATION MOBILE (variante B, par univers) -->
+<nav class="nav-mobile" aria-label="Navigation principale">
+  <div class="univers">
+    <section class="carte"><h2><span class="t-fr">Éditions</span><span class="t-en">Publishing</span></h2>
+      <a href="/edition"><span class="t-fr">Nos livres</span><span class="t-en">Our books</span></a>
+      <a href="/libraires"><span class="t-fr">Libraires</span><span class="t-en">Booksellers</span></a>
+      <a href="/boutique"><span class="t-fr">Boutique</span><span class="t-en">Shop</span></a></section>
+    <section class="carte"><h2><span class="t-fr">Arts</span><span class="t-en">Arts</span></h2>
+      <a class="t-fr" href="/galerie/">Galerie Meichelus</a><a class="t-en" href="/en/gallery/">Meichelus Gallery</a>
+      <a href="/poesie"><span class="t-fr">Poésie</span><span class="t-en">Poetry</span></a>
+      <a href="/evenements"><span class="t-fr">Événements</span><span class="t-en">Events</span></a></section>
+    <section class="carte"><h2><span class="t-fr">Ateliers</span><span class="t-en">Workshops</span></h2>
+      <a href="/ateliers"><span class="t-fr">Écriture</span><span class="t-en">Writing</span></a>
+      <a href="/mots-pour-maux"><span class="t-fr">Mots pour Maux</span><span class="t-en">Mots pour Maux</span></a>
+      <a href="/mediation-animale"><span class="t-fr">Médiation animale</span><span class="t-en">Animal-assisted</span></a></section>
+    <section class="carte"><h2><span class="t-fr">L’AMagie</span><span class="t-en">L’AMagie</span></h2>
+      <a href="/qui-sommes-nous"><span class="t-fr">Qui sommes-nous</span><span class="t-en">About us</span></a>
+      <a href="/faq"><span class="t-fr">FAQ</span><span class="t-en">FAQ</span></a>
+      <a href="/contact"><span class="t-fr">Contact</span><span class="t-en">Contact</span></a></section>
+  </div>
+  <a class="vers-plan" href="#plan-du-site"><span class="t-fr">Tout le site ↓</span><span class="t-en">Full site map ↓</span></a>
+</nav>
+
 <!-- PRÉSENTATION -->
 <p class="intro-accueil">Installée à Félines-Minervois, L’AMagie est une association et une maison d’édition indépendante où la littérature dialogue avec la peinture : poésie, romans, ateliers d’écriture et galerie des œuvres de Meichelus.</p>
 
@@ -377,7 +417,7 @@ html:not([lang="en"]) .carte-voeux .t-en{display:none;}
 </section>
 
 <!-- PLAN DU SITE -->
-<div class="plan-du-site">
+<div class="plan-du-site" id="plan-du-site">
   
   <div class="plan-section">
     <h3 class="section-title-1">✦ Qui sommes-nous ?</h3>

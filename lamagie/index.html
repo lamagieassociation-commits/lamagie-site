@@ -312,6 +312,20 @@ h1{
 html[lang="en"] .carte-voeux .t-fr{display:none;}
 html:not([lang="en"]) .carte-voeux .t-en{display:none;}
 @media(max-width:768px){.carte-voeux{padding:0 14px;margin-bottom:26px;}}
+
+/* NAVIGATION MOBILE — complète l'image interactive sur petit écran ; invisible au-delà de 768 px */
+.nav-mobile{display:none;}
+html[lang="en"] .nav-mobile .t-fr{display:none !important;}
+html:not([lang="en"]) .nav-mobile .t-en{display:none !important;}
+@media(max-width:768px){
+.nav-mobile{display:block;max-width:560px;margin:14px auto 22px;padding:0 14px;font-family:'Cormorant Garamond',Georgia,serif;color:#3a3220;}
+.nav-mobile a{color:#3a3220;text-decoration:none;}
+.nav-mobile a:focus-visible{outline:2px solid #b89a5c;outline-offset:2px;}
+.nav-mobile .vers-plan{display:block;text-align:center;margin-top:12px;font-style:italic;font-size:1rem;color:#5a4a30;padding:10px 0;}
+.nav-mobile ul{list-style:none;margin:0;padding:10px 0;display:flex;flex-wrap:wrap;justify-content:center;column-gap:14px;border-top:1px solid rgba(184,154,92,.45);border-bottom:1px solid rgba(184,154,92,.45);}
+.nav-mobile li{display:flex;align-items:center;}
+.nav-mobile ul a{display:inline-flex;align-items:center;min-height:44px;padding:0 8px;font-size:1.12rem;letter-spacing:.01em;}
+}
 </style>
 </head>
 
@@ -361,6 +375,20 @@ html:not([lang="en"]) .carte-voeux .t-en{display:none;}
   <a class="hotspot" href="/mentions-legales" style="left:35%;top:94%;width:30%;height:3.5%;" title="Mentions légales" aria-label="Mentions légales"></a>
 </div>
 
+<!-- NAVIGATION MOBILE (variante A, minimaliste) -->
+<nav class="nav-mobile" aria-label="Navigation principale">
+  <ul>
+    <li><a href="/edition"><span class="t-fr">Édition</span><span class="t-en">Publishing</span></a></li>
+    <li><a class="t-fr" href="/galerie/">Galerie</a><a class="t-en" href="/en/gallery/">Gallery</a></li>
+    <li><a href="/poesie"><span class="t-fr">Poésie</span><span class="t-en">Poetry</span></a></li>
+    <li><a href="/ateliers"><span class="t-fr">Ateliers</span><span class="t-en">Workshops</span></a></li>
+    <li><a href="/boutique"><span class="t-fr">Boutique</span><span class="t-en">Shop</span></a></li>
+    <li><a href="/qui-sommes-nous"><span class="t-fr">Qui sommes-nous</span><span class="t-en">About us</span></a></li>
+    <li><a href="/contact"><span class="t-fr">Contact</span><span class="t-en">Contact</span></a></li>
+  </ul>
+  <a class="vers-plan" href="#plan-du-site"><span class="t-fr">Tout le site ↓</span><span class="t-en">Full site map ↓</span></a>
+</nav>
+
 <!-- PRÉSENTATION -->
 <p class="intro-accueil">Installée à Félines-Minervois, L’AMagie est une association et une maison d’édition indépendante où la littérature dialogue avec la peinture : poésie, romans, ateliers d’écriture et galerie des œuvres de Meichelus.</p>
 
@@ -377,7 +405,7 @@ html:not([lang="en"]) .carte-voeux .t-en{display:none;}
 </section>
 
 <!-- PLAN DU SITE -->
-<div class="plan-du-site">
+<div class="plan-du-site" id="plan-du-site">
   
   <div class="plan-section">
     <h3 class="section-title-1">✦ Qui sommes-nous ?</h3>

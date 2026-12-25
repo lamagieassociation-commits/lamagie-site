@@ -618,26 +618,36 @@ window.addEventListener('DOMContentLoaded', function() {
 
 <script>
 (function () {
-  // Cartes de vœux temporaires. Une seule carte est affichée à la fois, selon la date de Paris (AAAAMMJJ).
+  // Cartes de vœux temporaires, bilingues. Une seule carte est affichée à la fois,
+  // selon la date de Paris (AAAAMMJJ) et la langue active (localStorage « l-amagie-lang », sinon « fr »).
   // Hors période : section masquée, aucun chemin de vidéo ou d’image n’est attribué, rien n’est téléchargé.
-  // Pour une nouvelle carte : ajouter un objet à CARTES (dates, fichiers, légende FR/EN).
+  // Pour une nouvelle carte : ajouter un objet à CARTES.
   var CARTES = [
-    { debut: 20261222, fin: 20261226,
-      video: 'videos/carte-voeux-noel.mp4', poster: 'images/carte-voeux-noel.jpg',
-      fr: 'Toute l’équipe de L’AMagie vous souhaite un joyeux Noël',
-      en: 'The whole L’AMagie team wishes you a merry Christmas' },
-    { debut: 20261231, fin: 20270123,
-      video: 'videos/voeux-2027.mp4', poster: 'images/voeux-2027.jpg',
-      fr: 'Bonne année 2027 à tous !',
-      en: 'Happy New Year 2027 to all!' }
+    { id: 'noel', debut: 20261222, fin: 20261226,
+      fr: { video: 'videos/carte-voeux-noel.mp4', poster: 'images/carte-voeux-noel.jpg',
+            texte: 'Toute l’équipe de L’AMagie vous souhaite un joyeux Noël', titre: 'Carte de vœux de fin d’année' },
+      en: { video: 'videos/carte-voeux-noel.mp4', poster: 'images/carte-voeux-noel.jpg',
+            texte: 'The whole L’AMagie team wishes you a merry Christmas', titre: 'Season’s greetings card' } },
+    { id: '2027', debut: 20270101, fin: 20270107,
+      fr: { video: 'videos/voeux-2027.mp4', poster: 'images/voeux-2027.jpg',
+            texte: 'Bonne année 2027 à tous !', titre: 'Carte de vœux 2027' },
+      en: { video: 'videos/voeux-2027-en.mp4', poster: 'images/voeux-2027-en.jpg',
+            texte: 'Happy New Year 2027 to everyone!', titre: 'New Year 2027 greetings card' } }
   ];
 
-  // Date de Paris au format entier AAAAMMJJ, lue par formatToParts (compatible anciens Safari et Chrome).
+  var forcer = /[?&]apercu=1/.test(window.location.search); // aperçu seulement : ?apercu=1 force la carte 2027
+
   function dateParis() {
     var parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Europe/Paris', year: 'numeric', month: 'numeric', day: 'numeric' }).formatToParts(new Date());
     var v = {};
     parts.forEach(function (x) { v[x.type] = x.value; });
     return parseInt(v.year, 10) * 10000 + parseInt(v.month, 10) * 100 + parseInt(v.day, 10);
+  }
+  function langueActive() {
+    var l = null;
+    try { l = window.localStorage.getItem('l-amagie-lang'); } catch (e) {}
+    if (l !== 'en' && l !== 'fr') { l = document.documentElement.lang === 'en' ? 'en' : 'fr'; }
+    return l;
   }
 
   var section = document.getElementById('carte-voeux');
@@ -645,8 +655,7 @@ window.addEventListener('DOMContentLoaded', function() {
   var boutonSon = document.getElementById('voeux-son');
   var boutonRevoir = document.getElementById('voeux-relancer');
   var legende = document.getElementById('voeux-legende');
-  var carteActive = null;
-  var observateur = null;
+  var carteActive = null, langueAffichee = null, source = null, observateur = null, repli = null;
 
   function libelleSon() {
     var coupe = video.muted;
@@ -656,25 +665,53 @@ window.addEventListener('DOMContentLoaded', function() {
       : '<span class="t-fr">Couper le son</span><span class="t-en">Sound off</span>';
   }
   function lire() {
+    if (video.style.display === 'none') { return; }
     video.play().catch(function () { video.controls = true; });
   }
+  function afficherRepli(src) {
+    // Si la vidéo ne peut pas être lue : l’image fixe, avec le message, reste visible.
+    video.style.display = 'none';
+    if (!repli) {
+      repli = document.createElement('img');
+      repli.className = 'voeux-repli';
+      repli.alt = src.texte;
+      repli.style.cssText = 'display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;';
+      video.parentNode.appendChild(repli);
+    }
+    repli.src = src.poster;
+    repli.alt = src.texte;
+    repli.style.display = 'block';
+  }
+  function remettreVideo() {
+    video.style.display = '';
+    if (repli) { repli.style.display = 'none'; }
+  }
 
-  function activer(carte) {
-    carteActive = carte;
-    // Chemins attribués seulement maintenant : rien n’est chargé hors période.
-    video.setAttribute('poster', carte.poster);
+  // Charge la vidéo et l’image de la langue donnée. Ne fait rien d’autre.
+  function charger(carte, lang) {
+    var src = carte[lang];
+    remettreVideo();
+    video.pause();
+    video.setAttribute('poster', src.poster);
+    video.setAttribute('aria-label', src.titre);
     video.innerHTML = '';
-    var source = document.createElement('source');
-    source.src = carte.video; source.type = 'video/mp4';
+    source = document.createElement('source');
+    source.src = src.video; source.type = 'video/mp4';
+    source.addEventListener('error', function () { afficherRepli(src); });
     video.appendChild(source);
     video.preload = 'auto';
     video.load();
-    legende.innerHTML = '<span class="t-fr">' + carte.fr + '</span><span class="t-en">' + carte.en + '</span>';
+    legende.textContent = src.texte;
+    langueAffichee = lang;
+  }
+
+  function activer(carte, lang) {
+    carteActive = carte;
+    charger(carte, lang);
     section.hidden = false;
     libelleSon();
     var mouvementReduit = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (mouvementReduit) { return; }
-    // Lecture quand la carte est visible à l’écran (au moins 50 %), une seule fois.
     if ('IntersectionObserver' in window) {
       if (observateur) { observateur.disconnect(); }
       observateur = new IntersectionObserver(function (entrees, obs) {
@@ -690,16 +727,25 @@ window.addEventListener('DOMContentLoaded', function() {
 
   function verifier() {
     var jour = dateParis();
+    var lang = langueActive();
     var carte = null;
-    for (var k = 0; k < CARTES.length; k++) {
-      if (jour >= CARTES[k].debut && jour <= CARTES[k].fin) { carte = CARTES[k]; break; }
+    if (forcer) { carte = CARTES[CARTES.length - 1]; }
+    else {
+      for (var k = 0; k < CARTES.length; k++) {
+        if (jour >= CARTES[k].debut && jour <= CARTES[k].fin) { carte = CARTES[k]; break; }
+      }
     }
-    if (carte === carteActive) { return; }
     if (!carte) {
-      // Fin de période : la section est masquée et la vidéo arrêtée.
-      carteActive = null; section.hidden = true; video.pause(); return;
+      if (carteActive) { carteActive = null; section.hidden = true; video.pause(); }
+      return;
     }
-    activer(carte);
+    if (carte !== carteActive) { activer(carte, lang); return; }
+    if (lang !== langueAffichee) {
+      // Changement de langue : la vidéo change sans rechargement de la page.
+      var etaitLancee = !video.paused;
+      charger(carte, lang);
+      if (etaitLancee) { lire(); }
+    }
   }
 
   boutonSon.addEventListener('click', function () {
@@ -712,8 +758,12 @@ window.addEventListener('DOMContentLoaded', function() {
   });
 
   verifier();
-  // Vérification toutes les minutes : la carte du Nouvel An apparaît à minuit même si la page est restée ouverte.
   setInterval(verifier, 60000);
+  // La langue peut changer via le bouton FR/EN du site : on réagit tout de suite.
+  if ('MutationObserver' in window) {
+    new MutationObserver(verifier).observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
+  }
+  window.addEventListener('storage', verifier);
 })();
 </script>
 </body>

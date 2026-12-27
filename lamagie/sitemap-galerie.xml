@@ -2,21 +2,21 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://www.l-amagie.art/galerie/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.l-amagie.art/galerie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.l-amagie.art/en/gallery/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.l-amagie.art/galerie/"/>
   </url>
   <url>
     <loc>https://www.l-amagie.art/galerie/meichelus/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.l-amagie.art/galerie/meichelus/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.l-amagie.art/en/gallery/meichelus/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.l-amagie.art/galerie/meichelus/"/>
   </url>
   <url>
     <loc>https://www.l-amagie.art/galerie/series/papillons-et-libellules/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.l-amagie.art/galerie/series/papillons-et-libellules/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.l-amagie.art/en/gallery/series/papillons-et-libellules/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.l-amagie.art/galerie/series/papillons-et-libellules/"/>
@@ -27,6 +27,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.l-amagie.art/galerie/series/fragments-de-reve/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.l-amagie.art/en/gallery/series/fragments-de-reve/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.l-amagie.art/galerie/series/fragments-de-reve/"/>
+  </url>
+  <url>
+    <loc>https://www.l-amagie.art/galerie/autoportrait-au-papillon/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.l-amagie.art/galerie/autoportrait-au-papillon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.l-amagie.art/en/gallery/autoportrait-au-papillon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.l-amagie.art/galerie/autoportrait-au-papillon/"/>
+    <image:image><image:loc>https://www.l-amagie.art/images/oeuvres/autoportrait-au-papillon/meichelus-autoportrait-au-papillon-1500.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.l-amagie.art/galerie/la-fleur-de-yuka/</loc>
@@ -206,21 +214,21 @@
   </url>
   <url>
     <loc>https://www.l-amagie.art/en/gallery/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.l-amagie.art/galerie/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.l-amagie.art/en/gallery/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.l-amagie.art/galerie/"/>
   </url>
   <url>
     <loc>https://www.l-amagie.art/en/gallery/meichelus/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.l-amagie.art/galerie/meichelus/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.l-amagie.art/en/gallery/meichelus/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.l-amagie.art/galerie/meichelus/"/>
   </url>
   <url>
     <loc>https://www.l-amagie.art/en/gallery/series/papillons-et-libellules/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-27</lastmod>
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.l-amagie.art/galerie/series/papillons-et-libellules/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.l-amagie.art/en/gallery/series/papillons-et-libellules/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.l-amagie.art/galerie/series/papillons-et-libellules/"/>
@@ -231,6 +239,14 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://www.l-amagie.art/galerie/series/fragments-de-reve/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://www.l-amagie.art/en/gallery/series/fragments-de-reve/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://www.l-amagie.art/galerie/series/fragments-de-reve/"/>
+  </url>
+  <url>
+    <loc>https://www.l-amagie.art/en/gallery/autoportrait-au-papillon/</loc>
+    <lastmod>2026-12-27</lastmod>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://www.l-amagie.art/galerie/autoportrait-au-papillon/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.l-amagie.art/en/gallery/autoportrait-au-papillon/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.l-amagie.art/galerie/autoportrait-au-papillon/"/>
+    <image:image><image:loc>https://www.l-amagie.art/images/oeuvres/autoportrait-au-papillon/meichelus-autoportrait-au-papillon-1500.jpg</image:loc></image:image>
   </url>
   <url>
     <loc>https://www.l-amagie.art/en/gallery/la-fleur-de-yuka/</loc>
